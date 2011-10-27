@@ -1,0 +1,17 @@
+List of projects / examples
+
+* http://cburgdorf.github.com/angular-todo-app/ - Awesome TODO app
+* http://paul-hammant.github.com/StoryNavigator/navigator.html - Very nice !!!
+* https://github.com/tigbro/jquery-mobile-angular-adapter - jQuery mobile + angular
+* https://github.com/tigbro/sencha-touch-angular-adapter - Sencha Touch + angular
+* http://hookercookerman.github.com/angularjs-todos/ - Very simple ToDo list, but nice design :-D
+* https://github.com/xrd/senkaku.js - SenchaTouch + angular
+* https://github.com/apigee/WADL-builder - WADL builder
+* http://webpac2.rot13.org:3000/conference/Work - Conference Work Submission
+* https://github.com/dpavlin/angular-mojolicious
+* https://github.com/twarogowski/Tasks - couple of custom widgets (autocomplete, date-picker, progress, …)
+* https://github.com/mdolk/angular-java-server-midi - Building angular app using java server + maven
+* https://github.com/vojtajina/helpdesk-client - HelpDesk client for REST service
+* http://www.fluid.ie/angular/calculate/ - Calculator, command pattern, very nice UI
+* https://github.com/centresource/angularjs_rails_demo
+* http://vimeo.com/30328747 & http://vimeo.com/30329977 - AngularJS + Rails !!!
