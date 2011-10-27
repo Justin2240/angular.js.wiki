@@ -1,0 +1,14 @@
+# List of fiddles / gists
+
+* http://jsfiddle.net/IgorMinar/M8YnR/ - TODO example from angularjs.org
+* http://jsfiddle.net/vojtajina/76E4S/ - Password example from angularjs.org
+* http://jsfiddle.net/vojtajina/pfqKY/ - Invoice example from angularjs.org
+* http://jsfiddle.net/vojtajina/TCHXy/ - AngularJS + Jasmine
+* http://jsfiddle.net/vojtajina/vM4FY/ - Trivial tabs
+* http://jsfiddle.net/vojtajina/u75us/ - Nested repeaters
+* http://jsfiddle.net/vojtajina/creEk/ - jQuery Cycle plugin wrapper
+* http://jsfiddle.net/vojtajina/3Gx42/ - jQuery Carousel plugin wrapper
+* http://jsfiddle.net/vojtajina/yy9VA/ - jQuery Raty plugin wrapper
+* http://jsfiddle.net/vojtajina/4xu5g/ - Injecting custom service into another custom service
+* https://gist.github.com/1022724 - How to set page title from included partial
+* http://jsfiddle.net/vojtajina/ngZ6u/ - Accessing a scope from outside
