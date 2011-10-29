@@ -12,3 +12,4 @@
 * http://jsfiddle.net/vojtajina/4xu5g/ - Injecting custom service into another custom service
 * https://gist.github.com/1022724 - How to set page title from included partial
 * http://jsfiddle.net/vojtajina/ngZ6u/ - Accessing a scope from outside
+* http://jsfiddle.net/dandoyon/js64b/ - Sortable table (0.10.4, Dan Doyon)
