@@ -13,3 +13,4 @@
 * https://gist.github.com/1022724 - How to set page title from included partial
 * http://jsfiddle.net/vojtajina/ngZ6u/ - Accessing a scope from outside
 * http://jsfiddle.net/dandoyon/js64b/ - Sortable table (0.10.4, Dan Doyon)
+* http://jsfiddle.net/vojtajina/EHdQ7/4/ - ng:repeat with key and value (0.10.4, Mårten Dolk & Vojta Jina)
