@@ -14,3 +14,4 @@
 * http://jsfiddle.net/vojtajina/ngZ6u/ - Accessing a scope from outside
 * http://jsfiddle.net/dandoyon/js64b/ - Sortable table (0.10.4, Dan Doyon)
 * http://jsfiddle.net/vojtajina/EHdQ7/4/ - ng:repeat with key and value (0.10.4, Mårten Dolk & Vojta Jina)
+* http://jsfiddle.net/cambiata/NXhTz/ - Inter-controller service communication (0.9.19, Cambiata)
