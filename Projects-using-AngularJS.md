@@ -15,3 +15,4 @@ List of projects / examples
 * http://www.fluid.ie/angular/calculate/ - Calculator, command pattern, very nice UI
 * https://github.com/centresource/angularjs_rails_demo
 * http://vimeo.com/30328747 & http://vimeo.com/30329977 - AngularJS + Rails !!!
+* http://search.bandwagon.sg/#/events - Live music gig finder
