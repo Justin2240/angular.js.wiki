@@ -16,3 +16,4 @@
 * http://jsfiddle.net/vojtajina/EHdQ7/4/ - ng:repeat with key and value (0.10.4, Mårten Dolk & Vojta Jina)
 * http://jsfiddle.net/cambiata/NXhTz/ - Inter-controller service communication (0.9.19, Cambiata)
 * http://jsfiddle.net/xnnjQ/6/ - Sortable list drag-n-drop (0.10.5, Igor minar)
+* http://jsfiddle.net/ezhrw/2/ - Repeater and $parent scope (0.10.4, Misko Heverey)
