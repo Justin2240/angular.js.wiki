@@ -17,5 +17,7 @@
 * http://jsfiddle.net/cambiata/NXhTz/ - Inter-controller service communication (0.9.19, Cambiata)
 * http://jsfiddle.net/xnnjQ/6/ - Sortable list drag-n-drop (0.10.5, Igor minar)
 * http://jsfiddle.net/ezhrw/2/ - Repeater and $parent scope (0.10.4, Misko Heverey)
+* http://jsfiddle.net/vojtajina/5AMPm/ - Repeater and $parent scope (0.9.19, Vojta Jina)
+* http://jsfiddle.net/vojtajina/5AMPm/1/ - Repeater and $parent scope, using controller prototype (0.9.19, Vojta Jina)
 * http://jsfiddle.net/upPdx/1/ - Mouseenter directive (0.9.19, Misko Heverey)
 * http://jsfiddle.net/8YmbC/1/ - After render callback (0.10.4, Elliot Sprehn)
