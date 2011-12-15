@@ -16,3 +16,4 @@ List of projects / examples
 * https://github.com/centresource/angularjs_rails_demo
 * http://vimeo.com/30328747 & http://vimeo.com/30329977 - AngularJS + Rails !!!
 * http://search.bandwagon.sg/#/events - Live music gig finder
+* http://movies.carlbarrdahl.se/ - Movie search
