@@ -23,3 +23,4 @@
 * http://jsfiddle.net/8YmbC/1/ - After render callback (0.10.4, Elliot Sprehn)
 * http://jsfiddle.net/vojtajina/ENf5r/ - Inline template using $cache (0.10.5, Vojta Jina)
 * http://jsfiddle.net/IgorMinar/Mv8zL/4/ - Repeater default values (0.10.5, Igor Minar)
+* http://jsfiddle.net/vojtajina/EGKQU/ - Filter items (0.10.5, Vojta Jina)
