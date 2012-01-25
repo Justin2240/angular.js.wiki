@@ -24,3 +24,4 @@
 * http://jsfiddle.net/vojtajina/ENf5r/ - Inline template using $cache (0.10.5, Vojta Jina)
 * http://jsfiddle.net/IgorMinar/Mv8zL/4/ - Repeater default values (0.10.5, Igor Minar)
 * http://jsfiddle.net/vojtajina/EGKQU/ - Filter items (0.10.5, Vojta Jina)
+* http://jsfiddle.net/johaa1993/4UCrW/3/ - Sortable table widget (0.10.6, Söderlind)
