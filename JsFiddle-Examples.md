@@ -27,3 +27,4 @@
 * http://jsfiddle.net/johaa1993/4UCrW/3/ - Sortable table widget (0.10.6, Söderlind)
 * http://jsfiddle.net/IgorMinar/mVSPC/ - Twitter bootstrap widget (0.10.7, Igor Minar)
 * http://jsfiddle.net/xMYpy/ - Custom text excerpt filter (0.9.19, A Suller)
+* http://jsfiddle.net/vojtajina/eQGXA/3/ - Watch array parameter (deep watch) (0.10.6, Vojta Jina)
