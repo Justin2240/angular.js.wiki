@@ -28,3 +28,4 @@
 * http://jsfiddle.net/IgorMinar/mVSPC/ - Twitter bootstrap widget (0.10.7, Igor Minar)
 * http://jsfiddle.net/xMYpy/ - Custom text excerpt filter (0.9.19, A Suller)
 * http://jsfiddle.net/vojtajina/eQGXA/3/ - Watch array parameter (deep watch) (0.10.6, Vojta Jina)
+* http://jsfiddle.net/alimills/FXgsL/1/ - Widget inside repeat ($eval) (0.10.6, Ali Mills)
