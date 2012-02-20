@@ -14,6 +14,7 @@
 * http://jsfiddle.net/vojtajina/ngZ6u/ - Accessing a scope from outside
 
 ## Version 0.9.19
+
 * http://jsfiddle.net/cambiata/NXhTz/ - Inter-controller service communication (0.9.19, Cambiata)
 * http://jsfiddle.net/vojtajina/5AMPm/ - Repeater and $parent scope (0.9.19, Vojta Jina)
 * http://jsfiddle.net/vojtajina/5AMPm/1/ - Repeater and $parent scope, using controller prototype (0.9.19, Vojta Jina)
@@ -22,6 +23,7 @@
 
 	
 ## Version 0.10.4
+
 * http://jsfiddle.net/dandoyon/js64b/ - Sortable table (0.10.4, Dan Doyon)
 * http://jsfiddle.net/vojtajina/EHdQ7/4/ - ng:repeat with key and value (0.10.4, Mårten Dolk & Vojta Jina)
 * http://jsfiddle.net/ezhrw/2/ - Repeater and $parent scope (0.10.4, Misko Heverey)
@@ -29,16 +31,19 @@
 
 
 ## Version 0.10.5
+
 * http://jsfiddle.net/xnnjQ/6/ - Sortable list drag-n-drop (0.10.5, Igor minar)
 * http://jsfiddle.net/vojtajina/ENf5r/ - Inline template using $cache (0.10.5, Vojta Jina)
 * http://jsfiddle.net/IgorMinar/Mv8zL/4/ - Repeater default values (0.10.5, Igor Minar)
 * http://jsfiddle.net/vojtajina/EGKQU/ - Filter items (0.10.5, Vojta Jina)
 
 ## Version 0.10.6
+
 * http://jsfiddle.net/dandoyon/4UCrW/5/ - Sortable table widget (0.10.6, Söderlind)
 * http://jsfiddle.net/vojtajina/eQGXA/3/ - Watch array parameter (deep watch) (0.10.6, Vojta Jina)
 * http://jsfiddle.net/alimills/FXgsL/1/ - Widget inside repeat ($eval) (0.10.6, Ali Mills)
 * http://jsfiddle.net/vojtajina/CSsrJ/4/ - Shopping Cart example (0.10.6, Vojta Jina)
 
 ## Version 0.10.7
+
 * http://jsfiddle.net/IgorMinar/mVSPC/ - Twitter bootstrap widget (0.10.7, Igor Minar)
