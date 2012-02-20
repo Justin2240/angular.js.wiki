@@ -38,9 +38,7 @@
 * http://jsfiddle.net/vojtajina/EGKQU/ - Filter items (0.10.5, Vojta Jina)
 
 ### Version 0.10.6
-
 Hejsan
-
 * http://jsfiddle.net/dandoyon/4UCrW/5/ - Sortable table widget (0.10.6, Söderlind)
 * http://jsfiddle.net/vojtajina/eQGXA/3/ - Watch array parameter (deep watch) (0.10.6, Vojta Jina)
 * http://jsfiddle.net/alimills/FXgsL/1/ - Widget inside repeat ($eval) (0.10.6, Ali Mills)
