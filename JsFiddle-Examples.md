@@ -1,6 +1,7 @@
 # List of fiddles / gists
 
-Useufl fiddles and gists collected from [AngularJS forum](https://groups.google.com/forum/?hl=en#!forum/angular)
+Useufl fiddles and gists collected from [AngularJS forum](https://groups.google.com/forum/?hl=en#!forum/angular) discussions.
+Please edit and add!
 
 ## Version 0.10.7
 * Twitter bootstrap widget (0.10.7, Igor Minar) - http://jsfiddle.net/IgorMinar/mVSPC/
