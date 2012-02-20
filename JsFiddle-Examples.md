@@ -5,6 +5,11 @@ Please edit and add!
 
 ## Version 0.10.7
 * Twitter bootstrap widget (0.10.7, Igor Minar) - http://jsfiddle.net/IgorMinar/mVSPC/
+* Forms - Some basic inputs (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/vzQSH/
+* Forms - Password validation (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/9q3k3/
+* Forms - Selects (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/jNH8L/
+* Forms - Radio inputs (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/Pqv67/
+* Forms - Custom radio group (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/7qUPz/
 
 ## Version 0.10.6
 * Sortable table widget (0.10.6, Söderlind) - http://jsfiddle.net/dandoyon/4UCrW/5/
