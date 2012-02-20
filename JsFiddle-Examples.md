@@ -37,7 +37,9 @@
 * http://jsfiddle.net/IgorMinar/Mv8zL/4/ - Repeater default values (0.10.5, Igor Minar)
 * http://jsfiddle.net/vojtajina/EGKQU/ - Filter items (0.10.5, Vojta Jina)
 
-## Version 0.10.5
+### Version 0.10.5
+
+Här kommer lite vanlig text
 
 * http://jsfiddle.net/xnnjQ/6/ - Sortable list drag-n-drop (0.10.5, Igor minar)
 * http://jsfiddle.net/dandoyon/4UCrW/5/ - Sortable table widget (0.10.6, Söderlind)
