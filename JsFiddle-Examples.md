@@ -12,6 +12,7 @@ Please edit and add!
 * Forms - Custom radio group (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/7qUPz/
 
 ## Version 0.10.6
+* Chained dropdown selections (0.10.6, Vojta Jina) - http://jsfiddle.net/vojtajina/KkdfV/18/
 * Sortable table widget (0.10.6, Söderlind) - http://jsfiddle.net/dandoyon/4UCrW/5/
 * Watch array parameter (deep watch) (0.10.6, Vojta Jina) - http://jsfiddle.net/vojtajina/eQGXA/3/
 * Widget inside repeat ($eval) (0.10.6, Ali Mills) - http://jsfiddle.net/alimills/FXgsL/1/
