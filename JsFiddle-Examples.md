@@ -12,6 +12,9 @@
 * http://jsfiddle.net/vojtajina/4xu5g/ - Injecting custom service into another custom service
 * https://gist.github.com/1022724 - How to set page title from included partial
 * http://jsfiddle.net/vojtajina/ngZ6u/ - Accessing a scope from outside
+
+## Version 0.9.19
+
 * http://jsfiddle.net/dandoyon/js64b/ - Sortable table (0.10.4, Dan Doyon)
 * http://jsfiddle.net/vojtajina/EHdQ7/4/ - ng:repeat with key and value (0.10.4, Mårten Dolk & Vojta Jina)
 * http://jsfiddle.net/cambiata/NXhTz/ - Inter-controller service communication (0.9.19, Cambiata)
@@ -29,3 +32,4 @@
 * http://jsfiddle.net/xMYpy/ - Custom text excerpt filter (0.9.19, A Suller)
 * http://jsfiddle.net/vojtajina/eQGXA/3/ - Watch array parameter (deep watch) (0.10.6, Vojta Jina)
 * http://jsfiddle.net/alimills/FXgsL/1/ - Widget inside repeat ($eval) (0.10.6, Ali Mills)
+* http://jsfiddle.net/vojtajina/CSsrJ/4/ - Shopping Cart example (0.10.6, Vojta Jina)
