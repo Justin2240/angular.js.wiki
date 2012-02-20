@@ -1,12 +1,11 @@
 # List of fiddles / gists
 
+Useufl fiddles and gists collected from [AngularJS forum](https://groups.google.com/forum/?hl=en#!forum/angular)
+
 ## Version 0.10.7
 * http://jsfiddle.net/IgorMinar/mVSPC/ - Twitter bootstrap widget (0.10.7, Igor Minar)
 
 ## Version 0.10.6
-
-Just some text to prevent a markdown bug...
-
 * http://jsfiddle.net/dandoyon/4UCrW/5/ - Sortable table widget (0.10.6, Söderlind)
 * http://jsfiddle.net/vojtajina/eQGXA/3/ - Watch array parameter (deep watch) (0.10.6, Vojta Jina)
 * http://jsfiddle.net/alimills/FXgsL/1/ - Widget inside repeat ($eval) (0.10.6, Ali Mills)
