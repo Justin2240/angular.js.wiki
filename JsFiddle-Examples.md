@@ -13,6 +13,7 @@ Please edit and add!
 * Forms - Custom radio group (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/7qUPz/
 
 ## Version 0.10.6
+* Google map widget (0.10.6, Matthias Andrasch & Vojta Jina) - http://jsfiddle.net/vojtajina/3bpJk/25/
 * Scope in ng:repeater (0.10.6, D. Zen, Robert Damphousse) - http://jsfiddle.net/robertjd/bNT56/25/
 * Editor with static and dynamic fields (0.10.6, Vojta Jina) - http://jsfiddle.net/vojtajina/3juSX/
 * Chained dropdown selections (0.10.6, Vojta Jina) - http://jsfiddle.net/vojtajina/KkdfV/18/
