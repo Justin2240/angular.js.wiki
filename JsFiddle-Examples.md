@@ -4,6 +4,7 @@ Useufl fiddles and gists collected from [AngularJS forum](https://groups.google.
 Please edit and add!
 
 ## Version 0.10.7
+* Inline template inside repeater (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/2Gqwg/
 * Notify service (press 3 times!) (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/UCWMr/3/
 * Twitter bootstrap widget (0.10.7, Igor Minar) - http://jsfiddle.net/IgorMinar/mVSPC/
 * Forms - Some basic inputs (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/vzQSH/
