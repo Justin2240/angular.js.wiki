@@ -38,6 +38,8 @@ Please edit and add!
 * After render callback (0.10.4, Elliot Sprehn) - http://jsfiddle.net/8YmbC/1/
 
 ## Version 0.9.19 and older
+* Angular widgets (0.9.17, Łukasz Twarogowski) - http://twarogowski.github.com/angular-contrib/docs/widgets.html
+  * test
 * TODO example from angularjs.org (0.9.18) - http://jsfiddle.net/IgorMinar/M8YnR/
 * Invoice example from angularjs.org (0.9.16) - http://jsfiddle.net/vojtajina/pfqKY/
 * Nested repeaters (0.9.18) - http://jsfiddle.net/vojtajina/u75us/
