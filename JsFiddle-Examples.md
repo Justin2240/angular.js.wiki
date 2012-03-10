@@ -10,11 +10,11 @@ Please edit and add!
 * Inline template inside repeater (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/2Gqwg/
 * Notify service (press 3 times!) (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/UCWMr/3/
 * Twitter bootstrap widget (0.10.7, Igor Minar) - http://jsfiddle.net/IgorMinar/mVSPC/
-* Forms - Some basic inputs (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/vzQSH/
-* Forms - Password validation (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/9q3k3/
-* Forms - Selects (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/jNH8L/
-* Forms - Radio inputs (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/Pqv67/
-* Forms - Custom radio group (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/7qUPz/
+* Forms - Some basic inputs (0.10.7, Vojta Jina) - http://jsfiddle.net/cambiata/SbZ9K/
+* Forms - Password validation (0.10.7, Vojta Jina) - http://jsfiddle.net/cambiata/CLyTc
+* Forms - Selects (0.10.7, Vojta Jina) - http://jsfiddle.net/cambiata/5wa2M
+* Forms - Radio inputs (0.10.7, Vojta Jina) - http://jsfiddle.net/cambiata/ezzHD
+* Forms - Custom radio group (0.10.7, Vojta Jina) - http://jsfiddle.net/cambiata/gp7vM
 
 ## Version 0.10.6
 * Google map widget (0.10.6, Matthias Andrasch & Vojta Jina) - http://jsfiddle.net/vojtajina/3bpJk/25/
