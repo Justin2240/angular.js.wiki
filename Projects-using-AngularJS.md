@@ -1,5 +1,6 @@
 List of projects / examples
 
+* http://cupcakeipsum.com/ - Simple app for generating lorem-ipsum text
 * http://angularbottle.herokuapp.com - Simple weather reporter using Angular + Bottle
 * http://cburgdorf.github.com/angular-todo-app/ - Awesome TODO app
 * http://paul-hammant.github.com/StoryNavigator/navigator.html - Tabular presentation of static JSON data, with sorts/filters and a JQuery overlay.
