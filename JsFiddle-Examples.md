@@ -3,7 +3,7 @@
 Useufl fiddles and gists collected from [AngularJS forum](https://groups.google.com/forum/?hl=en#!forum/angular) discussions.
 Please edit and add!
 
-Information about version changes can be foun in the Changelog:
+Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
 ## Version 0.10.7
