@@ -4,7 +4,6 @@ Useufl fiddles and gists collected from [AngularJS forum](https://groups.google.
 Please edit and add!
 
 Make sure that you check the Changelog for information about breaking changes:
-
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
 ## Version 0.10.7
