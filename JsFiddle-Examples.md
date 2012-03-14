@@ -7,7 +7,7 @@ Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
 ## Version 0.10.7
-* Jasmine Test in JSFiddle (0.10.7, DZen): http://jsfiddle.net/mhevery/bNT56/54/
+* Jasmine Test in JSFiddle (0.10.7, DZen): http://jsfiddle.net/FgZ5B/
 * Service-based lightweight jquery-ui wrapper (0.10.7, Adam) - http://jsfiddle.net/zdam/vGjXH/
 * Repeater with inline templates and custom scope (0.10.7, Eric Jain, I Minar) - http://jsfiddle.net/KAFCK/3/
 * Nested includes with inline templates (0.10.7, Stephanne Bisson) - http://stephanebisson.github.com/layout/#/view2 LiveDemo: http://stephanebisson.github.com/layout/
@@ -72,7 +72,6 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Repeater and $parent scope, using controller prototype (0.9.19, Vojta Jina) - http://jsfiddle.net/vojtajina/5AMPm/1/
 * Mouseenter directive (0.9.19, Misko Heverey) - http://jsfiddle.net/upPdx/1/
 * Custom text excerpt filter (0.9.19, A Suller) - http://jsfiddle.net/xMYpy/
-
 
 
 
