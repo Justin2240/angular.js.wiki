@@ -3,6 +3,9 @@
 Useufl fiddles and gists collected from [AngularJS forum](https://groups.google.com/forum/?hl=en#!forum/angular) discussions.
 Please edit and add!
 
+Make sure that you check the Changelog for information about breaking changes:
+https://github.com/angular/angular.js/blob/master/CHANGELOG.md
+
 ## Version 0.10.7
 * Jasmine Test in JSFiddle (0.10.7, DZen): http://jsfiddle.net/mhevery/bNT56/54/
 * Service-based lightweight jquery-ui wrapper (0.10.7, Adam) - http://jsfiddle.net/zdam/vGjXH/
