@@ -1,3 +1,7 @@
+Launched sites:
+
+* https://www.dqcakes.com
+
 List of projects / examples
 
 * http://pkukielka.github.com/angular-panels/ - Bootstrap angular.js portal
