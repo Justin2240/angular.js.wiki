@@ -10,7 +10,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Uniqueness validation form: http://jsfiddle.net/mhevery/xX9aS/4/
 
 ## Version 0.10.7
-* Jasmine Test in JSFiddle (0.10.7, DZen): http://jsfiddle.net/FgZ5B/
+* Jasmine Test in JSFiddle (0.10.7, DZen, D Doyon (externalized urls, fail example) ): http://jsfiddle.net/dandoyon/f7Urw/
 * Service-based lightweight jquery-ui wrapper (0.10.7, Adam) - http://jsfiddle.net/zdam/vGjXH/
 * Repeater with inline templates and custom scope (0.10.7, Eric Jain, I Minar) - http://jsfiddle.net/KAFCK/3/
 * Nested includes with inline templates (0.10.7, Stephanne Bisson) - http://stephanebisson.github.com/layout/#/view2 LiveDemo: http://stephanebisson.github.com/layout/
