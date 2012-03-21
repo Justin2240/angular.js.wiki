@@ -10,7 +10,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * jQueryUI drag-n-drop (Daniel Zen) http://jsfiddle.net/danielzen/NyJcd/
 * jQuery DataTables plugin (zdam) http://jsfiddle.net/zdam/pb9ba/
 * Uniqueness validation form: http://jsfiddle.net/mhevery/xX9aS/4/
-* Jasmine Test in JSFiddle , D.Zen, D Doyon http://jsfiddle.net/f7Urw/
+* Jasmine Test in JSFiddle , D.Zen, http://jsfiddle.net/FgZ5B/
 
 ## Version 0.10.7
 * Service-based lightweight jquery-ui wrapper (0.10.7, Adam) - http://jsfiddle.net/zdam/vGjXH/
@@ -77,7 +77,6 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Repeater and $parent scope, using controller prototype (0.9.19, Vojta Jina) - http://jsfiddle.net/vojtajina/5AMPm/1/
 * Mouseenter directive (0.9.19, Misko Heverey) - http://jsfiddle.net/upPdx/1/
 * Custom text excerpt filter (0.9.19, A Suller) - http://jsfiddle.net/xMYpy/
-
 
 
 
