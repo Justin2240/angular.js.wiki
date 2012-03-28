@@ -6,6 +6,9 @@ Please edit and add!
 Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
+## Version 1.0.0-rc2
+* jQuery UI Layout directive (Boris Letocha, Vojta Jina) http://jsfiddle.net/wu3j3/5/
+
 ## Version 1.0.0-rc1
 * jQueryUI drag-n-drop (Daniel Zen) http://jsfiddle.net/IgorMinar/NyJcd/11/
 * jQuery DataTables plugin (zdam) http://jsfiddle.net/zdam/pb9ba/
