@@ -10,6 +10,8 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * jQuery UI Layout directive (Boris Letocha, Vojta Jina) http://jsfiddle.net/wu3j3/5/
 
 ## Version 1.0.0-rc1
+* Game of Life demo (Thierry): http://jsfiddle.net/tchatel/H2y5r/
+* Last Tweets demo (Thierry): http://jsfiddle.net/tchatel/4FNeB/
 * jQueryUI drag-n-drop (Daniel Zen) http://jsfiddle.net/IgorMinar/NyJcd/11/
 * jQuery DataTables plugin (zdam) http://jsfiddle.net/zdam/pb9ba/
 * Uniqueness validation form: http://jsfiddle.net/mhevery/xX9aS/4/
@@ -80,7 +82,6 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Repeater and $parent scope, using controller prototype (0.9.19, Vojta Jina) - http://jsfiddle.net/vojtajina/5AMPm/1/
 * Mouseenter directive (0.9.19, Misko Heverey) - http://jsfiddle.net/upPdx/1/
 * Custom text excerpt filter (0.9.19, A Suller) - http://jsfiddle.net/xMYpy/
-
 
 
 
