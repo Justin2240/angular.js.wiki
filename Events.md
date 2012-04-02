@@ -8,3 +8,4 @@ The upcoming AngularJS talks, meetups and hackathons:
 - 05/02 [ČVUT eClub](http://www.eclub.cvutmedialab.cz/) - Prague, Czech Republic (Vojta)
 - 05/04 [AngularJS Hack Party](http://pojd.me/1o4) - Prague, Czech Republic (Vojta)
 - 05/10 [Async meetup](http://asyncjs.com/angular/) - London/Brighton, UK (Vojta)
+- 05/30 [BackboneConf](http://backboneconf.com/) - Boston, MA (Vojta)
