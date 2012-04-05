@@ -7,13 +7,14 @@ Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
 ## Version 1.0.0-rc3
-* jQuery UI Accordion directive (Carles): http://jsfiddle.net/carpasse/RST62/
+* jQuery UI Accordion directive (Carles) - http://jsfiddle.net/carpasse/RST62/
 
 ## Version 1.0.0-rc2
-* jQuery UI Layout directive (Boris Letocha, Vojta Jina) http://jsfiddle.net/wu3j3/5/
+* Directive inside repeater(Boris Letocha) - http://jsfiddle.net/Bobris/A82EV/14/
+* jQuery UI Layout directive (Boris Letocha, Vojta Jina) - http://jsfiddle.net/wu3j3/5/
 
 ## Version 1.0.0-rc1
-* Game of Life demo (Thierry): http://jsfiddle.net/tchatel/H2y5r/
+* Game of Life demo (Thierry) - http://jsfiddle.net/tchatel/H2y5r/
 * Last Tweets demo (Thierry): http://jsfiddle.net/tchatel/4FNeB/
 * jQueryUI drag-n-drop (Daniel Zen) http://jsfiddle.net/IgorMinar/NyJcd/11/
 * jQuery DataTables plugin (zdam) http://jsfiddle.net/zdam/pb9ba/
