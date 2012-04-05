@@ -6,6 +6,9 @@ Please edit and add!
 Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
+## Version 1.0.0-rc3
+* jQuery UI Accordion directive (Carles): http://jsfiddle.net/carpasse/RST62/
+
 ## Version 1.0.0-rc2
 * jQuery UI Layout directive (Boris Letocha, Vojta Jina) http://jsfiddle.net/wu3j3/5/
 
