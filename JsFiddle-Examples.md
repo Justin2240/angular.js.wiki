@@ -7,6 +7,7 @@ Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
 ## Version 1.0.0-rc4
+* Twitter Bootstrap popover directive (Johan) - http://jsfiddle.net/UYjkK/28/
 * Dynamically adding and initializing a controller (ItsLeeOven) - jsfiddle.net/ItsLeeOwen/LHxKB/
 * jQuery UI Autocomplete directive (Carles, Vojta Jina) - http://jsfiddle.net/vojtajina/JSkjP/12/
 
@@ -31,7 +32,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Nested includes with inline templates (0.10.7, Stephanne Bisson) - http://stephanebisson.github.com/layout/#/view2 LiveDemo: http://stephanebisson.github.com/layout/
 * Inline template inside repeater (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/2Gqwg/
 * Notify service (press 3 times!) (0.10.7, Vojta Jina) - http://jsfiddle.net/vojtajina/UCWMr/3/
-* Twitter bootstrap widget (0.10.7, Igor Minar) - http://jsfiddle.net/IgorMinar/mVSPC/
+* Twitter bootstrap modal dialog widget (0.10.7, Igor Minar) - http://jsfiddle.net/IgorMinar/mVSPC/
 * Forms - Some basic inputs (0.10.7, Vojta Jina) - http://jsfiddle.net/cambiata/SbZ9K/
 * Forms - Password validation (0.10.7, Vojta Jina) - http://jsfiddle.net/cambiata/CLyTc
 * Forms - Selects (0.10.7, Vojta Jina) - http://jsfiddle.net/cambiata/5wa2M
