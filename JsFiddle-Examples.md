@@ -7,6 +7,7 @@ Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
 ## Version 1.0.0-rc4
+* jQuery UI Layout component directive with state attribute (B Letocha, I Minar) - http://jsfiddle.net/IgorMinar/jfn5z/3/
 * Twitter Bootstrap popover directive (Johan) - http://jsfiddle.net/UYjkK/28/
 * Dynamically adding and initializing a controller (ItsLeeOven) - jsfiddle.net/ItsLeeOwen/LHxKB/
 * jQuery UI Autocomplete directive (Carles, Vojta Jina) - http://jsfiddle.net/vojtajina/JSkjP/12/
@@ -16,7 +17,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
 ## Version 1.0.0-rc2
 * Directive inside repeater(Boris Letocha) - http://jsfiddle.net/Bobris/A82EV/14/
-* jQuery UI Layout directive (Boris Letocha, Vojta Jina) - http://jsfiddle.net/wu3j3/5/
+* jQuery UI Layout component directive (Boris Letocha, Vojta Jina) - http://jsfiddle.net/wu3j3/5/
 
 ## Version 1.0.0-rc1
 * Game of Life demo (Thierry) - http://jsfiddle.net/tchatel/H2y5r/
