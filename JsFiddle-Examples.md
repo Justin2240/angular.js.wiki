@@ -6,6 +6,9 @@ Please edit and add!
 Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
+## Version 1.0.0-rc5
+* A very cool animation directive in AngularJS: http://jsfiddle.net/simpulton/eFHU3/
+
 ## Version 1.0.0-rc4
 * jQuery UI Layout component directive with state attribute (B Letocha, I Minar) - http://jsfiddle.net/IgorMinar/jfn5z/3/
 * Twitter Bootstrap popover directive (Johan) - http://jsfiddle.net/UYjkK/28/
@@ -92,7 +95,6 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Repeater and $parent scope, using controller prototype (0.9.19, Vojta Jina) - http://jsfiddle.net/vojtajina/5AMPm/1/
 * Mouseenter directive (0.9.19, Misko Heverey) - http://jsfiddle.net/upPdx/1/
 * Custom text excerpt filter (0.9.19, A Suller) - http://jsfiddle.net/xMYpy/
-
 
 
 
