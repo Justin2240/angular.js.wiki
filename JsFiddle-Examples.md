@@ -10,6 +10,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * A very cool animation directive in AngularJS: http://jsfiddle.net/mhevery/eFHU3/96/
 * Demonstration of firebase with angular: http://plunker.no.de/SSKLrj/
 * Display "Loading" title for XHR requests (zdam): http://jsfiddle.net/zdam/dBR2r/ , google groups trhead: https://groups.google.com/d/msg/angular/-/R11P6dLFFowJ
+* Slightly modified version zdam's Loading fiddle, which displays a loading title instead of alerts (Andras): http://jsfiddle.net/dBR2r/8/
 
 ## Version 1.0.0-rc4
 * jQuery UI Layout component directive with state attribute (B Letocha, I Minar) - http://jsfiddle.net/IgorMinar/jfn5z/3/
