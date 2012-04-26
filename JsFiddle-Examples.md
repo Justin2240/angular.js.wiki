@@ -6,6 +6,9 @@ Please edit and add!
 Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
+## Version 1.0.0-rc6
+* Markdown editor demo (Igor): http://jsfiddle.net/IgorMinar/CHVbb/442/
+
 ## Version 1.0.0-rc5
 * A very cool animation directive in AngularJS: http://jsfiddle.net/mhevery/eFHU3/96/
 * Demonstration of firebase with angular: http://plunker.no.de/SSKLrj/
