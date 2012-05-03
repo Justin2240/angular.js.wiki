@@ -28,6 +28,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Directive inside repeater(Boris Letocha) - http://jsfiddle.net/Bobris/A82EV/14/
 * jQuery UI Layout component directive (Boris Letocha, Vojta Jina) - http://jsfiddle.net/wu3j3/5/
 * recursive directive (Igor Minar) - http://jsfiddle.net/IgorMinar/CHVbb/423/ , google groups thread: https://groups.google.com/d/msg/angular/-/trhDNd13w9gJ
+* Jasmine Test in JSFiddle: http://jsfiddle.net/p4mBY/28/
 
 ## Version 1.0.0-rc1
 * Game of Life demo (Thierry) - http://jsfiddle.net/tchatel/H2y5r/
