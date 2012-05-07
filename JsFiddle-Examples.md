@@ -38,7 +38,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Game of Life demo (Thierry) - http://jsfiddle.net/tchatel/H2y5r/
 * Last Tweets demo (Thierry): http://jsfiddle.net/tchatel/4FNeB/
 * jQueryUI drag-n-drop (Daniel Zen) http://jsfiddle.net/IgorMinar/NyJcd/11/
-* jQuery DataTables plugin (zdam) http://jsfiddle.net/zdam/pb9ba/
+* jQuery DataTables plugin (zdam) http://jsfiddle.net/zdam/pb9ba/ , http://jsfiddle.net/zdam/7kLFU/ , http://jsfiddle.net/zdam/pb9ba/
 * Uniqueness validation form: http://jsfiddle.net/mhevery/xX9aS/4/
 * Jasmine Test in JSFiddle , D.Zen, http://jsfiddle.net/FgZ5B/
 
