@@ -8,6 +8,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
 ## Version 1.0.0-rc7
 * Jasmine unit tests (John Lindquist): http://jsfiddle.net/johnlindquist/d63Y3/
+* Modal dialog directive with Angular and jQuery (Andy Joslin): http://jsfiddle.net/uBPyE/
 
 ## Version 1.0.0-rc6
 * Markdown editor demo (Igor): http://jsfiddle.net/IgorMinar/CHVbb/442/
