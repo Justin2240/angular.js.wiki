@@ -45,6 +45,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * jQuery DataTables plugin (zdam) http://jsfiddle.net/zdam/pb9ba/ , http://jsfiddle.net/zdam/7kLFU/ , http://jsfiddle.net/zdam/pb9ba/
 * Uniqueness validation form: http://jsfiddle.net/mhevery/xX9aS/4/
 * Jasmine Test in JSFiddle , D.Zen, http://jsfiddle.net/FgZ5B/
+* paging DataTable, pure angular (Dalci de Jesus Bagolin): http://jsfiddle.net/dalcib/J3fjc/ 
 
 ## Version 0.10.7
 * Service-based lightweight jquery-ui wrapper (0.10.7, Adam) - http://jsfiddle.net/zdam/vGjXH/
