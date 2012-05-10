@@ -8,6 +8,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
 ## Version 1.0.0-rc8
 * parent / sub component example where sub components using a common controller function; or "reference by id" example (John Lindquist): http://jsfiddle.net/johnlindquist/YYD8a/
+* recursive ng-include demo (Brendan Owen): http://jsfiddle.net/brendanowen/uXbn6/8/
 
 ## Version 1.0.0-rc7
 * Jasmine unit tests (John Lindquist): http://jsfiddle.net/johnlindquist/d63Y3/
@@ -113,6 +114,5 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Repeater and $parent scope, using controller prototype (0.9.19, Vojta Jina) - http://jsfiddle.net/vojtajina/5AMPm/1/
 * Mouseenter directive (0.9.19, Misko Heverey) - http://jsfiddle.net/upPdx/1/
 * Custom text excerpt filter (0.9.19, A Suller) - http://jsfiddle.net/xMYpy/
-
 
 
