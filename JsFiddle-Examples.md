@@ -6,6 +6,9 @@ Please edit and add!
 Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
+## Version 1.0.0-rc9
+* Infinite scrolling (Vojta Jina): http://jsfiddle.net/vojtajina/U7Bz9/ 
+
 ## Version 1.0.0-rc8
 * parent / sub component example where sub components using a common controller function; or "reference by id" example (John Lindquist): http://jsfiddle.net/johnlindquist/YYD8a/
 * recursive ng-include demo (Brendan Owen): http://jsfiddle.net/brendanowen/uXbn6/8/
