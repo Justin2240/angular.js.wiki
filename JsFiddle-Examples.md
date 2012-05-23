@@ -8,6 +8,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
 ## Version 1.0.0-rc9
 * Infinite scrolling (Vojta Jina): http://jsfiddle.net/vojtajina/U7Bz9/ 
+* File upload with Drag&Drop. Not working with IE. (D. Zen): http://jsfiddle.net/danielzen/utp7j/
 
 ## Version 1.0.0-rc8
 * parent / sub component example where sub components using a common controller function; or "reference by id" example (John Lindquist): http://jsfiddle.net/johnlindquist/YYD8a/
