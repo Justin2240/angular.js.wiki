@@ -15,6 +15,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * recursive ng-include demo (Brendan Owen): http://jsfiddle.net/brendanowen/uXbn6/8/
 
 ## Version 1.0.0-rc7
+* Check box alternative using ng-show/ng-hide(Peter Smith): http://jsfiddle.net/pjstarifa/6zNu4/6/
 * Jasmine unit tests (John Lindquist): http://jsfiddle.net/johnlindquist/d63Y3/
 * Modal dialog directive with Angular and jQuery (Andy Joslin): http://jsfiddle.net/uBPyE/
 * tabbed pane component (John Lindquist): http://jsfiddle.net/johnlindquist/QPbCS/
