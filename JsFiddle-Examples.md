@@ -8,6 +8,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
 ## Version 1.0.0-rc10
 * date selector with separated year/month/day (Peter Smith): http://jsfiddle.net/pjstarifa/Avnxc/9/
+* coffee script example (Andras): http://jsfiddle.net/gvJdn/1/
 
 ## Version 1.0.0-rc9
 * Infinite scrolling (Vojta Jina): http://jsfiddle.net/vojtajina/U7Bz9/ 
