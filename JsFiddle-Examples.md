@@ -24,6 +24,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Modal dialog directive with Angular and jQuery (Andy Joslin): http://jsfiddle.net/uBPyE/
 * tabbed pane component (John Lindquist): http://jsfiddle.net/johnlindquist/QPbCS/
 * dynamically change between horizontal and vertical layout: http://jsfiddle.net/cfulnecky/NRUxs/
+* PubNub chat (Nolan Dubeau): http://jsfiddle.net/bv5Kq/13/
 
 ## Version 1.0.0-rc6
 * Markdown editor demo (Igor): http://jsfiddle.net/IgorMinar/CHVbb/442/
