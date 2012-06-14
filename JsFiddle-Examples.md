@@ -18,6 +18,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 ## Version 1.0.0-rc8
 * parent / sub component example where sub components using a common controller function; or "reference by id" example (John Lindquist): http://jsfiddle.net/johnlindquist/YYD8a/
 * recursive ng-include demo (Brendan Owen): http://jsfiddle.net/brendanowen/uXbn6/8/
+* fade in/fade out with directive (Zach Ashman): http://jsfiddle.net/xzachtli/K4Kx8/1/
 
 ## Version 1.0.0-rc7
 * Check box alternative using ng-show/ng-hide(Peter Smith): http://jsfiddle.net/pjstarifa/6zNu4/6/
