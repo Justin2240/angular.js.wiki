@@ -6,6 +6,10 @@ Please edit and add!
 Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
+## Version 1.0.0
+* Tinymce directives (Matthias Andrasch): http://jsfiddle.net/programmieraffe/kjsEV/
+* Angular compiler's traverse order (depth first search) (Vojta Jína): http://jsfiddle.net/vojtajina/8yzbZ/
+
 ## Version 1.0.0-rc12
 * override $exceptionHandler (Pawel Kozlowski): http://jsfiddle.net/vbXqe/4/
 
