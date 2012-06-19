@@ -12,6 +12,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
 ## Version 1.0.0-rc12
 * override $exceptionHandler (Pawel Kozlowski): http://jsfiddle.net/vbXqe/4/
+* sticky notes with drag&drop (Lukas Ruebbelke): http://jsfiddle.net/simpulton/VJ94U/
 
 ## Version 1.0.0-rc10
 * date selector with separated year/month/day (Peter Smith): http://jsfiddle.net/pjstarifa/Avnxc/9/
