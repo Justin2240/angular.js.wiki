@@ -9,6 +9,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 ## Version 1.0.0
 * Tinymce directives (Matthias Andrasch): http://jsfiddle.net/programmieraffe/kjsEV/
 * Angular compiler's traverse order (depth first search) (Vojta Jína): http://jsfiddle.net/vojtajina/8yzbZ/
+* use MongoLab in Angular (Pawel Kozlowski): http://jsfiddle.net/pkozlowski_opensource/3EPjK/2/
 
 ## Version 1.0.0-rc12
 * override $exceptionHandler (Pawel Kozlowski): http://jsfiddle.net/vbXqe/4/
