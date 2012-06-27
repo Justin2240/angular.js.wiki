@@ -99,10 +99,11 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * using tooltipsy (0.10.6, Vojta Jina) - http://jsfiddle.net/vojtajina/z7a58/15/ (thread: https://groups.google.com/d/msg/angular/-/fSRw1fBO9QUJ)
 
 ## Version 0.10.5
-* Sortable list drag-n-drop (0.10.5, Igor minar) - http://jsfiddle.net/xnnjQ/6/
-* Inline template using $cache (0.10.5, Vojta Jina) - http://jsfiddle.net/vojtajina/ENf5r/
-* Repeater default values (0.10.5, Igor Minar) - http://jsfiddle.net/IgorMinar/Mv8zL/4/
-* Filter items (0.10.5, Vojta Jina) - http://jsfiddle.net/vojtajina/EGKQU/
+* Sortable list drag-n-drop (Igor minar) - http://jsfiddle.net/xnnjQ/6/
+* Inline template using $cache (Vojta Jina) - http://jsfiddle.net/vojtajina/ENf5r/
+* Repeater default values (Igor Minar) - http://jsfiddle.net/IgorMinar/Mv8zL/4/
+* Filter items (Vojta Jina) - http://jsfiddle.net/vojtajina/EGKQU/
+* Form builder (Dean Sofer | ProLoser) - http://jsfiddle.net/ProLoser/bp3Qu/light/
 ## Version 0.10.4
 * Sortable table (0.10.4, Dan Doyon) - http://jsfiddle.net/dandoyon/js64b/
 * ng:repeat with key and value (0.10.4, Mårten Dolk & Vojta Jina) - http://jsfiddle.net/vojtajina/EHdQ7/4/
