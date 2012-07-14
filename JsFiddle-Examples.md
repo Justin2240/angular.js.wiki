@@ -11,7 +11,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Angular compiler's traverse order (depth first search) (Vojta Jína): http://jsfiddle.net/vojtajina/8yzbZ/
 * use MongoLab in Angular (Pawel Kozlowski): http://jsfiddle.net/pkozlowski_opensource/3EPjK/2/
 * EventDispatcher (publish/subscribe and server-push) (ThomasBurleson): http://jsfiddle.net/ThomasBurleson/sv7D5/
-* Extremely simple pagination of data (Andy Joslin): http://jsfiddle.net/2ZzZB/1/
+* Extremely simple pagination of data (Andy Joslin): http://jsfiddle.net/2ZzZB/10/
 
 ## Version 1.0.0-rc12
 * override $exceptionHandler (Pawel Kozlowski): http://jsfiddle.net/vbXqe/4/
