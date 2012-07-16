@@ -6,6 +6,9 @@ Please edit and add!
 Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
+## Version 1.0.1
+* Game of life, coffeescript version (Brad Phelan): http://jsfiddle.net/CMM5w/4/
+
 ## Version 1.0.0
 * Tinymce directives (Matthias Andrasch): http://jsfiddle.net/programmieraffe/kjsEV/
 * Angular compiler's traverse order (depth first search) (Vojta Jína): http://jsfiddle.net/vojtajina/8yzbZ/
