@@ -7,6 +7,7 @@ Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
 ## Version 1.0.1
+* Github events api hack (Brad Phelan) : http://jsfiddle.net/aczBz
 * Game of life, coffeescript version (Brad Phelan): http://jsfiddle.net/CMM5w/4/
 
 ## Version 1.0.0
