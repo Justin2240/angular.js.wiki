@@ -1,4 +1,4 @@
-# List of fiddles / gists
+# List of fiddles / gists / plunkers
 
 Useful fiddles and gists collected from [AngularJS forum](https://groups.google.com/forum/?hl=en#!forum/angular) discussions.
 Please edit and add!
@@ -10,6 +10,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Github events api hack (Brad Phelan) : http://jsfiddle.net/aczBz
 * Game of life, coffeescript version (Brad Phelan): http://jsfiddle.net/CMM5w/4/
 * AngularJS AutoComplete (Without JQuery UI, Up-Down Keys still working on) : http://jsfiddle.net/ZguhP/
+* Comments with reply 'depth' example (Andy Joslin): http://plunker.no.de/edit/DXmurl?live=preview
 
 ## Version 1.0.0
 * Tinymce directives (Matthias Andrasch): http://jsfiddle.net/programmieraffe/kjsEV/
