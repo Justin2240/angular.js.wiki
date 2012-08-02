@@ -29,3 +29,4 @@ List of projects / examples
 * http://movies.carlbarrdahl.se/ - Movie search
 * https://github.com/ThomasBurleson/angularJS-CafeTownsend - Awesome CafeTownsend app
 * https://github.com/sectore/CafeTownsend-Angular-Rails - Another CafeTownsend app using AngularJS and Rails
+* https://github.com/agektmr/ProjectTabManager - Chrome Extension v2 using Angular
