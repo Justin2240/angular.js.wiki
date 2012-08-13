@@ -4,6 +4,7 @@ Launched sites:
 
 * https://www.dqcakes.com
 * http://my.trading.io - carbon offset trading plattform
+* http://m.everymote.com - a smarter controll system, see http://www.everymote.com
 
 List of projects / examples
 
