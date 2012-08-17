@@ -11,6 +11,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Game of life, coffeescript version (Brad Phelan): http://jsfiddle.net/CMM5w/4/
 * AngularJS AutoComplete (Without JQuery UI, Up-Down Keys still working on) : http://jsfiddle.net/ZguhP/
 * Comments with reply 'depth' example (Andy Joslin): http://plnkr.co/edit/YsBIVj
+* Form validation inside ng-repeat using ng-form (Pawel Kozlowski): http://jsfiddle.net/pkozlowski_opensource/XK2ZT/2/ <br>(uses 1.0.0rc10 but works with 1.0.1)
 
 ## Version 1.0.0
 * Tinymce directives (Matthias Andrasch): http://jsfiddle.net/programmieraffe/kjsEV/
