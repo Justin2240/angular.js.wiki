@@ -15,6 +15,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Bootstrap modal popup directives with Angular (alert, confirm, and load) (Tad Christiansen):  http://jsfiddle.net/tadchristiansen/gt92r/
 * Recursive tree directive http://plnkr.co/edit/T0BgQR (Andy Joslin)
 * Extremely simple service shared between two controllers http://jsfiddle.net/whnSs/ (Andy Joslin)
+* Factory vs Service http://jsfiddle.net/jamey777/tJSPt/ (James Wright) <br>(uses 1.0.0rc9 but works with 1.0.1)
 
 ## Version 1.0.0
 * Tinymce directives (Matthias Andrasch): http://jsfiddle.net/programmieraffe/kjsEV/
