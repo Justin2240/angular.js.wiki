@@ -10,6 +10,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Github events api hack (Brad Phelan) : http://jsfiddle.net/aczBz
 * Game of life, coffeescript version (Brad Phelan): http://jsfiddle.net/CMM5w/4/
 * AngularJS AutoComplete (Without JQuery UI, Up-Down Keys still working on) : http://jsfiddle.net/ZguhP/
+* Edit in place example : http://jsfiddle.net/pkozlowski_opensource/yGGL2/3/
 * Comments with reply 'depth' example (Andy Joslin): http://plnkr.co/edit/YsBIVj
 * Form validation inside ng-repeat using ng-form (Pawel Kozlowski): http://jsfiddle.net/pkozlowski_opensource/XK2ZT/2/ <br>(uses 1.0.0rc10 but works with 1.0.1)
 * Bootstrap modal popup directives with Angular (alert, confirm, and load) (Tad Christiansen):  http://jsfiddle.net/tadchristiansen/gt92r/
