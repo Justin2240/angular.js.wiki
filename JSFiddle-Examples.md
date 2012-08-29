@@ -7,6 +7,7 @@ Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
 ## Version 1.0.1
+* Github project information directive : http://jsfiddle.net/jianliao/krYmq/
 * Github events api hack (Brad Phelan) : http://jsfiddle.net/aczBz
 * Game of life, coffeescript version (Brad Phelan): http://jsfiddle.net/CMM5w/4/
 * AngularJS AutoComplete (Without JQuery UI, Up-Down Keys still working on) : http://jsfiddle.net/ZguhP/
