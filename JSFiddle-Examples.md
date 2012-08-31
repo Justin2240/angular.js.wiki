@@ -103,7 +103,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Google map widget (0.10.6, Matthias Andrasch & Vojta Jina) - http://jsfiddle.net/vojtajina/3bpJk/25/
 * Scope in ng:repeater (0.10.6, D. Zen, Robert Damphousse) - http://jsfiddle.net/robertjd/bNT56/25/
 * Editor with static and dynamic fields (0.10.6, Vojta Jina) - http://jsfiddle.net/vojtajina/3juSX/
-* Chained dropdown selections (0.10.6, Vojta Jina) - http://jsfiddle.net/vojtajina/KkdfV/18/
+* Chained dropdown selections (0.10.6, Vojta Jina) - http://jsfiddle.net/KkdfV/35/
 * Sortable table widget (0.10.6, Söderlind) - http://jsfiddle.net/dandoyon/4UCrW/5/ 1.0rc1 http://jsfiddle.net/dalcib/J3fjc/
 * Sortable table widget a.k.a. data grid (Dalci Bagolin) - http://jsfiddle.net/dalcib/2w6Su/
 * Watch array parameter (deep watch) (0.10.6, Vojta Jina) - http://jsfiddle.net/vojtajina/eQGXA/3/
