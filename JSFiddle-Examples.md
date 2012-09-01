@@ -19,6 +19,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Extremely simple service shared between two controllers http://jsfiddle.net/whnSs/ (Andy Joslin)
 * Factory vs Service http://jsfiddle.net/jamey777/tJSPt/ (James Wright) <br>(uses 1.0.0rc9 but works with 1.0.1)
 * Push transition/animation between partials: custom ng-view http://plnkr.co/edit/b8wu8o?p=preview (Andy Joslin)
+* Counting filtered items in ngRepeat http://jsfiddle.net/pkozlowski_opensource/Nk8qy/2/ (Pawel Kozlowski)
 
 ## Version 1.0.0
 * Tinymce directives (Matthias Andrasch): http://jsfiddle.net/programmieraffe/kjsEV/
