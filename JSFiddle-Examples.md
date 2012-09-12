@@ -6,6 +6,9 @@ Please edit and add!
 Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
+## Version 1.0.2
+* Updated [angular-node-socket.io hack](https://github.com/mhevery/angular-node-socketio)
+
 ## Version 1.0.1
 * Github project information directive (Jian Liao) : http://jsfiddle.net/jianliao/krYmq/
 * Github events api hack (Brad Phelan) : http://jsfiddle.net/aczBz
