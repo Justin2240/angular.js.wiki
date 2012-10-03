@@ -11,6 +11,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 ## Version 1.0.2
 * Updated [angular-node-socket.io hack](https://github.com/mhevery/angular-node-socketio)
 * Example 'flash' service (Andy Joslin): http://plnkr.co/edit/3n8m1X?p=preview
+* Add ([AngularUI](angular-ui.github.com)) / Removal (hackish) (Dean | ProLoser): http://jsfiddle.net/ProLoser/waCfV/
 
 ## Version 1.0.1
 * Github project information directive (Jian Liao) : http://jsfiddle.net/jianliao/krYmq/
