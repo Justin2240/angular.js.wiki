@@ -13,7 +13,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Example 'flash' service (Andy Joslin): http://plnkr.co/edit/3n8m1X?p=preview
 * Add ([AngularUI](angular-ui.github.com)) & Removal (hackish) Animations (Dean | ProLoser): http://jsfiddle.net/ProLoser/tDDZs/
 * Cascading Select Boxes (Dean|ProLoser): http://jsfiddle.net/ProLoser/N3GdT/7/
-* Form Validation and Tooltips using Validation CSS Classnames (Adam Bradley): http://jsfiddle.net/adamdbradley/Qdk5M/
+* Form Validation with Tooltips using Validation CSS Classnames (Adam Bradley): http://jsfiddle.net/adamdbradley/Qdk5M/
 
 ## Version 1.0.1
 * Github project information directive (Jian Liao) : http://jsfiddle.net/jianliao/krYmq/
