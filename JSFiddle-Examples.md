@@ -14,6 +14,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Add ([AngularUI](angular-ui.github.com)) & Removal (hackish) Animations (Dean | ProLoser): http://jsfiddle.net/ProLoser/tDDZs/
 * Cascading Select Boxes (Dean|ProLoser): http://jsfiddle.net/ProLoser/N3GdT/7/
 * Form Validation with Tooltips using Validation CSS Classnames (Adam Bradley): http://jsfiddle.net/adamdbradley/Qdk5M/
+* Angular Bootstrap Tabbable with ng-view and url as current tab deep linking (Andy Joslin): http://plnkr.co/edit/PjuAWn?p=preview
 
 ## Version 1.0.1
 * Github project information directive (Jian Liao) : http://jsfiddle.net/jianliao/krYmq/
