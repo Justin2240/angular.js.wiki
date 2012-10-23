@@ -18,6 +18,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Angular Bootstrap NavBarTop directive with ng-transclude (Brian Ford): http://embed.plnkr.co/UZJ3IG
 
 ## Version 1.0.1
+* Table Sorting (Pawel Kozlowski): http://jsfiddle.net/pkozlowski_opensource/CZRL5/12/ , google groups thread: https://groups.google.com/d/msg/angular/JApupquvXO0/RI415zxWirIJ
 * Github project information directive (Jian Liao) : http://jsfiddle.net/jianliao/krYmq/
 * Github events api hack (Brad Phelan) : http://jsfiddle.net/aczBz
 * Game of life, coffeescript version (Brad Phelan): http://jsfiddle.net/CMM5w/4/
