@@ -1,11 +1,16 @@
 The upcoming AngularJS talks, meetups and hackathons:
 
-## April
-- 04/02 [East Bay GTUG](http://www.meetup.com/ebgtug/events/50052822/) - (Misko)
-- 04/18 [JAX 2012](http://jax.de/2012/sessions/#session-21468) - Mainz, Germany (Vojta)
+## November
+- **6 Nov -- London, UK**: [AngularJS-LON Meetup] (http://www.meetup.com/AngularJS-London/events/81896452/) - (Igor, Miško, Vojta)
+- **9 Nov -- Nantes, France**: [DevFest Nantes] (http://devfest.gdgnantes.com/) - (Vojta)
+- **10 Nov -- Prague, Czech Republic**: [DevFest Prague] (http://www.devfest.cz/) - (Igor, Miško, Vojta)
+- **13 Nov -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/87766722/) - (Brad, Naomi)
+- **13-15 Nov -- Antwerp, Belgium**: [Devoxx] (http://www.devoxx.com/display/DV12/Home) - (Igor, Miško, Vojta)
+- **16-17 Nov -- Paris, France**: [JS.everywhere Europe] (http://jseverywhere.eu/) -  (Vojta)
+- **16-17 Nov -- Brno, Czech Republic**: [RuPy] (http://rupy.eu/) -  (Igor)
+- **16-18 Nov -- Kiev, Ukraine**: [XP Days Ukraine] (http://xpdays.com.ua/) -  (Miško) 
+- **29 Nov -- Paris, France**: [dotJS] (http://www.dotjs.eu/) - (Igor, Vojta, Naomi)
 
-## May
-- 05/02 [ČVUT eClub](http://www.eclub.cvutmedialab.cz/) - Prague, Czech Republic (Vojta)
-- 05/04 [AngularJS Hack Party](http://pojd.me/1o4) - Prague, Czech Republic (Vojta)
-- 05/10 [Async meetup](http://asyncjs.com/angular/) - London/Brighton, UK (Vojta)
-- 05/30 [BackboneConf](http://backboneconf.com/) - Boston, MA (Vojta)
+## December
+- **1 Dec -- Paris, France**: [dotJS workshop] (http://www.dotjs.eu/workshops) - (Igor, Vojta, Naomi)
+- **1 Dec -- Barcelona, Spain**: AngularJS Meetup - details TBD - (Miško)
