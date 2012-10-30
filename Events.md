@@ -9,7 +9,7 @@ The upcoming AngularJS talks, meetups and hackathons:
 - **16-17 Nov -- Paris, France**: [JS.everywhere Europe] (http://jseverywhere.eu/) -  (Vojta)
 - **16-17 Nov -- Brno, Czech Republic**: [RuPy] (http://rupy.eu/) -  (Igor)
 - **16-18 Nov -- Kiev, Ukraine**: [XP Days Ukraine] (http://xpdays.com.ua/) -  (Miško) 
-- **29 Nov -- Paris, France**: [dotJS] (http://www.dotjs.eu/) - (Igor, Vojta, Naomi)
+- **30 Nov -- Paris, France**: [dotJS] (http://www.dotjs.eu/) - (Igor, Vojta, Naomi)
 
 ## December
 - **1 Dec -- Paris, France**: [dotJS workshop] (http://www.dotjs.eu/workshops) - (Igor, Vojta, Naomi)
