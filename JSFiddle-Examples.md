@@ -13,6 +13,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
     * Basic transclude - http://jsfiddle.net/ospatil/A969Z/
     * Using transclude argument of the compile function of a directive - http://jsfiddle.net/ospatil/A969Z/3/
     * Using $transclude injection into a Controller - http://jsfiddle.net/ospatil/A969Z/4/
+* Example angular based simple tree view (Jae-ha, Ahn) : http://jsfiddle.net/eu81273/Jg7ph/2/
 
 ## Version 1.0.2
 * Updated [angular-node-socket.io hack](https://github.com/mhevery/angular-node-socketio)
