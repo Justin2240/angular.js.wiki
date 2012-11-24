@@ -13,4 +13,4 @@ The upcoming AngularJS talks, meetups and hackathons:
 
 ## December
 - **1 Dec -- Paris, France**: [dotJS workshop] (http://www.dotjs.eu/workshops) - (Igor, Vojta, Naomi)
-- **1 Dec -- Barcelona, Spain**: AngularJS Meetup - details TBD - (Miško)
+- **1 Dec -- Barcelona, Spain**: AngularJS Meetup - [details] (http://gdgbarcelona.blogspot.com.es/2012/11/eventazo-charla-de-angularjs-por-el.html) TBD - (Miško)
