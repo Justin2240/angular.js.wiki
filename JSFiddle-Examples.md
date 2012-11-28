@@ -23,6 +23,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Form Validation with Tooltips using Validation CSS Classnames (Adam Bradley): http://jsfiddle.net/adamdbradley/Qdk5M/
 * Angular Bootstrap Tabbable with ng-view and url as current tab deep linking (Andy Joslin): http://plnkr.co/edit/PjuAWn?p=preview
 * Angular Bootstrap NavBarTop directive with ng-transclude (Brian Ford): http://embed.plnkr.co/UZJ3IG
+* Angular integration with [Really Simple Color Picker (jQuery)](https://github.com/laktek/really-simple-color-picker) (Brandon Tilley): http://jsfiddle.net/BinaryMuse/x2uwQ/
 
 ## Version 1.0.1
 * Table Sorting (Pawel Kozlowski): http://jsfiddle.net/pkozlowski_opensource/CZRL5/12/ , google groups thread: https://groups.google.com/d/msg/angular/JApupquvXO0/RI415zxWirIJ
