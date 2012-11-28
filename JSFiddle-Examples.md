@@ -6,6 +6,7 @@ Please edit and add!
 Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 ## Version 1.1.0
+* ng-grid - editable, templatable, full-featured grid http://timothyswt.github.com/ng-grid/
 * Example angular directive to format a numeric input with decimal marks (commas and points), handly to use with currency inputs (Erick Mendoza) : http://jsfiddle.net/odiseo/dj6mX/
 * Formatting date using MomentJS (http://momentjs.com/). Useful to show date returned via JSON in different format (such as ASP.NET JSON date format - "/Date(1352055184000)/") : http://jsfiddle.net/sumrak/6gYAz/2/
 * Example directive implementation that fits text in the width of an `overflow:hidden` block: http://jsfiddle.net/mortimerpa/AKXez/
