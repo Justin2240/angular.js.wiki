@@ -1,4 +1,4 @@
 ### Navigation
 
 * [[Home]]
-* [Navigation](pages)
+* [Navigation](_pages)
