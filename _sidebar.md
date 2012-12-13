@@ -1,4 +1,3 @@
 ### Navigation
 
-* [[Home]]
-* [Navigation](wiki/_pages)
+[[_TOC_]]
