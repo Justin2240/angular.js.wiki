@@ -17,6 +17,9 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
     * Using $transclude injection into a Controller - http://jsfiddle.net/ospatil/A969Z/4/
 * Example angular based simple tree view (Jaeha, Ahn) : http://jsfiddle.net/eu81273/qCEjm/
 
+## Version 1.0.3
+* Example of a service using YQL (Yahoo Query Language) with $http.jsonp (Louis De Bevere): http://jsfiddle.net/asgoth/7bNAd
+
 ## Version 1.0.2
 * Updated [angular-node-socket.io hack](https://github.com/mhevery/angular-node-socketio)
 * Example 'flash' service (Andy Joslin): http://plnkr.co/edit/3n8m1X?p=preview
