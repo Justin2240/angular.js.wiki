@@ -90,7 +90,7 @@ And in our HTML:
     <div ng-include src="'/tpl1.html'"></div>
 
     <script type="text/ng-template" id="/tpl2.html">
-        <input ng-model="myObject.num">
+        <input ng-model="myObject.aNumber">
     </script>
     <div ng-include src="'/tpl2.html'"></div>
 
