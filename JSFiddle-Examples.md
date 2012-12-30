@@ -20,7 +20,7 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 ## Version 1.0.3
 * Example of a service using YQL (Yahoo Query Language) with $http.jsonp (Louis De Bevere): http://jsfiddle.net/asgoth/7bNAd
 * A simple selectable object list implemented as a directive (Taurus Colvin): http://jsfiddle.net/colvint/uAwJG/
-* A simple data grid with selectable items, select all/none, and filtering (Taurus Colvin): http://jsfiddle.net/colvint/tyx3m/
+* A simple data grid with selectable items, select all/none, filtering and CRUD (Taurus Colvin): http://jsfiddle.net/colvint/tyx3m/
 
 ## Version 1.0.2
 * Updated [angular-node-socket.io hack](https://github.com/mhevery/angular-node-socketio)
