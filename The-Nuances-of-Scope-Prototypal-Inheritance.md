@@ -123,6 +123,8 @@ For scenarios where form elements are not involved, another solution is to defin
         $scope.myPrimitive = value;
     }
 
+Here is a [sample fiddle](http://jsfiddle.net/mrajcok/jNxyE/) that uses this "parent function" approach.  (This was part of a [Stack Overflow post](http://stackoverflow.com/a/14104318/215945).)
+
 See also http://stackoverflow.com/a/13782671/215945 and<br> https://github.com/angular/angular.js/issues/1267.
 
 ### ng-switch
