@@ -116,6 +116,13 @@ Typing (say, "22") into this input textbox does not result in a new child proper
 
 For all scopes (prototypal or not), Angular always tracks a parent-child relationship (i.e., a hierarchy), via scope properties $parent, $$childHead and $$childTail. I normally don't show these scope properties in the diagrams.
 
+For scenarios where form elements are not involved, another solution is to define a function on the parent scope to modify the primitive. Then ensure the child always calls this function, which will be available to the child scope due to prototypal inheritance. E.g.,
+
+    // in the parent scope
+    $scope.setMyPrimitive = function(value) {
+        $scope.myPrimitive = value;
+    }
+
 See also http://stackoverflow.com/a/13782671/215945 and<br> https://github.com/angular/angular.js/issues/1267.
 
 ### ng-switch
