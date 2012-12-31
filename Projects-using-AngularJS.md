@@ -9,6 +9,7 @@ Launched sites:
 
 List of projects / examples
 
+* https://github.com/adobe/brackets - Adobe Brackets (Code editor based on HTML, CSS, JS)
 * https://github.com/Goktug/NgVideo - Youtube Search Application with AngularJS and LocalStorage
 * http://pkukielka.github.com/angular-panels/ - Bootstrap angular.js portal
 * http://cupcakeipsum.com/ - Simple app for generating lorem-ipsum text
