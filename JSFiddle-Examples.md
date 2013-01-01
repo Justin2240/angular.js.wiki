@@ -11,11 +11,12 @@ https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 * Example angular directive to format a numeric input with decimal marks (commas and points), handly to use with currency inputs (Erick Mendoza) : http://jsfiddle.net/odiseo/dj6mX/
 * Formatting date using MomentJS (http://momentjs.com/). Useful to show date returned via JSON in different format (such as ASP.NET JSON date format - "/Date(1352055184000)/") : http://jsfiddle.net/sumrak/6gYAz/2/
 * Example directive implementation that fits text in the width of an `overflow:hidden` block: http://jsfiddle.net/mortimerpa/AKXez/
-* Transclude examples -
+* Transclude examples (Omkar Patil)
     * Basic transclude - http://jsfiddle.net/ospatil/A969Z/
     * Using transclude argument of the compile function of a directive - http://jsfiddle.net/ospatil/A969Z/3/
     * Using $transclude injection into a Controller - http://jsfiddle.net/ospatil/A969Z/4/
 * Example angular based simple tree view (Jaeha, Ahn) : http://jsfiddle.net/eu81273/qCEjm/
+* Adding custom functionality to built-in form directive (Omkar Patil) - http://jsfiddle.net/ospatil/25Rcf/
 
 ## Version 1.0.3
 * Example of a service using YQL (Yahoo Query Language) with $http.jsonp (Louis De Bevere): http://jsfiddle.net/asgoth/7bNAd
