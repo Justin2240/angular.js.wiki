@@ -15,4 +15,7 @@ Upcoming AngularJS talks, meetups and hackathons.
 ## February
 - **12 Feb -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/87766722/) - Speaker TBD
 
+## May
+- **29-31 May -- San Francisco, CA**: [Fluent 2012] (http://fluentconf.com/fluent2013) - (Misko Hevery)
+
 _Got an AngularJS event or meetup that we should list here? Please let us know about it!_
