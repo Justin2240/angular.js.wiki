@@ -3,6 +3,7 @@ Upcoming AngularJS talks, meetups and hackathons.
 ## January
 - **8 Jan -- Mountain View, CA**: [AngularJS-MTV Hack Night] (http://www.meetup.com/AngularJS-MTV/events/94993722/?) - No talk, just hacking. (Naomi Black, Brad Green, others)
 - **8 Jan -- Paris, France**: [ParisJUG Meeting] (http://www.parisjug.org/xwiki/bin/view/Meeting/20130108) - (Sébastien Letélié)
+- **9 Jan -- Melbourne**: [MelbJS] (http://melbjs.com/) - (Glen Maddern)
 - **15 Jan -- New York, NY**: [AngularJS-NYC Meetup] (http://www.meetup.com/AngularJS-NYC) - (Speaker TBD)
 - **16 Jan -- London, UK**: [AngularJS-London Meetup] (http://www.meetup.com/AngularJS-London/events/90480032/) - (Peter Bacon Darwin)
 - **16 Jan -- Villers-lès-Nancy, France**: [LorraineJUG Meeting] (http://lorrainejug.blogspot.com/2013/01/angularjs-de-google.html) - (Sébastien Letélié)
