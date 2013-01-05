@@ -6,7 +6,7 @@ As for the nuances, scope inheritance is normally straightfoward... until you ne
 
 1. define objects in the parent for your model, then reference a property of that object in the child: parentObj.someProp
 2. use $parent.parentScopeProperty (not always possible, but easier than 1. where possible)
-3. define a function on the parent scope, and call it from the child (not always possible)
+3. define a function on the parent scope, and call it from the child, passing the primitive value up to the parent (not always possible)
 
 **The Details:**
 ## JavaScript Prototypal Inheritance
