@@ -10,6 +10,7 @@ Upcoming AngularJS talks, meetups and hackathons.
 - **16 Jan -- London, UK**: [AngularJS-London Meetup] (http://www.meetup.com/AngularJS-London/events/90480032/) - (Peter Bacon Darwin)
 - **16 Jan -- Villers-lès-Nancy, France**: [LorraineJUG Meeting] (http://lorrainejug.blogspot.com/2013/01/angularjs-de-google.html) - (Sébastien Letélié)
 - **24 Jan -- Hannover, Germany**: [HannoverJS] (http://hannoverjs.github.com/hannoverjs.de/#talks) - (Pascal Precht)
+- **26 Jan -- Tokyo, Japan**: [AngularJS-Japan-User-Group](https://sites.google.com/site/angularjsjp/hackathon_20130126) - (Kenichi Kanai)
 - **29 Jan -- Chicago, IL**: [AngularJS-Chicago Meetup] (http://www.meetup.com/AngularJS-Chicago/events/94494492/) - (Brad Green)
 - **31 Jan -- San Francisco, CA**: [SF HTML5 Meetup] (http://www.sfhtml5.org/events/97217832/) - (Misko Hevery)
 
