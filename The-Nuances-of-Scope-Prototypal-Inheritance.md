@@ -155,7 +155,7 @@ For each item/iteration, ng-repeat creates a new scope, which prototypically inh
     childScope = scope.$new(); // child scope prototypically inherits from parent scope ...     
     childScope[valueIdent] = value; // creates a new childScope property
 
-If item is a primitive (as in myArrayOfPrimitives), essentially a copy of the value is assigned to the new child scope property. Changing the child scope property's value (i.e., using ng-model, hence child scope `num`) does **not** change the array the parent scope references. So in the first ng-repeat above, each child scope gets a `num` property that is independent of the myArrayOfPrimitives array:
+If item is a primitive (as in myArrayOfPrimitives), essentially a copy of the value is assigned to the new child scope property. Changing the child scope property's value (i.e., using ng-model, hence child scope property `num`) does **not** change the array the parent scope references. So in the first ng-repeat above, each child scope gets a `num` property that is independent of the myArrayOfPrimitives array:
 
 ![ng-repeat primitive](http://i.stack.imgur.com/nLoiW.png)
 
