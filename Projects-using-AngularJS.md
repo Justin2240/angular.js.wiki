@@ -6,6 +6,7 @@ Launched sites:
 * https://www.dqcakes.com
 * http://my.trading.io - carbon offset trading plattform
 * http://m.everymote.com - a smarter controll system, see http://www.everymote.com
+* https://rws-fishy-tags.herokuapp.com/ - a facebook app for tagging friend in a picture.
 
 List of projects / examples
 
