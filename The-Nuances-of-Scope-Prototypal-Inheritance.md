@@ -188,6 +188,7 @@ Nesting controllers using ng-controller results in normal prototypal inheritance
 <br> `scope: { interpolatedProp: '@interpolated', twowayBindingProp: '=twowayBinding' }` 
 <br>Also, assume the directive does this in its linking function: `scope.someIsolateProp = "I'm isolated"`
 <br>![isolate scope](http://i.stack.imgur.com/MUxS4.png)
+<br>One final note: use `attrs.$observe('attr_name', function(value) { ... }` in the linking function to get the interpolated value of isolate scope properties that use '@'.  E.g., if we have this in the linking function -- `attrs.$observe('interpolated', function(value) { ... }` -- `value` would be set to 11.  (`scope.interpolatedProp` is undefined in the linking function.  In contrast, `scope.twowayBindingProp is defined in the linking function.)
 <br>For more information on isolate scopes see http://onehungrymind.com/angularjs-sticky-notes-pt-2-isolated-scope/
   4. `transclude: true` - the directive creates a new "transcluded" child scope, which prototypically inherits from the parent scope. The transcluded and the isolated scope (if any) are siblings -- the $parent property of each scope references the same parent scope. When a transcluded and an isolate scope both exist, isolate scope property $$nextSibling will reference the transcluded scope. I'm not aware of any nuances with the transcluded scope.
 <br>For the picture below, assume the same directive as above with this addition: `transclude: true`
