@@ -9,7 +9,16 @@ As for the nuances, scope inheritance is normally straightfoward... until you ne
 3. define a function on the parent scope, and call it from the child, passing the primitive value up to the parent (not always possible)
 
 **The Details:**
-## JavaScript Prototypal Inheritance
+
+* [JavaScript Prototypal Inheritance](#JSproto)
+* [Angular Scope Inheritance](#Angular)
+  * [ng-include](#ngInclude)
+  * [ng-switch](#ngSwitch)
+  * [ng-repeat](#ngRepeat)
+  * [ng-controller](#ngController)
+  * [directives](#directives)
+
+## <a id="JSproto"></a>JavaScript Prototypal Inheritance
 
 It is important to first have a solid understanding of prototypal inheritance, especially if you are coming from a server-side background and you are more failiar with class-ical inheritance. So let's review that first.
 
@@ -66,7 +75,7 @@ We deleted the childScope property first, then when we try to access the propert
 
 ![after deleting a property](http://i.stack.imgur.com/56uoe.png)
 
-## Angular Scope Inheritance
+## <a id="Angular"></a>Angular Scope Inheritance
 
 The contenders:
 
@@ -75,7 +84,7 @@ The contenders:
 
 Note, by default, directives do not create new scope -- i.e., the default is `scope: false`.
 
-### ng-include
+### <a id="ngInclude"></a>ng-include
 
 Suppose we have in our controller:
 
@@ -127,13 +136,13 @@ Here is a [sample fiddle](http://jsfiddle.net/mrajcok/jNxyE/) that uses this "pa
 
 See also http://stackoverflow.com/a/13782671/215945 and<br> https://github.com/angular/angular.js/issues/1267.
 
-### ng-switch
+### <a id="ngSwitch"></a> ng-switch
 
 ng-switch scope inheritance works just like ng-include. So if you need 2-way data binding to a primitive in the parent scope, use $parent, or change the model to be an object and then bind to a property of that object. This will avoid child scope hiding/shadowing of parent scope properties.
 
 See also [AngularJS, bind scope of a switch-case?](http://stackoverflow.com/questions/12405005/angularjs-bind-scope-of-a-switch-case/12414410)
 
-### ng-repeat
+### <a id="ngRepeat"></a> ng-repeat
 
 Ng-repeat works a little differently. Suppose we have in our controller:
 
@@ -171,13 +180,13 @@ This works as expected. Typing into the textboxes changes the values in the gray
 
 See also [Difficulty with ng-model, ng-repeat, and inputs](http://stackoverflow.com/questions/13714884/difficulty-with-ng-model-ng-repeat-and-inputs) and<br> [ng-repeat and databinding](http://stackoverflow.com/a/13782671/215945)
 
-### ng-controller
+### <a id="ngController"></a> ng-controller
 
 Nesting controllers using ng-controller results in normal prototypal inheritance, just like ng-include and ng-switch, so the same techniques apply. However, "it is considered bad form for two controllers to share information via $scope inheritance" -- http://onehungrymind.com/angularjs-sticky-notes-pt-1-architecture/ A service should be used to share data between controllers instead.
 
 (If you really want to share data via controllers scope inheritance, there is nothing you need to do. The child scope will have access to all of the parent scope properties. See also [Controller load order differs when loading or navigating](http://stackoverflow.com/questions/13825419/controller-load-order-differs-when-loading-or-navigating/13843771#13843771))
 
-### directives
+### <a id="directives"></a> directives
 
   1. default (`scope: false`) - the directive does not create a new scope, so there is no inheritance here. This is easy, but also dangerous because, e.g., a directive might think it is creating a new property on the scope, when in fact it is clobbering an existing property. This is not a good choice for writing directives that are intended as reusable components.
   2. `scope: true` - the directive creates a new child scope that prototypically inherits from the parent scope. If more than one directive (on the same DOM element) requests a new scope, only one new child scope is created. Since we have "normal" prototypal inheritance, this is like ng-include and ng-switch, so be wary of 2-way data binding to parent scope primitives, and child scope hiding/shadowing of parent scope properties.
