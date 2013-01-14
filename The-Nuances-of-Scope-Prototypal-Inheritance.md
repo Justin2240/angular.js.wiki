@@ -15,6 +15,7 @@ As for the nuances, scope inheritance is normally straightfoward... until you ne
   * [ng-include](#ngInclude)
   * [ng-switch](#ngSwitch)
   * [ng-repeat](#ngRepeat)
+  * [ng-view](#ngView)
   * [ng-controller](#ngController)
   * [directives](#directives)
 
@@ -79,7 +80,7 @@ We deleted the childScope property first, then when we try to access the propert
 
 The contenders:
 
- * The following create new scopes, and inherit prototypically: ng-repeat, ng-include, ng-switch, ng-controller, directive with `scope: true`, directive with `transclude: true`.
+ * The following create new scopes, and inherit prototypically: ng-repeat, ng-include, ng-switch, ng-view, ng-controller, directive with `scope: true`, directive with `transclude: true`.
  * The following creates a new scope which does not inherit prototypically: directive with `scope: { ... }`. This creates an "isolate" scope instead.
 
 Note, by default, directives do not create new scope -- i.e., the default is `scope: false`.
@@ -179,6 +180,10 @@ So, if item is an object, a reference to the original object (not a copy) is ass
 This works as expected. Typing into the textboxes changes the values in the gray boxes, which are visible to both the child and parent scopes.
 
 See also [Difficulty with ng-model, ng-repeat, and inputs](http://stackoverflow.com/questions/13714884/difficulty-with-ng-model-ng-repeat-and-inputs) and<br> [ng-repeat and databinding](http://stackoverflow.com/a/13782671/215945)
+
+### <a id="ngView"></a> ng-view
+
+TBD, but I think it acts just like ng-include.
 
 ### <a id="ngController"></a> ng-controller
 
