@@ -2,6 +2,7 @@
 
 Launched sites:
 
+* http://pikock.github.com/bootstrap-magic/ - bootstrap themes generator
 * http://tmtheme-editor.herokuapp.com - color-scheme editor for Sublime Text and Textmate
 * https://www.dqcakes.com
 * http://my.trading.io - carbon offset trading plattform
