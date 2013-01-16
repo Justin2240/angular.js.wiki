@@ -6,6 +6,8 @@ Please edit and add!
 Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 ## Version 1.1.0
+* Pasting tabular data to update scope variables. You can paste data from Excel directly onto the page. Uses jQuery so also shows how to change scope stuff on jQuery events:
+http://jsfiddle.net/psu9c/6/
 * Example showing a service invoking an initialisation method only once on startup (Pawel Kozlowski): http://jsfiddle.net/pkozlowski_opensource/H2ps5/
 * ng-grid - editable, templatable, full-featured grid http://timothyswt.github.com/ng-grid/
 * Example angular directive to format a numeric input with decimal marks (commas and points), handly to use with currency inputs (Erick Mendoza) : http://jsfiddle.net/odiseo/dj6mX/
