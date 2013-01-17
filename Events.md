@@ -17,6 +17,9 @@ Upcoming AngularJS talks, meetups and hackathons.
 ## February 
 - **12 Feb -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/87766722/) - Speaker TBD
 
+## March
+- **14 Mar -- Charleston, SC**: [CodeShow] (http://www.chscodeshow.com/) - (Brian Ford)
+
 ## May
 - **29-31 May -- San Francisco, CA**: [Fluent 2012] (http://fluentconf.com/fluent2013) - (Misko Hevery)
 
