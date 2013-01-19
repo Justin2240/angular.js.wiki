@@ -39,6 +39,8 @@ StackOverflow: AngularJS - How to use $routeParams in generating the templateUrl
 
 Pull Request [#1198](https://github.com/angular/angular.js/pull/1198): Multiple named ngView directives and attaching views to routes
 
+AngularUI routing enhancements discussion: https://github.com/angular-ui/router/issues/1#issuecomment-12459983
+
 ## 5. Route updates and triggers
 
 Pull Request [#577](https://github.com/angular/angular.js/pull/577): Escaped "short" word and added ability to stop updatingRoute in beforeUpdateRoute
