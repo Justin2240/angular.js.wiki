@@ -19,6 +19,7 @@ Upcoming AngularJS talks, meetups and hackathons.
 
 ## March
 - **14 Mar -- Charleston, SC**: [CodeShow] (http://www.chscodeshow.com/) - (Brian Ford)
+- **19 Mar -- London, UK**: [AngularJS-London Meetup] (http://www.meetup.com/AngularJS-London/events/100801762/)
 
 ## May
 - **29-31 May -- San Francisco, CA**: [Fluent 2012] (http://fluentconf.com/fluent2013) - (Misko Hevery)
