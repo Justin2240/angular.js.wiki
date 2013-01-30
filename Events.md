@@ -15,7 +15,7 @@ Upcoming AngularJS talks, meetups and hackathons.
 - **31 Jan -- San Francisco, CA**: [SF HTML5 Meetup] (http://www.sfhtml5.org/events/97217832/) - (Misko Hevery)
 
 ## February 
-- **12 Feb -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/87766722/) - Speaker TBD
+- **12 Feb -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/102051832/) - (Igor Minar)
 
 ## March
 - **14 Mar -- Charleston, SC**: [CodeShow] (http://www.chscodeshow.com/) - (Brian Ford)
