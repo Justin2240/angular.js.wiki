@@ -2,6 +2,7 @@
 You made the right choice citizen. Read everything you can find, starting with this list:
 
 * **DO NOT** perform DOM selection/traversal from the controller. The HTML hasn't rendered yet. Look up 'directives'
+* Calling `angular.module('myApp', [])` will ALWAYS create a new module (and wipe out your existing one). Make sure to do `angular.module('myApp')` with only 1 parameter to refer to an already created module.
 * You will probably want [ng-bind-html-unsafe](http://docs.angularjs.org/api/ng.directive:ngBindHtmlUnsafe) sooner or later
 * `$scope.$watch` has a third parameter to monitor changes by value ([and not by reference](http://snook.ca/archives/javascript/javascript_pass))
 * Don't try to serialize the form or collect the input values manually. Just slap `ng-model="data.myField"` onto every form input you use and then take a gander at `$scope.data` when you finally need it.
