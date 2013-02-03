@@ -1,0 +1,17 @@
+## AKA: AngularJS F.A.Q.
+You made the right choice citizen. Read everything you can find, starting with this list:
+
+* **DO NOT** perform DOM selection/traversal from the controller. The HTML hasn't rendered yet. Look up 'directives'
+* You will probably want [ng-bind-html-unsafe](http://docs.angularjs.org/api/ng.directive:ngBindHtmlUnsafe) sooner or later
+* `$scope.$watch` has a third parameter to monitor changes by value ([and not by reference](http://snook.ca/archives/javascript/javascript_pass))
+* Don't try to serialize the form or collect the input values manually. Just slap ng-model="data.myField" onto every form input you use and then take a gander at $scope.data when you finally need it.
+* $rootScope is essentially where you put ng-app. You can inject $rootScope into your bootstrap or services to add stuff that's accessible on all scopes.
+* [The difference between `module().factory()` and `module().service()`](https://groups.google.com/forum/?fromgroups#!topic/angular/56sdORWEoqg)
+* Prevent **F**lash **O**f **U**nstyled **C**ontent (FOUC) (and curly braces) by mixing `ng-bind` with `ng-cloak`
+* Nested Routes / Views? [Maybe...](https://github.com/angular-ui/router)
+* You can always do `<script id="some/partial.html" type="text/ng-template">` and angular will use it instead!
+* Escape the port in `$resource('example.com\\:8080')`
+* Angular watches the [input](https://developer.mozilla.org/en-US/docs/DOM/DOM_event_reference/input) event, not the 'change' event
+* Don't use jQuery to toggle crap. Just use a lot of variable flags inline: `<a ng-click="flags.open=!flags.open">...<div ng-class="{active:flags.open}">` 
+* If you're on Google Chrome install the Batarang extension, inspect a DOM element, and type `$scope` in the console
+* Checkout [AngularUI](http://angular-ui.github.com) for an awesome collection of directives (and even BETTER example code)
