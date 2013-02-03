@@ -1,5 +1,7 @@
 ### Navigation
 
+* [[Noob Handbook]]
+* [[Understanding Directives]]
 * [[AngularJS Extensions]]
 * [[Events]]
 * [[JSFiddle Examples]]
