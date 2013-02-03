@@ -15,3 +15,8 @@ You made the right choice citizen. Read everything you can find, starting with t
 * Don't use jQuery to toggle crap. Just use a lot of variable flags inline: `<a ng-click="flags.open=!flags.open">...<div ng-class="{active:flags.open}">` 
 * If you're on Google Chrome install the Batarang extension, inspect a DOM element, and type `$scope` in the console
 * Checkout [AngularUI](http://angular-ui.github.com) for an awesome collection of directives (and even BETTER example code)
+* For IE v8.0 or earlier you may want to [read this](http://docs.angularjs.org/guide/ie) and [use this](http://angular-ui.github.com/#ieshiv)
+* If you want to get rid of the `#` in your routes, search the docs for `html5mode`
+* You should try using the [AngularUI Passthru Directive (uiJq)](http://angular-ui.github.com/#directives-jq) before trying to roll your own
+* [Learn Javascript](http://bonsaiden.github.com/JavaScript-Garden/)
+* Get the [AngularJS CheatSheet](http://cheatography.com/proloser/cheat-sheets/angularjs/)
