@@ -22,3 +22,4 @@ You made the right choice citizen. Read everything you can find, starting with t
 * [Learn Javascript](http://bonsaiden.github.com/JavaScript-Garden/)
 * Get the [AngularJS CheatSheet](http://cheatography.com/proloser/cheat-sheets/angularjs/)
 * If you change `newVal` inside your `$scope.$watch` it could fire again (recursively?)
+* You should **ONLY** use `$scope.$apply` in non-angular events/callbacks. It _usually_ doesn't belong anywhere else.
