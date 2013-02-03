@@ -21,3 +21,4 @@ You made the right choice citizen. Read everything you can find, starting with t
 * You should try using the [AngularUI Passthru Directive (uiJq)](http://angular-ui.github.com/#directives-jq) before trying to roll your own
 * [Learn Javascript](http://bonsaiden.github.com/JavaScript-Garden/)
 * Get the [AngularJS CheatSheet](http://cheatography.com/proloser/cheat-sheets/angularjs/)
+* If you change `newVal` inside your `$scope.$watch` it could fire again (recursively?)
