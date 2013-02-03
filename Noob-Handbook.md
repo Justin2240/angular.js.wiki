@@ -4,7 +4,7 @@ You made the right choice citizen. Read everything you can find, starting with t
 * **DO NOT** perform DOM selection/traversal from the controller. The HTML hasn't rendered yet. Look up 'directives'
 * You will probably want [ng-bind-html-unsafe](http://docs.angularjs.org/api/ng.directive:ngBindHtmlUnsafe) sooner or later
 * `$scope.$watch` has a third parameter to monitor changes by value ([and not by reference](http://snook.ca/archives/javascript/javascript_pass))
-* Don't try to serialize the form or collect the input values manually. Just slap ng-model="data.myField" onto every form input you use and then take a gander at $scope.data when you finally need it.
+* Don't try to serialize the form or collect the input values manually. Just slap `ng-model="data.myField"` onto every form input you use and then take a gander at $scope.data when you finally need it.
 * $rootScope is essentially where you put ng-app. You can inject $rootScope into your bootstrap or services to add stuff that's accessible on all scopes.
 * [The difference between `module().factory()` and `module().service()`](https://groups.google.com/forum/?fromgroups#!topic/angular/56sdORWEoqg)
 * Prevent **F**lash **O**f **U**nstyled **C**ontent (FOUC) (and curly braces) by mixing `ng-bind` with `ng-cloak`
