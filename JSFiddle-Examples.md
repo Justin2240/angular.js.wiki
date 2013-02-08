@@ -11,7 +11,7 @@ http://jsfiddle.net/SAWsA/11/
 * angular-paste: Pasting tabular data to update scope variables. You can paste data from Excel directly onto the page. Uses jQuery so also shows how to change scope stuff on jQuery events:
 http://jsfiddle.net/psu9c/6/
 * Example showing a service invoking an initialisation method only once on startup (Pawel Kozlowski): http://jsfiddle.net/pkozlowski_opensource/H2ps5/
-* ng-grid - editable, templatable, full-featured grid http://timothyswt.github.com/ng-grid/
+* ng-grid - editable, templatable, full-featured grid http://angular-ui.github.com/ng-grid/
 * Example angular directive to format a numeric input with decimal marks (commas and points), handly to use with currency inputs (Erick Mendoza) : http://jsfiddle.net/odiseo/dj6mX/
 * Formatting date using MomentJS (http://momentjs.com/). Useful to show date returned via JSON in different format (such as ASP.NET JSON date format - "/Date(1352055184000)/") : http://jsfiddle.net/sumrak/6gYAz/2/
 * Example directive implementation that fits text in the width of an `overflow:hidden` block: http://jsfiddle.net/mortimerpa/AKXez/
