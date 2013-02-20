@@ -23,6 +23,6 @@ Upcoming AngularJS talks, meetups and hackathons.
 - **19 Mar -- London, UK**: [AngularJS-London Meetup] (http://www.meetup.com/AngularJS-London/events/100801762/)
 
 ## May
-- **29-31 May -- San Francisco, CA**: [Fluent 2012] (http://fluentconf.com/fluent2013) - (Misko Hevery)
+- **29-31 May -- San Francisco, CA**: [Fluent 2013] (http://fluentconf.com/fluent2013) - (Misko Hevery)
 
 _Got an AngularJS event or meetup that we should list here? Please let us know about it!_
