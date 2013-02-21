@@ -16,6 +16,7 @@ Upcoming AngularJS talks, meetups and hackathons.
 
 ## February 
 - **12 Feb -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/102051832/) - (Igor Minar)
+- **27 Feb -- Boston, MA**: [AngularJS-Boston Meetup] (http://www.meetup.com/AngularJS-Boston/events/100357342/) - (James Morrin)
 
 ## March
 - **1 Mar -- Shanghai, China**: [AngularJS-Shanghai Meetup] (http://www.meetup.com/Shanghai-Agile-Scrum-User-Group/events/103126982) - (Dale Lotts)
