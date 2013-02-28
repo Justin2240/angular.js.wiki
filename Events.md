@@ -22,6 +22,7 @@ Upcoming AngularJS talks, meetups and hackathons.
 - **1 Mar -- Shanghai, China**: [AngularJS-Shanghai Meetup] (http://www.meetup.com/Shanghai-Agile-Scrum-User-Group/events/103126982) - (Dale Lotts)
 - **14 Mar -- Charleston, SC**: [CodeShow] (http://www.chscodeshow.com/) - (Brian Ford)
 - **19 Mar -- London, UK**: [AngularJS-London Meetup] (http://www.meetup.com/AngularJS-London/events/100801762/)
+- **23 Mar -- Rome, IT**: [Codemotion] (http://rome.codemotionworld.com/) - (Pawel Kozlowski)
 
 ## May
 - **29-31 May -- San Francisco, CA**: [Fluent 2013] (http://fluentconf.com/fluent2013) - (Misko Hevery)
