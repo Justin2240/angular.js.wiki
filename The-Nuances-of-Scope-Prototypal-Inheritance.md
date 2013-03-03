@@ -1,12 +1,18 @@
 **Executive Summary:**
 
-A child scope normally prototypically inherits from its parent scope, but not always. One exception to this rule is a directive with `scope: { ... }` -- this creates an "isolate" scope that does not prototypically inherit. This construct is often used when creating a "reusable component" directive.
+In AngularJS, a child scope normally prototypically inherits from its parent scope. One exception to this rule is a directive that uses `scope: { ... }` -- this creates an "isolate" scope that does not prototypically inherit. This construct is often used when creating a "reusable component" directive.
 
-As for the nuances, scope inheritance is normally straightfoward... until you need **2-way data binding** (i.e., form elements, ng-model) in the child scope. Ng-repeat, ng-switch, and ng-include can trip you up if you try to bind to a **primitive** (e.g., number, string, boolean) in the parent scope from inside the child scope. It doesn't work the way most people expect it should work. The child scope gets its own property that hides/shadows the parent property of the same name. Your workarounds are
+Scope inheritance is normally straightforward, and you often don't even need to know it is happening... until you try **2-way data binding** (i.e., form elements, ng-model) **to a primitive** (e.g., number, string, boolean) defined on the parent scope from inside the child scope.  It doesn't work the way most people expect it should work.  What happens is that the child scope gets its own property that hides/shadows the parent property of the same name.  This is not something AngularJS is doing &ndash; this is how JavaScript prototypal inheritance works.  New AngularJS developers often do not realize that ng-repeat, ng-switch, ng-view and ng-include all create new child scopes, so the problem often shows up when these directives are involved.
 
-1. define objects in the parent for your model, then reference a property of that object in the child: parentObj.someProp
-2. use $parent.parentScopeProperty (not always possible, but easier than 1. where possible)
-3. define a function on the parent scope, and call it from the child, passing the primitive value up to the parent (not always possible)
+This issue with primitives can be easily avoided by following the "best practice" of [always have a '.' in your ng-models](http://www.youtube.com/watch?v=ZhfUv0spHCY&feature=youtu.be&t=30m) &ndash;  watch 3 minutes worth.  Misko demonstrates the primitive binding issue with ng-switch.  
+
+Having a '.' in your models will ensure that prototypal inheritance is in play.  So, use <br>
+`<input type="text" ng-model="someObj.prop1">` rather than <br>
+`<input type="text" ng-model="prop1">`.
+
+If you really want/need to use a primitive, there are two workarounds:
+ 1. Use `$parent.parentScopeProperty` in the child scope.  This will prevent the child scope from creating its own property.
+ 2. Define a function on the parent scope, and call it from the child, passing the primitive value up to the parent (not always possible)
 
 **The Details:**
 
@@ -21,7 +27,7 @@ As for the nuances, scope inheritance is normally straightfoward... until you ne
 
 ## <a id="JSproto"></a>JavaScript Prototypal Inheritance
 
-It is important to first have a solid understanding of prototypal inheritance, especially if you are coming from a server-side background and you are more failiar with class-ical inheritance. So let's review that first.
+It is important to first have a solid understanding of JavaScript prototypal inheritance, especially if you are coming from a server-side background and you are more failiar with class-ical inheritance. So let's review that first.
 
 Suppose parentScope has properties aString, aNumber, anArray, anObject, and aFunction. If childScope prototypically inherits from parentScope, we have:
 
