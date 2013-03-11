@@ -45,7 +45,7 @@ http://jsfiddle.net/psu9c/6/
 * Github project information directive (Jian Liao) : http://jsfiddle.net/jianliao/krYmq/
 * Github events api hack (Brad Phelan) : http://jsfiddle.net/aczBz
 * Game of life, coffeescript version (Brad Phelan): http://jsfiddle.net/CMM5w/4/
-* AngularJS AutoComplete (Without JQuery UI, Up-Down Keys still working on) : http://jsfiddle.net/ZguhP/
+* AngularJS AutoComplete (Without JQuery UI, Up-Down Keys still working on) : http://jsfiddle.net/ZguhP/195/
 * Edit in place example : http://jsfiddle.net/pkozlowski_opensource/yGGL2/3/
 * Comments with reply 'depth' example (Andy Joslin): http://plnkr.co/edit/YsBIVj
 * Form validation inside ng-repeat using ng-form (Pawel Kozlowski): http://jsfiddle.net/pkozlowski_opensource/rqARD/1/
