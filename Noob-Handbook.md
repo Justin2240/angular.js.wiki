@@ -10,7 +10,7 @@ You made the right choice citizen. Read everything you can find, starting with t
 * $rootScope is essentially where you put ng-app. You can inject $rootScope into your bootstrap or services to add stuff that's accessible on all scopes.
 * [The difference between `module().factory()` and `module().service()`](https://groups.google.com/forum/?fromgroups#!topic/angular/56sdORWEoqg)
 * Prevent **F**lash **O**f **U**nstyled **C**ontent (FOUC) (and curly braces) by mixing `ng-bind` with `ng-cloak`
-* Nested Routes / Views? [Maybe...](https://github.com/angular-ui/router)
+* Nested Routes / Views? [Maybe...](https://github.com/angular-ui/ui-router)
 * You can always do `<script id="some/partial.html" type="text/ng-template">` and angular will use it instead!
 * Escape the port in `$resource('example.com\\:8080')`
 * Angular watches the [input](https://developer.mozilla.org/en-US/docs/DOM/DOM_event_reference/input) event, not the 'change' event
