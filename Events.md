@@ -24,6 +24,11 @@ Upcoming AngularJS talks, meetups and hackathons.
 - **19 Mar -- London, UK**: [AngularJS-London Meetup] (http://www.meetup.com/AngularJS-London/events/100801762/)
 - **23 Mar -- Rome, IT**: [Codemotion] (http://rome.codemotionworld.com/) - (Pawel Kozlowski)
 
+## April
+- **4 Apr -- Tokyo, Japan**: [AngularJS-Japan-User-Group](https://sites.google.com/site/angularjsjp/study_20130404) - (Kenichi Kanai)
+
+
+
 ## May
 - **29-31 May -- San Francisco, CA**: [Fluent 2013] (http://fluentconf.com/fluent2013) - (Misko Hevery)
 
