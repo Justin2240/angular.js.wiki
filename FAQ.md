@@ -1,4 +1,4 @@
-_Editors: put 2 spaces at the end of a question to create a `<br>`
+_Editors: put 2 spaces at the end of a question to create a `<br>`_
 
 1. **Where can I find good learning resources?**  
 [[Learning Resources]]
