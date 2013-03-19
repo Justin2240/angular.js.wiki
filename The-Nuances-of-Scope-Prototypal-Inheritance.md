@@ -177,7 +177,7 @@ If item is a primitive (as in myArrayOfPrimitives), essentially a copy of the va
 
 ![ng-repeat primitive](http://i.stack.imgur.com/nLoiW.png)
 
-This ng-repeat will not work (like you want/expect it to). Typing into the textboxes changes the values in the gray boxes, which are only visible in the child scopes. What we want is for the inputs to affect the myArrayOfPrimitives array, not a child scope primitive property. To accomplish this, we need to change the model to be an array of objects.
+This ng-repeat will not work (like you want/expect it to).  In Angular 1.0.2 or earlier, typing into the textboxes changes the values in the gray boxes, which are only visible in the child scopes.  In Angular 1.0.3+, typing into the text boxes has no affect.  (See Artem's explanation as to why on [StackOverflow](http://stackoverflow.com/a/13723990/215945).) What we want is for the inputs to affect the myArrayOfPrimitives array, not a child scope primitive property. To accomplish this, we need to change the model to be an array of objects.
 
 So, if item is an object, a reference to the original object (not a copy) is assigned to the new child scope property. Changing the child scope property's value (i.e., using ng-model, hence `obj.num`) **does** change the object the parent scope references. So in the second ng-repeat above, we have:
 
