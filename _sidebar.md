@@ -2,6 +2,7 @@
 
 * [[Noob Handbook]]
 * [[Understanding Directives]]
+* [[When to use $scope.$apply()]]
 * [[AngularJS Extensions]]
 * [[Events]]
 * [[JSFiddle Examples]]
