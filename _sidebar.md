@@ -1,6 +1,6 @@
 ### Navigation
 
-* [[Noob Handbook]]
+* [[FAQ]]
 * [[Understanding Directives]]
 * [[When to use $scope.$apply()]]
 * [[AngularJS Extensions]]
