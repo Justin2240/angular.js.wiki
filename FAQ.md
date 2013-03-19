@@ -1,3 +1,7 @@
+_Editors: put 2 spaces at the end of a question to create a `<br>`
+
+1. **Where can I find good learning resources?**  
+[[Learning Resources]]
 1. **How do I access the DOM from a controller?**  
 **DO NOT** perform DOM selection/traversal from the controller. The HTML hasn't rendered yet. Look up 'directives'
 
@@ -22,7 +26,5 @@ You will probably want [ng-bind-html-unsafe](http://docs.angularjs.org/api/ng.di
 18. For IE v8.0 or earlier you may want to [read this](http://docs.angularjs.org/guide/ie) and [use this](http://angular-ui.github.com/#ieshiv)
 19. If you want to get rid of the `#` in your routes, search the docs for `html5mode`
 20. You should try using the [AngularUI Passthru Directive (uiJq)](http://angular-ui.github.com/#directives-jq) before trying to roll your own
-21. [Learn Javascript](http://bonsaiden.github.com/JavaScript-Garden/)
-22. Get the [AngularJS CheatSheet](http://cheatography.com/proloser/cheat-sheets/angularjs/)
 23. If you change `newVal` inside your `$scope.$watch` it could fire again (recursively?)
 24. You should **ONLY** use `$scope.$apply` in non-angular events/callbacks. It _usually_ doesn't belong anywhere else.
