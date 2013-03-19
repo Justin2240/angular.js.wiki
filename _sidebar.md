@@ -1,4 +1,4 @@
-#### Navigation
+### Navigation
 
 * [[FAQ]]
 * [[Understanding Directives]]
