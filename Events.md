@@ -23,6 +23,7 @@ Upcoming AngularJS talks, meetups and hackathons.
 - **14 Mar -- Charleston, SC**: [CodeShow] (http://www.chscodeshow.com/) - (Brian Ford)
 - **19 Mar -- London, UK**: [AngularJS-London Meetup] (http://www.meetup.com/AngularJS-London/events/100801762/)
 - **23 Mar -- Rome, IT**: [Codemotion] (http://rome.codemotionworld.com/) - (Pawel Kozlowski)
+- **28 Mar -- Hannover, Germany**: [HannoverJS] (http://hannoverjs.github.com/hannoverjs.de/#talks) - (Pascal Precht) 
 
 ## April
 - **4 Apr -- Tokyo, Japan**: [AngularJS-Japan-User-Group](https://sites.google.com/site/angularjsjp/study_20130404) - (Kenichi Kanai)
