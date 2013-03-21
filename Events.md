@@ -9,7 +9,7 @@ Upcoming AngularJS talks, meetups and hackathons.
 
 ## April
 - **4 Apr -- Tokyo, Japan**: [AngularJS-Japan-User-Group](https://sites.google.com/site/angularjsjp/study_20130404) - (Kenichi Kanai)
-- **2-3 Apr -- Philadelphia, PA **: [Philly ETE] (http://phillyemergingtech.com/2013/) - (Brian Ford and Lukas Ruebbelke)
+- **2-3 Apr -- Philadelphia, PA**: [Philly ETE] (http://phillyemergingtech.com/2013/) - (Brian Ford and Lukas Ruebbelke)
 - **9 Apr -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/108996762/) - (John Lindquist)
 
 ## May
