@@ -1,4 +1,4 @@
-Upcoming AngularJS talks, meetups and hackathons.
+Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless otherwise noted.
 
 ## March
 - **1 Mar -- Shanghai, China**: [AngularJS-Shanghai Meetup] (http://www.meetup.com/Shanghai-Agile-Scrum-User-Group/events/103126982) - (Dale Lotts)
@@ -6,7 +6,7 @@ Upcoming AngularJS talks, meetups and hackathons.
 - **19 Mar -- London, UK**: [AngularJS-London Meetup] (http://www.meetup.com/AngularJS-London/events/100801762/)
 - **23 Mar -- Rome, IT**: [Codemotion] (http://rome.codemotionworld.com/) - (Pawel Kozlowski)
 - **27 Mar -- London, UK**: [Devoxx UK] (http://www.devoxx.com/display/UK13/AngularJS+-+Extend+your+browser) - (Peter Bacon Darwin)
-- **27 Mar -- Paris, France**: [Devoxx FR (_en français_)] (http://www.devoxx.com/display/FR13/AngularJS%2C+ou+le+futur+du+developpement+Web) (Thierry Chatel)
+- **27 Mar -- Paris, France**: [Devoxx FR] (http://www.devoxx.com/display/FR13/AngularJS%2C+ou+le+futur+du+developpement+Web) (Thierry Chatel, _en français_)
 - **28 Mar -- Hannover, Germany**: [HannoverJS] (http://hannoverjs.github.com/hannoverjs.de/#talks) - (Pascal Precht) 
 
 ## April
