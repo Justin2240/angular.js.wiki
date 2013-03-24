@@ -27,7 +27,7 @@ If you really want/need to use a primitive, there are two workarounds:
 
 ## <a id="JSproto"></a>JavaScript Prototypal Inheritance
 
-It is important to first have a solid understanding of JavaScript prototypal inheritance, especially if you are coming from a server-side background and you are more failiar with class-ical inheritance. So let's review that first.
+It is important to first have a solid understanding of JavaScript prototypal inheritance, especially if you are coming from a server-side background and you are more familiar with classical inheritance. So let's review that first.
 
 Suppose parentScope has properties aString, aNumber, anArray, anObject, and aFunction. If childScope prototypically inherits from parentScope, we have:
 
