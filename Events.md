@@ -20,6 +20,6 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 
 ## June
 - **6-8 Jun -- Amsterdam, Netherlands**: [Dutch Mobile Conference] (http://www.mobileconference.nl/) - (Brian Ford)
-- **13-14 Jun -- Rennes, France** : [BreizhCamp 2013](http://www.breizhcamp.org/) - (Thierry LAU, Sébastien Letélié, Thierry Chatel) - (_in French_)
+- **13-14 Jun -- Rennes, France** : [BreizhCamp 2013](http://www.breizhcamp.org/) - (Thierry LAU, Sébastien Letélié, Thierry Chatel) - _in French_
 
 _Got an AngularJS event or meetup that we should list here? Please let us know about it!_
