@@ -13,17 +13,17 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 - **2-3 Apr -- Philadelphia, PA**: [Philly ETE] (http://phillyemergingtech.com/2013/) - (Brian Ford and Lukas Ruebbelke)
 - **4 Apr -- Tokyo, Japan**: [AngularJS-Japan-User-Group](https://sites.google.com/site/angularjsjp/study_20130404) - (Kenichi Kanai)
 - **9 Apr -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/108996762/) - (John Lindquist)
-- **9 Apr -- Rouen, France**: [NormandyJUG](http://www.normandyjug.org/2013/03/22/soiree-angularjs-et-le-futur-du-developpement-web-avec-sebastien-letelie/) - (Sébastien Letélié, _in french_) [github slides](http://github.com/sebmade/angprez2)
+- **9 Apr -- Rouen, France**: [NormandyJUG](http://www.normandyjug.org/2013/03/22/soiree-angularjs-et-le-futur-du-developpement-web-avec-sebastien-letelie/) - (Sébastien Letélié) [github slides] - _in French_(http://github.com/sebmade/angprez2)
 
 ## May
 - **1 May -- Boston, MA**: [AngularJS-Boston Meetup] (http://www.meetup.com/AngularJS-Boston/) - Demos and Lightning Talks
-- **15 May -- Grenoble, France**: [AlpesJUG, Battle Framework JS](https://plus.google.com/events/c5ev2lpi1uj05g86vm4a7mgtmv8?authkey=CKiS6vCejZPVPw) - (Sébastien Letélié for AngularJS, Philippe Charrière for Backbone, Paul Chavard for Ember)
+- **15 May -- Grenoble, France**: [AlpesJUG, Battle Framework JS](https://plus.google.com/events/c5ev2lpi1uj05g86vm4a7mgtmv8?authkey=CKiS6vCejZPVPw) - (Sébastien Letélié for AngularJS, Philippe Charrière for Backbone, Paul Chavard for Ember) - _in French_
 - **15-17 May -- San Francisco, CA**: [Google I/O 2013] (https://developers.google.com/events/io/) - (TBA)
 - **29-31 May -- San Francisco, CA**: [Fluent 2013] (http://fluentconf.com/fluent2013) - (Misko Hevery)
 
 ## June
 - **6-8 Jun -- Amsterdam, Netherlands**: [Dutch Mobile Conference] (http://www.mobileconference.nl/) - (Brian Ford)
 - **13-14 Jun -- Rennes, France** : [BreizhCamp 2013](http://www.breizhcamp.org/) - (Thierry LAU, Sébastien Letélié, Thierry Chatel) - _in French_
-- **28 Jun -- Strasbourg, France** : [KiwiParty 2013](http://www.kiwiparty.fr) - (Sébastien Letélié)
+- **28 Jun -- Strasbourg, France** : [KiwiParty 2013](http://www.kiwiparty.fr) - (Sébastien Letélié) - _in French_
 
 _Got an AngularJS event or meetup that we should list here? Please let us know about it!_
