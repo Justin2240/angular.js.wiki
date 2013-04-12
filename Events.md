@@ -13,6 +13,7 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 - **2-3 Apr -- Philadelphia, PA**: [Philly ETE] (http://phillyemergingtech.com/2013/) - (Brian Ford and Lukas Ruebbelke)
 - **4 Apr -- Tokyo, Japan**: [AngularJS-Japan-User-Group](https://sites.google.com/site/angularjsjp/study_20130404) - (Kenichi Kanai)
 - **9 Apr -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/108996762/) - (John Lindquist)
+- **9 Apr -- Rouen, France: [NormandyJUG](http://www.normandyjug.org/2013/03/22/soiree-angularjs-et-le-futur-du-developpement-web-avec-sebastien-letelie/) - (Sébastien Letélié, _in french_) [github slides](http://github.com/sebmade/angprez2)
 
 ## May
 - **1 May -- Boston, MA**: [AngularJS-Boston Meetup] (http://www.meetup.com/AngularJS-Boston/) - Demos and Lightning Talks
