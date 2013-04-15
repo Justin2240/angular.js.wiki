@@ -25,6 +25,7 @@ http://jsfiddle.net/psu9c/6/
 * (Yet another) tree directive, featuring nested scope inheritance (example also demonstrates $.ui.nestedSortable for drag/drop manipulation) - http://jsfiddle.net/furf/EJGHX/
 * Speech bubble example using transclude (AngluarJS-DC meetup) - http://jsfiddle.net/angularjsdc/gCPDs/
 * Glossary of Terms (AngularJS-DC meetup) showing a compile function - http://jsfiddle.net/angularjsdc/KRVSQ/
+* Parse URL - http://jsfiddle.net/PT5BG/4/
 
 ## Version 1.0.3
 * Example of using JSFiddle's /echo/ service for testing Ajax calls (Christopher Hiller): http://jsfiddle.net/boneskull/eDb2S/
