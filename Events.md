@@ -18,12 +18,15 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 
 ## May
 - **1 May -- Boston, MA**: [AngularJS-Boston Meetup] (http://www.meetup.com/AngularJS-Boston/) - Demos and Lightning Talks
+- **6 May -- Rennes, France**: [BreizhJUG] - (Thierry LAU) - _in French_
 - **15 May -- Grenoble, France**: [AlpesJUG, Battle Framework JS](https://plus.google.com/events/c5ev2lpi1uj05g86vm4a7mgtmv8?authkey=CKiS6vCejZPVPw) - (Sébastien Letélié for AngularJS, Philippe Charrière for Backbone, Paul Chavard for Ember) - _in French_
 - **15-17 May -- San Francisco, CA**: [Google I/O 2013] (https://developers.google.com/events/io/) - (TBA)
+- **23 May -- Luxembourg**: [YaJUG] - (Thierry LAU) - _in French_
 - **29-31 May -- San Francisco, CA**: [Fluent 2013] (http://fluentconf.com/fluent2013) - (Misko Hevery)
 
 ## June
 - **6-8 Jun -- Amsterdam, Netherlands**: [Dutch Mobile Conference] (http://www.mobileconference.nl/) - (Brian Ford)
+- **10 Jun -- Lille, France** : [Ch'ti JUG] - (Thierry LAU) - _in French_
 - **13-14 Jun -- Rennes, France** : [BreizhCamp 2013](http://www.breizhcamp.org/) - (Thierry LAU, Sébastien Letélié, Thierry Chatel) - _in French_
 - **28 Jun -- Strasbourg, France** : [KiwiParty 2013](http://www.kiwiparty.fr) - (Sébastien Letélié) - _in French_
 
