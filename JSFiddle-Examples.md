@@ -26,7 +26,7 @@ http://jsfiddle.net/psu9c/6/
 * Speech bubble example using transclude (AngluarJS-DC meetup) - http://jsfiddle.net/angularjsdc/gCPDs/
 * Glossary of Terms (AngularJS-DC meetup) showing a compile function - http://jsfiddle.net/angularjsdc/KRVSQ/
 * Parse URL - http://jsfiddle.net/PT5BG/4/
-* Media RSS reader - http://jsfiddle.net/BkXyQ/5/
+* Media RSS reader, retains scroll position between views - http://jsfiddle.net/BkXyQ/6/
 
 ## Version 1.0.3
 * Example of using JSFiddle's /echo/ service for testing Ajax calls (Christopher Hiller): http://jsfiddle.net/boneskull/eDb2S/
