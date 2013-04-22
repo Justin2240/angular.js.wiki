@@ -22,6 +22,7 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 - **9-11 May -- Berlin, Germany**: [Codemotion](http://berlin.codemotionworld.com/) - (Pawel Kozlowski)
 - **15 May -- Grenoble, France**: [AlpesJUG, Battle Framework JS](https://plus.google.com/events/c5ev2lpi1uj05g86vm4a7mgtmv8?authkey=CKiS6vCejZPVPw) - (Sébastien Letélié for AngularJS, Philippe Charrière for Backbone, Paul Chavard for Ember) - _in French_
 - **15-17 May -- San Francisco, CA**: [Google I/O 2013] (https://developers.google.com/events/io/) - (TBA)
+- **23-24 May -- Oslo, Norway**: [Web Rebels ☠] (http://webrebels.org/) - (Pawel Kozlowski)
 - **23 May -- Luxembourg**: [YaJUG] - (Thierry LAU) - _in French_
 - **29-31 May -- San Francisco, CA**: [Fluent 2013] (http://fluentconf.com/fluent2013) - (Misko Hevery)
 
