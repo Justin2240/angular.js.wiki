@@ -4,7 +4,7 @@ This document is a (tangential) attempt to explain how AngularJS directives and 
 
 ## Injecting, Compiling, and Linking functions
 
-When you create a directive, there are essentially up to 3 function layers for you to define[[1]](#footnotes):
+When you create a directive, there are essentially up to 3 function layers for you to define[1](#footnotes):
 
 ```js
 myApp.directive('uiJq', function InjectingFunction(){
