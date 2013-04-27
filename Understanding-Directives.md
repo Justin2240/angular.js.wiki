@@ -50,7 +50,7 @@ Even though you can evaluate variables and expressions by the time we hit our `L
 
 If you need to wait till your `$scope` data finishes loading try using [ui-if](http://angular-ui.github.com/#directives-if).
 
-## $element === angular.element() === jQuery()
+## $element === angular.element() === jQuery() === $()
 
 To make working with the DOM easier, AngularJS contains a miniaturized version of jQuery called jqlite. This emulates some of the core features of jQuery using an _almost_ identical API as jQuery. Any time you see an AngularJS DOM element, it will be the equivalent to a `jQuery()` wrapped DOM element.
 
