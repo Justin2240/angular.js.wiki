@@ -12,6 +12,8 @@ Pull Request [#1560](https://github.com/angular/angular.js/pull/1560): feat(rout
 
 Pull Request [#1634](https://github.com/angular/angular.js/pull/1634): Improved Angular routing in a backwards compatible way.
 
+Pull Request [#2571](https://github.com/angular/angular.js/pull/2571): Added hook for alternative route matching
+
 ## 2. Dynamic route templates / templateURLs
 
 [AngularJS] Is it possible to interpolate templateURL in $routeProvider?
