@@ -43,12 +43,28 @@ myApp.directive('uiJq', function InjectingFunction(){
 
 You can _only_ access data in `$scope` inside the **LinkingFunction**. Since the template logic may remove or duplicate elements, you can _only_ rely on the final DOM configuration in the **LinkingFunction**. You still _cannot_ rely upon **children** or **following-siblings** since they have not been linked yet.
 
-## Deferred Execution
-Even though you can evaluate variables and expressions by the time we hit our `LinkingFunction`, children DOM elements haven't been rendered yet. Sometimes jQuery plugins need to know the number and size of the DOM element's children (such as slideshows or layout managers like Isotope). To add support for these plugins, we may decide to delay the plugin's execution using [$timeout](http://docs.angularjs.org/api/ng.$timeout) or nested directives so that AngularJS can finish rendering the rest of the page.
+## Pre vs Post Linking Functions
+Anywhere you can use a `LinkingFunction()`, you can alternatively use an object with a pre and post linking function. [Oddly enough](https://github.com/angular/angular.js/issues/2592), a `LinkingFunction()` is a `PostLinkingFunction()` by default:
+```js
+link: function LinkingFunction($scope, $element, $attributes) { ... }
+...
+link: {
+  pre: function PreLinkingFunction($scope, $element, $attributes) { ... },
+  post: function PostLinkingFunction($scope, $element, $attributes) { ... },
+}
+```
+
+The difference is that `PreLinkingFunction()` will fire on the parent first, then child, and so on. A `PostLinkingFunction()` goes in reverse, firing on the child first, then parent, and so on. Here's a demo: http://plnkr.co/edit/qrDMJBlnwdNlfBqEEXL2?p=preview
+
+**When do I want this reverse `PostLinking` behavior?** Sometimes jQuery plugins need to know the number and size of children DOM element's (such as slideshows or layout managers like Isotope). There are a few ways to support these:
+
+* **(Worst)** Delay the plugin's execution using [$timeout](http://docs.angularjs.org/api/ng.$timeout)
+* Nested directives. If each child has a directive, it can  `require: '^parentDirective'` which will give you access to the `parentDirective` controller.
+  * If you use the `PreLinkingFunction()` on `parentDirective`, you can instantiate the container empty, and use then update it every time the 
 
 **This does _NOT_ accomodate for async changes such as loading `$scope` data via AJAX**
 
-If you need to wait till your `$scope` data finishes loading try using [ui-if](http://angular-ui.github.com/#directives-if).
+If you need to wait till your `$scope` data finishes loading try using [ui-if](http://angular-ui.github.com/#directives-if) to defer linking of a block of DOM.
 
 ## $element === angular.element() === jQuery() === $()
 
