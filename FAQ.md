@@ -31,3 +31,5 @@ You will probably want [ng-bind-html-unsafe](http://docs.angularjs.org/api/ng.di
 23. Bypass HTML5Mode for `<a href>` by adding `target="_self"`
 24. **How do I [`.preventDefault()`](http://api.jquery.com/event.preventDefault/) or [`.stopPropagation()`](http://api.jquery.com/event.stopPropagation/)?**  
 All `ng-click` and related bindings inject a `$event` object that you can call things like `.preventDefault()` or even pass the object to your methods
+25. **AngularJS doesn't work in my Chrome extension!**  
+You want to use [`ng-csp`](http://docs.angularjs.org/api/ng.directive:ngCsp)
