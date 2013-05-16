@@ -29,4 +29,5 @@ You will probably want [ng-bind-html-unsafe](http://docs.angularjs.org/api/ng.di
 21. If you change `newVal` inside your `$scope.$watch` it could fire again (recursively?).
 22. You should **ONLY** use `$scope.$apply` in non-angular events/callbacks. It _usually_ doesn't belong anywhere else.
 23. Bypass HTML5Mode for `<a href>` by adding `target="_self"`
-24. All `ng-click` and related bindings inject a `$event` object that you can call things like `.preventDefault()` or pass to your methods
+24. **How do I [`.preventDefault()`](http://api.jquery.com/event.preventDefault/) or [`.stopPropagation()`](http://api.jquery.com/event.stopPropagation/)?**
+All `ng-click` and related bindings inject a `$event` object that you can call things like `.preventDefault()` or even pass the object to your methods
