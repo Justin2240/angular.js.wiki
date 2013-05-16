@@ -28,3 +28,4 @@ You will probably want [ng-bind-html-unsafe](http://docs.angularjs.org/api/ng.di
 20. You should try using the [AngularUI Passthru Directive (uiJq)](http://angular-ui.github.com/#directives-jq) before trying to roll your own jQuery plugin wrapper directive.
 21. If you change `newVal` inside your `$scope.$watch` it could fire again (recursively?).
 22. You should **ONLY** use `$scope.$apply` in non-angular events/callbacks. It _usually_ doesn't belong anywhere else.
+23. Bypass HTML5Mode for `<a href>` by adding `target="_self"`
