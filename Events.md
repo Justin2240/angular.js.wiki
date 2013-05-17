@@ -30,7 +30,7 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 
 ## June
 - **6-8 Jun -- Amsterdam, Netherlands**: [Dutch Mobile Conference] (http://www.mobileconference.nl/) - (Brian Ford)
-- **10 Jun -- Lille, France** : [Ch'ti JUG] - (Thierry LAU, Sébastien Letélié) - _in French_
+- **10 Jun -- Lille, France** : [Ch'ti JUG](http://chtijug.org/angularjs-live-coding-10juin-sfeir-groupeadeo/) - (Thierry LAU, Sébastien Letélié) - _in French_
 - **13-14 Jun -- Rennes, France** : [BreizhCamp 2013](http://www.breizhcamp.org/) - (Thierry LAU, Sébastien Letélié, Thierry Chatel) - _in French_
 - **13-14 Jun -- Rennes, France** : [BreizhCamp 2013](http://www.breizhcamp.org/) - (Sébastien Prunier, Xavier Seignard) - _in French_
 - **28 Jun -- Strasbourg, France** : [KiwiParty 2013](http://www.kiwiparty.fr) - (Sébastien Letélié) - _in French_
