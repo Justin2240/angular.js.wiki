@@ -12,51 +12,68 @@ _Editors: put 2 spaces at the end of a question to create a `<br>`_
 Calling `angular.module('myApp', [])` will ALWAYS create a new module (and wipe out your existing one). Instead, make sure to call `angular.module('myApp')` with only 1 parameter to refer to an already created module.
 
 4. **How to render unescaped data?**  
-You will probably want [ng-bind-html-unsafe](http://docs.angularjs.org/api/ng.directive:ngBindHtmlUnsafe) sooner or later.
+[ng-bind-html-unsafe](http://docs.angularjs.org/api/ng.directive:ngBindHtmlUnsafe)
 
 5. **How can I watch when an array/object/ngResource query is modified?**  
 `$scope.$watch` has a third parameter to monitor changes by value ([and not by reference](http://snook.ca/archives/javascript/javascript_pass)).
 
-6. Don't try to serialize the form or collect the input values manually. Just slap `ng-model="data.myField"` onto every form input you use and then take a gander at `$scope.data` when you finally need it.
+6. **How can I serialize form data for submitting?**  
+**Don't**. Don't try to collect input values manually. Just attach `ng-model="data.myField"` onto every form input and take a gander at `$scope.data` when you finally need it.
 
-7. Always have a '.' in your ng-models.  [Misko best practice](http://www.youtube.com/watch?v=ZhfUv0spHCY&feature=youtu.be&t=30m).
+7. Always have a '.' in your ng-models.  
+[Misko best practice](http://www.youtube.com/watch?v=ZhfUv0spHCY&feature=youtu.be&t=30m).
 
-8. $rootScope is essentially where you put ng-app. You can inject $rootScope into your bootstrap or services to add stuff that should be accessible on all scopes.
+8. **How should I access the scope from providers (services)?**  
+`$rootScope` is equivalent to the `ng-app` tag and can be injected into your bootstrap or services to add functions and values accessible on all scopes. **Try to avoid abusing this as much as possible**
 
-9. [The difference between `module().factory()` and `module().service()`](https://groups.google.com/forum/?fromgroups#!topic/angular/56sdORWEoqg).
+9. **What is the difference between `module().factory()` and `module().service()`?**  
+[Checkout this discussion thread](https://groups.google.com/forum/?fromgroups#!topic/angular/56sdORWEoqg).
 
-10. Prevent **F**lash **O**f **U**nstyled **C**ontent (FOUC) (and curly braces) by mixing `ng-bind` with `ng-cloak`.
+10. **How do I prevent **F**lash **O**f **U**nstyled **C**ontent (FOUC) (and curly braces)?**  
+Leverage [`ng-bind`](http://docs.angularjs.org/api/ng.directive:ngBind) instead of `{{}}` and [`ng-cloak`](http://docs.angularjs.org/api/ng.directive:ngCloak) in a few places
 
-11. Nested Routes / Views? [Maybe...](https://github.com/angular-ui/ui-router)
+11. **Nested Routes / Views?**  
+[Maybe...](https://github.com/angular-ui/ui-router)
 
-12. You can always do `<script id="some/partial.html" type="text/ng-template">` and angular will use it instead!
+12. **Can I specify templates or partials inline?**  
+**Yes!** You can always do `<script id="some/partial.html" type="text/ng-template">` and angular will use it instead!
 
-13. Escape the port in `$resource('example.com\\:8080')`
+13. **How do I use a port in my `ngResource` url?**  
+Escape it: `$resource('example.com\\:8080')`
 
-14. Angular watches the [input](https://developer.mozilla.org/en-US/docs/DOM/DOM_event_reference/input) event, not the 'change' event.
+14. **Why do plugins that trigger the `change` event not seem to work?**  
+Angular watches the [input](https://developer.mozilla.org/en-US/docs/DOM/DOM_event_reference/input) event, not the 'change' event.
 
 15. Don't use jQuery to toggle crap. Just use a lot of variable flags inline: `<a ng-click="flags.open=!flags.open">...<div ng-class="{active:flags.open}">` 
 
-16. If you're on Google Chrome, install the Batarang extension, inspect a DOM element, and type `$scope` in the console.
+16. **How can I view the scope from the DOM inspector?**  
+**Google Chrome:** install the [Batarang extension](https://chrome.google.com/webstore/detail/angularjs-batarang/ighdmehidhipcmcojjgiloacoafjmpfk?utm_source=chrome-ntp-icon), inspect a DOM element, _then_ type `$scope` in the console  
+**Firefox / Firebug:** inspect a DOM element, _then_ type `angular.element($0).scope()` (or `$($0).scope()`) in the console
 
-17. Checkout [AngularUI](http://angular-ui.github.com) for an awesome collection of directives (and even BETTER example code).
+17. **Do you have any good directive samples / libraries?**  
+[AngularUI](http://angular-ui.github.com) is an awesome collection of AngularJS tools (and even BETTER example code).
 
-18. For IE v8.0 or earlier you may want to [read this](http://docs.angularjs.org/guide/ie) and [use this](http://angular-ui.github.com/#ieshiv).
+18. **Internet Explorer!?!**  
+For IE v8.0 or earlier you may want to [read this](http://docs.angularjs.org/guide/ie) and [use this](http://angular-ui.github.com/#ieshiv).
 
-19. If you want to get rid of the `#` in your routes, search the docs for `html5mode`.
+19. **Do I have to use the `#` for the router?**  
+[`$locationProvider`](http://docs.angularjs.org/api/ng.$locationProvider)
 
 20. You should try using the [AngularUI Passthru Directive (uiJq)](http://angular-ui.github.com/#directives-jq) before trying to roll your own jQuery plugin wrapper directive.
 
-21. If you change `newVal` inside your `$scope.$watch` it could fire again (recursively?).
+21. **Why is my `$scope.$watch()` firing recursively?**  
+If you change `newVal` inside your `$scope.$watch(newVal, oldVal)` it could fire again (recursively?). After a `$watch()` is runs, the `$scope` is re-evaluated and relevant watchers will be re-triggered.
 
-22. You should **ONLY** use `$scope.$apply` in non-angular events/callbacks. It _usually_ doesn't belong anywhere else.
+22. **When should I use `$scope.$apply()`?**  
+[You should **ONLY** use `$scope.$apply` in non-angular events/callbacks. It _usually_ doesn't belong anywhere else.](https://github.com/angular/angular.js/wiki/When-to-use-$scope.$apply())
 
-23. Bypass HTML5Mode for `<a href>` by adding `target="_self"`
+23. **With `html5mode` enabled, how do I get the default `<a href>` behavior back?**
+If you want a link to cause a full page refresh then add `target="_self"` to your `<a>` tag
 
 24. **How do I [`.preventDefault()`](http://api.jquery.com/event.preventDefault/) or [`.stopPropagation()`](http://api.jquery.com/event.stopPropagation/)?**  
 All `ng-click` and related bindings inject a `$event` object that you can call things like `.preventDefault()` or even pass the object to your methods
 
-25. **AngularJS doesn't work in my Chrome extension!**  
+25. **AngularJS isn't working in my Chrome extension!**  
 You want to use [`ng-csp`](http://docs.angularjs.org/api/ng.directive:ngCsp)
 
 ## Testing
