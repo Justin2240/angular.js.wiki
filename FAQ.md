@@ -1,6 +1,6 @@
 _Editors: put 2 spaces at the end of a question to create a `<br>`_
 
-(There's a new [Testing](#testing) section below)
+(There's a new [Testing](FAQ#testing) section below)
 
 1. **Where can I find good learning resources?**  
 [[Learning Resources]]
