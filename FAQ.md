@@ -43,3 +43,6 @@ You must add a `$scope.$apply()` for these to process
 
 2. **Jasmine `spyOn()` is not executing the spy'd function**  
 Not necessarily an AngularJS question, but you need to append `.andCallThrough()`
+
+3. **How do I test async code?**  
+Focus on creating mocks (fake objects / functions) that let you flush the async stuff synchronously. `$timeout` has a `.flush()` method specifically for this reason, just remember to add a `$scope.$apply()` too.   If that still doesn't work, look up Jasmine's `runs()` and `waits()` functions.
