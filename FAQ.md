@@ -6,7 +6,6 @@ _Editors: put 2 spaces at the end of a question to create a `<br>`_
 [[Learning Resources]]
 1. **How do I access the DOM from a controller?**  
 **DO NOT** perform DOM selection/traversal from the controller. The HTML hasn't rendered yet. Look up 'directives'.
-
 2. **Why does angular say my controllers/directives/etc are missing?**  
 Calling `angular.module('myApp', [])` will ALWAYS create a new module (and wipe out your existing one). Instead, make sure to call `angular.module('myApp')` with only 1 parameter to refer to an already created module.
 3. **How to render unescaped data?**  
@@ -46,3 +45,6 @@ Not necessarily an AngularJS question, but you need to append `.andCallThrough()
 
 3. **How do I test async code?**  
 Focus on creating mocks (fake objects / functions) that let you flush the async stuff synchronously. `$timeout` has a `.flush()` method specifically for this reason, just remember to add a `$scope.$apply()` too.   If that still doesn't work, look up Jasmine's `runs()` and `waits()` functions.
+
+4. **How does `module()` and `inject()` work?**  
+You can call `module()` as many times as you want, and spin up as many unrelated modules as you want at time **BEFORE** your very first `inject()` is called. All subsequent calls to `module()` afterwards will either behave incorrectly or fail. If you load modules that contain assets with the same name, the last module to have loaded for that specific test will take precedence. This is a useful and simplistic way to load mock assets.
