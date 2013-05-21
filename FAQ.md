@@ -1,5 +1,7 @@
 _Editors: put 2 spaces at the end of a question to create a `<br>`_
 
+(There's a new [Testing](#testing) section below)
+
 1. **Where can I find good learning resources?**  
 [[Learning Resources]]
 1. **How do I access the DOM from a controller?**  
@@ -33,3 +35,11 @@ You will probably want [ng-bind-html-unsafe](http://docs.angularjs.org/api/ng.di
 All `ng-click` and related bindings inject a `$event` object that you can call things like `.preventDefault()` or even pass the object to your methods
 25. **AngularJS doesn't work in my Chrome extension!**  
 You want to use [`ng-csp`](http://docs.angularjs.org/api/ng.directive:ngCsp)
+
+## Testing
+
+1. **Rejecting / Resolving a `$q.defer()` doesn't go through**  
+You must add a `$scope.$apply()` for these to process
+
+2. **Jasmine `spyOn()` is not executing the spy'd function**  
+Not necessarily an AngularJS question, but you need to append `.andCallThrough()`
