@@ -6,7 +6,7 @@ _Editors: put 2 spaces at the end of a question to create a `<br>`_
 [[Learning Resources]]
 
 2. **How do I access the DOM from a controller?**  
-**DO NOT** perform DOM selection/traversal from the controller. The HTML hasn't rendered yet. Look up 'directives'.
+**DON'T.** The HTML hasn't rendered yet. You want [directives](http://docs.angularjs.org/guide/directive).
 
 3. **Why does angular say my controllers/directives/etc are missing?**  
 Calling `angular.module('myApp', [])` will ALWAYS create a new module (and wipe out your existing one). Instead, make sure to call `angular.module('myApp')` with only 1 parameter to refer to an already created module.
