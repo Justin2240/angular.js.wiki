@@ -3,7 +3,7 @@ _Editors: put 2 spaces at the end of a question to create a `<br>`_
 (There's a new [Testing](FAQ#testing) section below)
 
 1. **Where can I find good learning resources?**  
-[[Learning Resources]]
+[[Resources]]
 
 2. **How do I access the DOM from a controller?**  
 **DO NOT** perform DOM selection/traversal from the controller. The HTML hasn't rendered yet. Look up 'directives'.
