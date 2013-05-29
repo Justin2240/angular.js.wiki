@@ -6,6 +6,7 @@
 ### Tools
 1. [ngmodules.org plugin directory](http://ngmodules.org)
 2. [AngularJS CheatSheet](http://cheatography.com/proloser/cheat-sheets/angularjs/)
+3. [Jasmine CheatSheet](http://tobyho.com/2011/12/15/jasmine-spy-cheatsheet/)
 4. [Offline Docs (OSX)](https://itunes.apple.com/us/app/dash-docs-snippets/id458034879?mt=12)
 
 ### AngularJS Adapters
