@@ -1,4 +1,16 @@
+## General Learning
 1. [Javascript Gotchas](http://bonsaiden.github.com/JavaScript-Garden/)
-2. [AngularJS CheatSheet](http://cheatography.com/proloser/cheat-sheets/angularjs/)
 3. [Video Walkthroughs](http://egghead.io/)
+
+## Tools
+1. [ngmodules.org plugin directory](http://ngmodules.org)
+2. [AngularJS CheatSheet](http://cheatography.com/proloser/cheat-sheets/angularjs/)
 4. [Offline Docs (OSX)](https://itunes.apple.com/us/app/dash-docs-snippets/id458034879?mt=12)
+
+## AngularJS Adapters
+
+1. [jQuery Mobile](https://github.com/tigbro/jquery-mobile-angular-adapter)  
+Demo: http://jsfiddle.net/tigbro/Du2DY/ | http://tigbro.github.com/todo-mobile/
+
+2. [Sencha Touch](https://github.com/tigbro/sencha-touch-angular-adapter)  
+Demo: http://tigbro.github.com/todo-mobile/
