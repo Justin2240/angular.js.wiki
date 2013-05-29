@@ -1,12 +1,12 @@
 ### Navigation
 
+* [[Events Calendar]]
+* [[Resources]]
 * [[FAQ]]
-* [[Learning Resources]]
-* [[Understanding Directives]]
-* [[When to use $scope.$apply()]]
+  * [[Understanding Directives]]
+  * [[When to use $scope.$apply()]]
+  * [[The Nuances of Scope Prototypal Inheritance]]
 * [[AngularJS Extensions]]
-* [[Events]]
 * [[JSFiddle Examples]]
 * [[Projects using AngularJS]]
 * [[Design Discussions]]
-* [[The Nuances of Scope Prototypal Inheritance]]
