@@ -1,6 +1,6 @@
 ### Navigation
 
-* [[Events Calendar]]
+* [[Upcoming Events]]
 * [[Resources]]
   * [[JSFiddle Examples]]
 * [[FAQ]]
