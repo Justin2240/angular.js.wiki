@@ -5,7 +5,7 @@
   * [[JSFiddle Examples]]
 * [[FAQ]]
   * [[Understanding Directives]]
-  * [[Understanding providers]]
+  * [[Understanding Providers]]
   * [[When to use $scope.$apply()]]
   * [[The Nuances of Scope Prototypal Inheritance]]
 * [[Projects using AngularJS]]
