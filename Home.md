@@ -3,8 +3,8 @@
   * [[JSFiddle Examples]]
 * [[FAQ]]
   * [[Understanding Directives]]
-  * [[Understanding Providers]] (needs work)
   * [[Understanding Scopes]]
+  * [[Understanding Dependency Injection]]
   * [[When to use $scope.$apply()]]
 * [[Projects using AngularJS]]
 * [[Design Discussions]]
