@@ -11,7 +11,7 @@ Calling `angular.module('myApp', [])` will ALWAYS create a new module (and wipe 
 4. **How to render unescaped data?**  
 [ng-bind-html-unsafe](http://docs.angularjs.org/api/ng.directive:ngBindHtmlUnsafe)
 
-5. **How can I watch when an array/object/ngResource query is modified?**  
+5. **How can I watch when an array/object/$resource-result is modified?**  
 `$scope.$watch` has a third parameter to monitor changes by value ([and not by reference](http://snook.ca/archives/javascript/javascript_pass)).
 
 6. **How can I serialize form data for submitting?**  
