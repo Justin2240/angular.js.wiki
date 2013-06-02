@@ -17,11 +17,12 @@ Calling `angular.module('myApp', [])` will ALWAYS create a new module (and wipe 
 6. **How can I serialize form data for submitting?**  
 **Don't**. Don't try to collect input values manually. Just attach `ng-model="data.myField"` onto every form input and take a gander at `$scope.data` when you finally need it.
 
-7. Always have a '.' in your ng-models.  
+7. **Always have a '.' in your ng-models.**  
 [Misko best practice](http://www.youtube.com/watch?v=ZhfUv0spHCY&feature=youtu.be&t=30m).
 
-8. **How should I access the scope from providers (services)?**  
-`$rootScope` is equivalent to the `ng-app` tag and can be injected into your bootstrap or services to add functions and values accessible on all scopes. **Try to avoid abusing this as much as possible**
+8. **How should I access the scope from services?**  
+`$rootScope` is equivalent to the `ng-app` tag and can be injected into your bootstrap or services to add functions and values accessible on all scopes.  
+**NOTE: avoid doing this - it's the equivalent to defining global variables**
 
 9. **What is the difference between `module().factory()` and `module().service()`?**  
 [Checkout this discussion thread](https://groups.google.com/forum/?fromgroups#!topic/angular/56sdORWEoqg).
