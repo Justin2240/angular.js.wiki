@@ -29,6 +29,7 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 - **29-31 May -- San Francisco, CA**: [Fluent 2013] (http://fluentconf.com/fluent2013) - (Misko Hevery)
 
 ## June
+- **5 Jun -- Boston, MA**: [AngularJS-Boston Meetup] (http://www.meetup.com/AngularJS-Boston/) - No Excuses! Local dev environment setup with Deployd and sample app
 - **6-8 Jun -- Amsterdam, Netherlands**: [Dutch Mobile Conference] (http://www.mobileconference.nl/) - (Brian Ford)
 - **10 Jun -- Lille, France** : [Ch'ti JUG](http://chtijug.org/angularjs-live-coding-10juin-sfeir-groupeadeo/) - (Thierry LAU, Sébastien Letélié, Thierry Chatel) - _in French_
 - **11 Jun -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/120927882/) - "AngularJS 1.2 and Beyond"
