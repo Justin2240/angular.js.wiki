@@ -74,6 +74,21 @@ All `ng-click` and related bindings inject a `$event` object that you can call t
 25. **AngularJS isn't working in my Chrome extension!**  
 You want to use [`ng-csp`](http://docs.angularjs.org/api/ng.directive:ngCsp)
 
+26. **How do I cachebust $http and html partials?**  
+```js
+myAppModule.config(function($routeProvider, $provide) {
+  $provide.decorator('$http', function($delegate){
+    var get = $delegate.get;
+    $delegate.get = function(url, config){
+      url += (url.indexOf('?') !== -1) ? '?' : '&';
+      url += 'v=' + cacheBustVersion;
+      return get(url, config);
+    };
+    return $delegate;
+  };
+});
+```
+
 ## Testing
 
 1. **Rejecting / Resolving a `$q.defer()` doesn't go through**  
