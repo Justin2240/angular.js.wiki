@@ -91,12 +91,48 @@ Lets say you want to use a 3rd-party directive, but you want to extend it withou
 ### Global Configurations
 Some well-designed directives (such as those found in AngularUI) can be configured globally so that you do not have to pass in your options into every instance.
 ### Require Directives
-Create a new directive that assumes the first directive has already been applied. You can require it on a parent DOM element, OR on the same DOM element. If you need to access functionality found in the primary directive, make it exposed via the directive controller (this may require submitting a Pull Request or feature request to the plugin developer).
+Create a new directive that assumes the first directive has already been applied. You can require it on a parent DOM element, OR on the same DOM element. If you need to access functionality found in the primary directive, make it exposed via the directive controller (this may require submitting a Pull Request or feature request to the plugin developer).  
+```js
+// <div a b></div>
+ui.directive('a', function(){
+  return {
+    controller: function(){
+      this.data = {}
+      this.changeData = function( ... ) { ... }
+    },
+    link: ($scope, $element, $attributes, controller) {
+      controller.data = { ... }
+    }
+  }
+})
+myApp.directive('b', function(){
+  return {
+    require: 'a',
+    link: ($scope, $element, $attributes, aController) {
+      aController.changeData()
+      aController.data = { ... }
+    }
+  }
+})
+```
 ### Stacking Directives
 You can create a new directive with the exact same name as the original directive. Both directives will be executed. However, you can use the priority to control which directive fires first (again, may require a Pull Request or feature request)
+```js
+// <div a></div>
+ui.directive('a', ... )
+myApp.directive('a', ... )
+```
 ### Templating
 You can leverage `<ng-include>` or simply create a directive that generates the HTML with the primary directive attached.
-
+```js
+// <div b></div>
+ui.directive('a', ... )
+myApp.directive('a', function(){
+  return {
+    template: '<div a="someOptions"></div>'
+  }
+})
+```
 ## Footnotes
 
 1. A [transcluding function](http://docs.angularjs.org/guide/directive) is actually a 4th layer, but this is not used by uiJq
