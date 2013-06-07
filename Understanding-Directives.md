@@ -127,7 +127,7 @@ You can leverage `<ng-include>` or simply create a directive that generates the 
 ```js
 // <div b></div>
 ui.directive('a', ... )
-myApp.directive('a', function(){
+myApp.directive('b', function(){
   return {
     template: '<div a="someOptions"></div>'
   }
