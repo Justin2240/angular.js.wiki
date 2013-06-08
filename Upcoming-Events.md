@@ -22,7 +22,7 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 - **6 May -- Rennes, France**: [BreizhJUG](https://plus.google.com/u/0/events/cohdphfg9jvvu0p9m65rbb0qqo4) - (Thierry LAU) - _in French_ [View slides](http://lauterry.github.io/slides-prez-angular/#/)
 - **9-11 May -- Berlin, Germany**: [Codemotion](http://berlin.codemotionworld.com/) - (Pawel Kozlowski)
 - **15 May -- Grenoble, France**: [AlpesJUG, Battle Framework JS](https://plus.google.com/events/c5ev2lpi1uj05g86vm4a7mgtmv8?authkey=CKiS6vCejZPVPw) - (Sébastien Letélié for AngularJS, Philippe Charrière for Backbone, Paul Chavard for Ember) - _in French_
-- **16 May -- Paris, France**: [IppEvent](http://ippevent-angularjs-es2005.eventbrite.fr/?rank=1) - (Thierry LAU, Sébastien Letélié, Patrick Aljord) - _in French_ [View slides](http://lauterry.github.io/slides-prez-angular-filters/#/)
+- **16 May -- Paris, France**: [IppEvent](http://blog.ippon.fr/2013/06/05/les-videos-de-lippevent-angularjs-sont-disponibles-en-ligne/) - (Thierry LAU, Sébastien Letélié, Patrick Aljord) - _in French_ [View slides](http://lauterry.github.io/slides-prez-angular-filters/#/)
 - **15-17 May -- San Francisco, CA**: [Google I/O 2013] (https://developers.google.com/events/io/) - (TBA)
 - **23-24 May -- Oslo, Norway**: [Web Rebels ☠] (http://webrebels.org/) - (Pawel Kozlowski)
 - **23 May -- Luxembourg**: [YaJUG](http://www.yajug.org/confluence/display/Public/Future+Events) - (Thierry LAU) - _in French_
