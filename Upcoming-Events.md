@@ -38,7 +38,7 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 - **13-14 Jun -- Rennes, France** : [BreizhCamp 2013](http://www.breizhcamp.org/) - (Sébastien Prunier, Xavier Seignard) - _in French_
 - **19 Jun -- Toronto, Canada**: [Inaugural AngularJS Toronto Meetup] (http://www.meetup.com/AngularJS-Toronto/events/119912512/) - (Nick Van Weerdenburg)
 - **19 Jun -- Paris, France** : [Inaugural AngularJS Paris Meetup](http://www.meetup.com/AngularJS-Paris/events/122000572/) - (LAU Thierry) - _in French_
-- **24 Jun -- Paris, France** : [Meetup HTML5]() - (Thierry LAU) - _in French_
+- **24 Jun -- Paris, France** : [Meetup HTML5 France](http://www.meetup.com/France-HTML5-User-Group/events/124061172/) - (Thierry LAU) - _in French_
 - **28 Jun -- Strasbourg, France** : [KiwiParty 2013](http://www.kiwiparty.fr) - (Sébastien Letélié) - _in French_
 
 
