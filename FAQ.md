@@ -28,7 +28,7 @@ Calling `angular.module('myApp', [])` will ALWAYS create a new module (and wipe 
 [Checkout this discussion thread](https://groups.google.com/forum/?fromgroups#!topic/angular/56sdORWEoqg).
 
 10. **How do I prevent **F**lash **O**f **U**nstyled **C**ontent (FOUC) (and curly braces)?**  
-Leverage [`ng-bind`](http://docs.angularjs.org/api/ng.directive:ngBind) instead of `{{}}` and [`ng-cloak`](http://docs.angularjs.org/api/ng.directive:ngCloak) in a few places
+Leverage [`ng-bind`](http://docs.angularjs.org/api/ng.directive:ngBind) instead of `{{...}}` and [`ng-cloak`](http://docs.angularjs.org/api/ng.directive:ngCloak) in a few places
 
 11. **Why isn't `<a ng-click="go({{myVal}})">` working?**  
 The only `ng-*` attributes that require `{{...}}` is `ng-src` and `ng-href` because the final result must be a string, _not_ an expression. All others will work without.
