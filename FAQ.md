@@ -105,3 +105,6 @@ Focus on creating mocks (fake objects / functions) that let you flush the async 
 
 4. **How does `module()` and `inject()` work?**  
 You can call `module()` as many times as you want, and spin up as many unrelated modules as you want at time **BEFORE** your very first `inject()` is called. All subsequent calls to `module()` afterwards will either behave incorrectly or fail. If you load modules that contain assets with the same name, the last module to have loaded for that specific test will take precedence. This is a useful and simplistic way to load mock assets.
+
+5. **How can I mock or modify services?**  
+Call `module()` and pass [`$provide`](http://docs.angularjs.org/api/AUTO.$provide) to a callback. Use [`$provide.decorator()`](http://docs.angularjs.org/api/AUTO.$provide#decorator) as an easy way to manipulate or replace services before they get injected into other services! Alternatively, you could just create `myApp.mocks.myService` modules that contain mock services with the identical names to their originals and load it on-demand. The last module you load will take precedence.
