@@ -1,6 +1,7 @@
 * [[Upcoming Events]]
 * [[Resources]]
   * [[JSFiddle Examples]]
+  * [[Instructor-led and online training/courses]]
 * [[FAQ]]
   * [[Understanding Directives]]
   * [[Understanding Scopes]]
