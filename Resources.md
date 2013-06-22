@@ -2,6 +2,7 @@
 1. [Javascript Gotchas](http://bonsaiden.github.com/JavaScript-Garden/)
 3. [Video Walkthroughs](http://egghead.io/)
 3. [[JSFiddle Examples]]
+4. [AngularJS-Learning](https://github.com/jmcunningham/AngularJS-Learning) from jmcunningham
 
 ### Tools
 1. [ngmodules.org plugin directory](http://ngmodules.org)
