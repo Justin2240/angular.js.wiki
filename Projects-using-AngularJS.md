@@ -10,6 +10,7 @@ Launched sites:
 * http://m.everymote.com - a smarter controll system, see http://www.everymote.com
 * https://rws-fishy-tags.herokuapp.com/ - a facebook app for tagging friend in a picture.
 * http://learni.st/ - a social learning platform
+* http://zuigo.com/ - a platform for organizing events (angular + rails4)
 
 List of projects / examples
 
