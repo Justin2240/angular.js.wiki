@@ -5,7 +5,7 @@ List of folks who offer AngularJS courses.
 | --- | --- | --- |
 | [AngularJS](http://www.codeschool.com/code_tv/angularjs-part-1) | AngularJS, the Superheroic JavaScript MVW Framework, simplifies many of the challenges associated with developing single-page web applications. In part one of this series, we'll cover the basics of using AngularJS within a Rails application. | c<>deschool |
 | [AngularJS](http://www.egghead.io/) | The basics of AngularJS in bite-size chunks. | Egghead Videos
-
+| [Easier JavaScript Apps with AngularJS](https://tutsplus.com/course/easier-js-apps-with-angular/) | Covers many of the AngularJS features and idioms including built-in directives, filters, routing, modules and talking to servers | Tuts+ |
 # Instructor-led training
 | Company | Description | Contact |
 | --- | --- | --- |
