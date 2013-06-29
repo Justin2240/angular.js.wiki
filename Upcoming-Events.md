@@ -41,5 +41,7 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 - **24 Jun -- Paris, France** : [Meetup HTML5 France](http://www.meetup.com/France-HTML5-User-Group/events/124061172/) - (Thierry LAU) - _in French_
 - **28 Jun -- Strasbourg, France** : [KiwiParty 2013](http://www.kiwiparty.fr) - (Sébastien Letélié) - _in French_
 
+##July
+- **9 July -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/127025542/) - "Realtime Web Apps with AngularJS and Firebase"
 
 _Got an AngularJS event or meetup that we should list here? Please let us know about it!_
