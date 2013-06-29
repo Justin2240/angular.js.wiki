@@ -44,4 +44,5 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 ##July
 - **9 July -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/127025542/) - "Realtime Web Apps with AngularJS and Firebase"
 
+
 _Got an AngularJS event or meetup that we should list here? Please let us know about it!_
