@@ -42,6 +42,7 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 - **28 Jun -- Strasbourg, France** : [KiwiParty 2013](http://www.kiwiparty.fr) - (Sébastien Letélié) - _in French_
 
 ##July
+- **3 July -- Tokyo, Japan**: [ng-mtg #3] (http://atnd.org/event/E0017295) - (Kenichi Kanai)
 - **9 July -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/127025542/) - "Realtime Web Apps with AngularJS and Firebase"
 
 
