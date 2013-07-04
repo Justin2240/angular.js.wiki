@@ -6,6 +6,7 @@ Please edit and add!
 Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 ## Version 1.1.0
+* Dynamic form fields (buele) http://jsfiddle.net/buele/nYzjY/
 * Some text filters (Alan Löffler) http://jsfiddle.net/VX5LE/4/
 * Some samples for combination of Search and pagination
 http://jsfiddle.net/SAWsA/11/
