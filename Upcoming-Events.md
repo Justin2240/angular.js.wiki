@@ -25,7 +25,7 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 - **16 May -- Paris, France**: [IppEvent](http://blog.ippon.fr/2013/06/05/les-videos-de-lippevent-angularjs-sont-disponibles-en-ligne/) - (Thierry LAU, Sébastien Letélié, Patrick Aljord) - _in French_ [View slides](http://lauterry.github.io/slides-prez-angular-filters/#/)
 - **15-17 May -- San Francisco, CA**: [Google I/O 2013] (https://developers.google.com/events/io/) - (TBA)
 - **23-24 May -- Oslo, Norway**: [Web Rebels ☠] (http://webrebels.org/) - (Pawel Kozlowski)
-- **23 May -- Luxembourg**: [YaJUG](http://www.yajug.org/confluence/display/Public/Future+Events) - (Thierry LAU) - _in French_
+- **23 May -- Luxembourg**: [YaJUG](http://www.yajug.org/confluence/display/Public/Future+Events) - (Thierry LAU) - _in French_ - [http://parleys.com/play/51d5d9c8e4b0354ac31ac3ee/chapter0/about](vidéo)
 - **29-31 May -- San Francisco, CA**: [Fluent 2013] (http://fluentconf.com/fluent2013) - (Misko Hevery)
 
 ## June
