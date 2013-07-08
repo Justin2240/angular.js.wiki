@@ -38,3 +38,4 @@ List of projects / examples
 * https://github.com/sectore/CafeTownsend-Angular-Rails - Another CafeTownsend app using AngularJS and Rails
 * https://github.com/agektmr/ProjectTabManager - Chrome Extension v2 using Angular
 * https://github.com/ivan-dyachenko/bamboo-status - Chrome Extension using Angular and CoffeeScript
+* https://github.com/thewildpendulum/angular-phonegap-seed - Angular + PhoneGap seed project
