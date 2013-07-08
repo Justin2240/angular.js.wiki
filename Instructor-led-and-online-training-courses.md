@@ -1,12 +1,12 @@
 List of folks who offer AngularJS courses.
 
 # Online courses
-| Course | Description | Company |
-| --- | --- | --- |
-| [AngularJS Fundamentals](http://pluralsight.com/training/Courses/TableOfContents/angularjs-fundamentals) |  This course will teach you the AngularJS fundamentals required to create testable, MVC-style single page applications with AngularJS. | PluralSight | 
-| [Egghead Videos](http://www.egghead.io/) | The basics of AngularJS in bite-size chunks. | John Lindquist | 
-| [Easier JavaScript Apps with AngularJS](https://tutsplus.com/course/easier-js-apps-with-angular/) | Covers many of the AngularJS features and idioms including built-in directives, filters, routing, modules and talking to servers | Tuts+ | 
-| [AngularJS](http://www.codeschool.com/code_tv/angularjs-part-1) | AngularJS, the Superheroic JavaScript MVW Framework, simplifies many of the challenges associated with developing single-page web applications. In part one of this series, we'll cover the basics of using AngularJS within a Rails application. | c<>deschool | 
+| Course | Description | Company | Cost |
+| --- | --- | --- | --- |
+| [AngularJS Fundamentals](http://pluralsight.com/training/Courses/TableOfContents/angularjs-fundamentals) |  This course will teach you the AngularJS fundamentals required to create testable, MVC-style single page applications with AngularJS. | PluralSight | $29/month |
+| [Egghead Videos](http://www.egghead.io/) | The basics of AngularJS in bite-size chunks. | John Lindquist | Donations welcome | 
+| [Easier JavaScript Apps with AngularJS](https://tutsplus.com/course/easier-js-apps-with-angular/) | Covers many of the AngularJS features and idioms including built-in directives, filters, routing, modules and talking to servers | Tuts+ | unknown |
+| [AngularJS](http://www.codeschool.com/code_tv/angularjs-part-1) | AngularJS, the Superheroic JavaScript MVW Framework, simplifies many of the challenges associated with developing single-page web applications. In part one of this series, we'll cover the basics of using AngularJS within a Rails application. | c<>deschool | $29/month |
 
 # Instructor-led training
 | Company | Description | Contact |
