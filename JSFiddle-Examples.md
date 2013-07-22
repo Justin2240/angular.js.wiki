@@ -23,7 +23,8 @@ http://jsfiddle.net/psu9c/6/
     * Using $transclude injection into a Controller - http://jsfiddle.net/ospatil/A969Z/4/
 * Example angular based simple tree view (Jaeha, Ahn) : http://jsfiddle.net/eu81273/qCEjm/
 * Adding custom functionality to built-in form directive (Omkar Patil) - http://jsfiddle.net/ospatil/25Rcf/
-* (Yet another) tree directive, featuring nested scope inheritance (example also demonstrates $.ui.nestedSortable for drag/drop manipulation) - http://jsfiddle.net/furf/EJGHX/
+* (Yet another) tree directive, featuring nested scope inheritance - http://jsfiddle.net/furf/EJGHX/19/
+    * with nestedSortable jQuery plugin: http://jsfiddle.net/michieljoris/VmtfR/
 * Speech bubble example using transclude (AngluarJS-DC meetup) - http://jsfiddle.net/angularjsdc/gCPDs/
 * Glossary of Terms (AngularJS-DC meetup) showing a compile function - http://jsfiddle.net/angularjsdc/KRVSQ/
 * Parse URL - http://jsfiddle.net/PT5BG/4/
