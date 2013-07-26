@@ -8,4 +8,4 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 
 ##August
 
-_Got an AngularJS event or meetup that we should list here? Please let us know about it!_
+- **6 August -- Boston, MA**: [AngularJS-Boston Meetup] (http://www.meetup.com/AngularJS-Boston/events/128929722/)
