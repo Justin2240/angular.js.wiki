@@ -117,7 +117,7 @@ So, it stands to reason that you can inject services into **any function that is
   * filter definition functions
   * the `$get` methods of providers (aka the `factory` definition functions)
 
-Since `constant`s and `value`s always return a static value, they are not invoked via the injector, and thus you cannot inject then with anything.
+Since `constant`s and `value`s always return a static value, they are not invoked via the injector, and thus you cannot inject them with anything.
 
 Configuring Providers
 ---------------------
@@ -126,7 +126,7 @@ You may be wondering why anyone would bother to set up a full-fledged provider w
 
 First, Angular runs your application in two-phases--the `config` and `run` phases. The `config` phase, as we've seen, is where you can set up any providers as necessary. This is also where directives, controllers, filters, and the like get set up. The `run` phase, as you might guess, is where Angular actually compiles your DOM and starts up your app.
 
-You can add additional code to be run in these phases with the `myMod.config` and `myMod.run` functions--each take a function to run during that specific phase. As we saw in the first section, these functions are injectable--we injected the built-in `$provide` service in our very first code sample. However, what's worth noting is that **during the `config` phase, only providers can be injected** (with the exception of the services in the `AUTO` module--`$provider` and `$injector`).
+You can add additional code to be run in these phases with the `myMod.config` and `myMod.run` functions--each take a function to run during that specific phase. As we saw in the first section, these functions are injectable--we injected the built-in `$provide` service in our very first code sample. However, what's worth noting is that **during the `config` phase, only providers can be injected** (with the exception of the services in the `AUTO` module--`$provide` and `$injector`).
 
 For example, the following is **not allowed**:
 
