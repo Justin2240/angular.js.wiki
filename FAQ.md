@@ -2,6 +2,9 @@ _Editors: put 2 spaces at the end of a question to create a `<br>`_
 
 (There's a new [Testing](FAQ#testing) section below)
 
+1. **Why does it think the jQuery plugin is missing?**  
+**Remember:** load jQuery _before_ AngularJS if you are using jQuery plugins!
+
 2. **How do I access the DOM from a controller?**  
 **DO NOT** perform DOM selection/traversal from the controller. The HTML hasn't rendered yet. Look up 'directives'.
 
