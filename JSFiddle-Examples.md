@@ -21,7 +21,7 @@ http://jsfiddle.net/psu9c/6/
     * Basic transclude - http://jsfiddle.net/ospatil/A969Z/
     * Using transclude argument of the compile function of a directive - http://jsfiddle.net/ospatil/A969Z/3/
     * Using $transclude injection into a Controller - http://jsfiddle.net/ospatil/A969Z/4/
-* Example angular based simple tree view (Jaeha, Ahn) : http://jsfiddle.net/eu81273/qCEjm/
+* AngularJS-based TreeView. No jQuery. (Jaeha, Ahn) - [GitHub](https://github.com/eu81273/angular.treeview), [jsFiddle](http://jsfiddle.net/eu81273/8LWUc/17/)
 * Adding custom functionality to built-in form directive (Omkar Patil) - http://jsfiddle.net/ospatil/25Rcf/
 * (Yet another) tree directive, featuring nested scope inheritance - http://jsfiddle.net/furf/EJGHX/19/
     * With nestedSortable jQuery plugin: http://jsfiddle.net/michieljoris/VmtfR/
