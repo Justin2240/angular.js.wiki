@@ -147,7 +147,7 @@ myMod.config(function(greetingProvider) {
 
 There is one important exception: `constant`s, since they cannot be changed, are allowed to be injected inside `config` blocks (this is how they differ from `value`s). They are accessed by their name alone (no `Provider` suffix necessary).
 
-Whenever you defined a provider for a service, that provider gets named `serviceProvider`, where `service` is the name of the service. Now we can use the power of providers do do some more complicated stuff!
+Whenever you defined a provider for a service, that provider gets named `serviceProvider`, where `service` is the name of the service. Now we can use the power of providers to do some more complicated stuff!
 
 ```javascript
 myMod.provider('greeting', function() {
