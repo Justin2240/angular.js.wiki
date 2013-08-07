@@ -29,6 +29,7 @@ http://jsfiddle.net/psu9c/6/
 * Glossary of Terms (AngularJS-DC meetup) showing a compile function - http://jsfiddle.net/angularjsdc/KRVSQ/
 * Parse URL - http://jsfiddle.net/PT5BG/4/
 * Media RSS reader, retains scroll position between views - http://jsfiddle.net/BkXyQ/6/
+* Dropdown select and menu directives - http://jsfiddle.net/jseppi/cTzun/1/
 
 ## Version 1.0.3
 * Example of using JSFiddle's /echo/ service for testing Ajax calls (Christopher Hiller): http://jsfiddle.net/boneskull/eDb2S/
