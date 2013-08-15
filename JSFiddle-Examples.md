@@ -6,6 +6,7 @@ Please edit and add!
 Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 ## Version 1.1.0
+* File upload with queue and drag-n-drop (html5 + iframe). Live [demo](http://learn.javascript.ru/play/7z62Pb), [repo](https://github.com/nervgh/angular-file-upload)
 * Dynamic form fields (buele) http://jsfiddle.net/buele/nYzjY/
 * Some text filters (Alan Löffler) http://jsfiddle.net/VX5LE/4/
 * Some samples for combination of Search and pagination
