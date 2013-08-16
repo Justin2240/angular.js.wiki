@@ -1,3 +1,4 @@
+```
 @section [[file.ngdoc]]
 @section api ...
 
@@ -11,3 +12,4 @@
 <example module="..." deps="..." animation="true|false">...</example>
 
 <docs...>...</docs>
+```
