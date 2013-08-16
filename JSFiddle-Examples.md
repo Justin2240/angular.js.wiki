@@ -5,8 +5,18 @@ Please edit and add!
 
 Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
-## Version 1.1.0
+
+## Version 1.1.5
+* Animations with angular ([source](http://slid.es/gsklee/animation-in-angularjs)):
+  1. [Demo #1 ngClass + CSS3 Transition](http://plnkr.co/edit/kKzXBtXIheVpowtPXlsT)
+  2. [Demo #2 ngClass for Something More Complex](http://plnkr.co/edit/sEVfAsUxW5yhBr6YTmJL)
+  3. [Demo #3 ngAnimate + CSS3 Transition](http://plnkr.co/edit/wJ9vFV79Th45ZZzaqTdx)
+  4. [Demo #4 ngAnimate + CSS3 Keyframe Animation](http://plnkr.co/edit/QN0McbVD39E4527KaaAV)
+  5. [Demo #5 ngAnimate + Animate.css](http://plnkr.co/edit/BuyfEPmQC8FrQYH5Vzas)
+  6. [Demo #6 ngAnimate + jQuery](http://plnkr.co/edit/sk4nxf7wyT4myk4nIScs)
 * File upload with queue and drag-n-drop (html5 + iframe). Live [demo](http://learn.javascript.ru/play/7z62Pb), [repo](https://github.com/nervgh/angular-file-upload)
+
+## Version 1.1.0
 * Dynamic form fields (buele) http://jsfiddle.net/buele/nYzjY/
 * Some text filters (Alan Löffler) http://jsfiddle.net/VX5LE/4/
 * Some samples for combination of Search and pagination
