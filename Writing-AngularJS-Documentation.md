@@ -5,9 +5,16 @@ This means that all the docs are stored inline in the source code and so is kept
 It also means that since we generate the documentation from the source code, we can easily provide version
 specific documentation, by simply checking out a version of AngularJS and running the build.
 
-## ngDoc
-The flavour of jsdoc used by AngularJS is called ngdoc and is parsed by a nodejs utility stored in the AngularJS project itself under the `/docs/` folder.
-*Note that ngdoc and its processing utility is only related to the documentation of AngularJS and is not part of the AngularJS distribution JavaScript files.*
+## Using `ngdoc`
+The flavour of jsdoc used by AngularJS is called ngdoc and is parsed by a nodejs utility stored in the AngularJS project itself under the `/docs/src` folder.  There are test specs for this utility in `/docs/spec`.  The documentation is best built using grunt:
+
+```
+grunt release
+```
+
+This will generate all the AngularJS distribution files and also the documentation.  Look for them inside `/build/docs`.
+
+*Note: ngdoc and its processing utility is only related to the documentation of the AngularJS project and is not part of the AngularJS distribution JavaScript files.*
 
 ## Standard supported jsdoc directives
 
