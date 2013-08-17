@@ -20,16 +20,25 @@ This will generate all the AngularJS distribution files and also the documentati
 The ngdoc utility has basic support for many of the standard jsdoc directives.  But in particular it is
 interested in the following directives:
 
- * `@name name` - the name of the ngdoc document
- * `@param {type} name description` - describes a parameter of a function
- * `@returns {type} description` - describes what a function returns
- * `@requires` - normally indicates that a JavaScript module is required; in an Angular service it is used to describe what other services this service relies on
- * `@property` - describes a property of an object
- * `@description` - used to provide a description of a component in markdown
+* `@name name` - the name of the ngdoc document
+* `@param {type} name description` - describes a parameter of a function
+* `@returns {type} description` - describes what a function returns
+* `@requires` - normally indicates that a JavaScript module is required; in an Angular service it is used to describe what other services this service relies on
+* `@property` - describes a property of an object
+* `@description` - used to provide a description of a component in markdown
+* `@link` - specifies a link to a URL or a type in the API reference
 
 The `type` must be wrapped in `{}` curly braces; e.g. {Object|Array}
 Parameters can be made optional by putting the `[name]` in square brackets; e.g. `@param {boolean} [ownPropsOnly=false]`
 Descriptions can contain markdown formatting
+
+### AngularJS specific ngdoc directives
+In addition to the standard jsdoc directives, there are a number that are specific to the Angular
+code-base. First there are ones for describing AngularJS directives:
+
+* @scope - specifies that the directive will create a new scope
+* @priority - specified the directive's priority
+
 
 ## Writing examples and e2e scenarios
 It is possible to embed examples in the documentation along with appropriate e2e scenarios.  These
