@@ -44,23 +44,30 @@ code-base:
 * `@scope` - specifies that the documented directive will create a new scope
 * `@priority` - specifies the documented directive's priority
 * `@animations` - specifies the animations that the documented directive supports
+* `@methodOf type` - links a method to the object/service where it is defined
+* `@propertyOf type` - links a property to the object/service where it is defined
+* `@eventOf type` - links a method to the object/service where it is defined
+* `@eventType emit|broadcast` - specifies whether the event is emitted or broadcast
 
 ### The `@ngdoc` Directive
 This directive helps to specify the template used to render the item being documented.  For instance,
 a directive would have different properties to a filter and so would be documented differently.  The
-supported types are:
+commonly used types are:
 
-* `overview` - Used to give an overview of the file/module being documented
-* `interface` - Used to describe the interface of an object or service, specified by the @name directive.  *(abstract)* use `@object` or `@service` instead.
-* `service` - 
-* `object`
-* `function`
-* `method`
-* `property`
-* `event`
-* `directive`
-* `filter`
-* `inputType`
+* `overview` - Give an overview of the file/module being documented
+* `interface` - Describe the interface of an object or service, specified by the @name directive.   *(abstract: use `@object` or `@service` instead)*
+  * `service` - Describe an AngularJS service, such as `$compile` or `$http`, for instance.
+  * `object` - Describe a well defined object (often exposed as a service)
+    * `function` - Describe a function that will be available to other methods *(such as a helper function within the ng module)*
+    * `method` - Describe a method on an object/service
+    * `property` - Describe a property on an object/service
+    * `event` - Describe an AngularJS event that will propagate through the `$scope` tree.
+* `directive` - Describe an AngularJS  directive
+* `filter` - Describe an AngularJS filter
+* `inputType` - Describe a specific type of AngularJS input directive (such as `text`, `email` or `checkbox`)
+
+In addition there is support for the following `@ngdoc` types. But they do not seem to appear in the 
+current documenation:
 * `parameters`
 * `returns`
 * `this`
