@@ -65,6 +65,7 @@ commonly used types are:
 * `directive` - Describe an AngularJS  directive
 * `filter` - Describe an AngularJS filter
 * `inputType` - Describe a specific type of AngularJS input directive (such as `text`, `email` or `checkbox`)
+* `error` - Describe a minErr error message
 
 In addition there is support for the following `@ngdoc` types. But they do not seem to appear in the 
 current documenation:
@@ -72,7 +73,6 @@ current documenation:
 * `returns`
 * `this`
 * `directiveInfo`
-* `error`
 
 
 ## Writing examples and e2e scenarios
