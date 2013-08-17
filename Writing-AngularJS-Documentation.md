@@ -27,6 +27,10 @@ interested in the following directives:
 * `@property` - describes a property of an object
 * `@description` - used to provide a description of a component in markdown
 * `@link` - specifies a link to a URL or a type in the API reference
+* `@example` - specifies an example that will be formatted as a code block
+* '@deprecated` - specifies that the following code is deprecated and should not be used
+* `@this` - specifies what `this` refers to in the context of a documented function
+
 
 The `type` must be wrapped in `{}` curly braces; e.g. {Object|Array}
 Parameters can be made optional by putting the `[name]` in square brackets; e.g. `@param {boolean} [ownPropsOnly=false]`
@@ -34,10 +38,34 @@ Descriptions can contain markdown formatting
 
 ### AngularJS specific ngdoc directives
 In addition to the standard jsdoc directives, there are a number that are specific to the Angular
-code-base. First there are ones for describing AngularJS directives:
+code-base:
 
-* @scope - specifies that the directive will create a new scope
-* @priority - specified the directive's priority
+* `@ngdoc` - specifies the type of thing being documented. See below for more detail.
+* `@scope` - specifies that the documented directive will create a new scope
+* `@priority` - specifies the documented directive's priority
+* `@animations` - specifies the animations that the documented directive supports
+
+### The `@ngdoc` Directive
+This directive helps to specify the template used to render the item being documented.  For instance,
+a directive would have different properties to a filter and so would be documented differently.  The
+supported types are:
+
+* `overview`
+* `service`
+* `object`
+* `function`
+* `method`
+* `property`
+* `event`
+* `directive`
+* `filter`
+* `inputType`
+* `parameters`
+* `returns`
+* `this`
+* `directiveInfo`
+* `error`
+* `interface`
 
 
 ## Writing examples and e2e scenarios
