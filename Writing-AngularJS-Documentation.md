@@ -5,7 +5,7 @@ This means that all the docs are stored inline in the source code and so is kept
 It also means that since we generate the documentation from the source code, we can easily provide version
 specific documentation, by simply checking out a version of AngularJS and running the build.
 
-# Using `ngdoc`
+## Using `ngdoc`
 The flavour of jsdoc used by AngularJS is called ngdoc and is parsed by a nodejs utility stored in the AngularJS project itself under the `/docs/src` folder.  There are test specs for this utility in `/docs/spec`.  The documentation is best built using grunt:
 
 ```
@@ -16,7 +16,7 @@ This will generate all the AngularJS distribution files and also the documentati
 
 *Note: ngdoc and its processing utility is only related to the documentation of the AngularJS project and is not part of the AngularJS distribution JavaScript files.*
 
-## Standard supported jsdoc directives
+### Standard supported jsdoc directives
 The ngdoc utility has basic support for many of the standard jsdoc directives.  But in particular it is
 interested in the following directives:
 
@@ -31,7 +31,7 @@ The `type` must be wrapped in `{}` curly braces; e.g. {Object|Array}
 Parameters can be made optional by putting the `[name]` in square brackets; e.g. `@param {boolean} [ownPropsOnly=false]`
 Descriptions can contain markdown formatting
 
-# Writing examples and e2e scenarios
+## Writing examples and e2e scenarios
 It is possible to embed examples in the documentation along with appropriate e2e scenarios.  These
 examples and scenarios will be converted to runnable code within the documentation.  So it is important
 that they work correctly.  To ensure this, all these e2e scenarios are run as part of the automated test
