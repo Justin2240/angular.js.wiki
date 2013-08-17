@@ -50,8 +50,9 @@ This directive helps to specify the template used to render the item being docum
 a directive would have different properties to a filter and so would be documented differently.  The
 supported types are:
 
-* `overview`
-* `service`
+* `overview` - Used to give an overview of the file/module being documented
+* `interface` - Used to describe the interface of an object or service, specified by the @name directive.  *(abstract)* use `@object` or `@service` instead.
+* `service` - 
 * `object`
 * `function`
 * `method`
@@ -65,7 +66,6 @@ supported types are:
 * `this`
 * `directiveInfo`
 * `error`
-* `interface`
 
 
 ## Writing examples and e2e scenarios
