@@ -15,7 +15,7 @@ Launched sites:
 List of projects / examples
 
 * https://github.com/Goktug/NgVideo - Youtube Search Application with AngularJS and LocalStorage
-* http://pkukielka.github.com/angular-panels/ - Bootstrap angular.js portal
+* https://github.com/pkukielka/angular-panels - Bootstrap angular.js portal
 * http://cupcakeipsum.com/ - Simple app for generating lorem-ipsum text
 * http://cburgdorf.github.com/angular-todo-app/ - Awesome TODO app
 * http://paul-hammant.github.com/StoryNavigator/navigator.html - Tabular presentation of static JSON data, with sorts/filters and a JQuery overlay.
@@ -24,7 +24,6 @@ List of projects / examples
 * http://hookercookerman.github.com/angularjs-todos/ - Very simple ToDo list, but nice design :-D
 * https://github.com/xrd/senkaku.js - SenchaTouch + angular
 * https://github.com/apigee/WADL-builder - WADL builder
-* http://webpac2.rot13.org:3000/conference/Work - Conference Work Submission
 * https://github.com/dpavlin/angular-mojolicious
 * https://github.com/twarogowski/Tasks - couple of custom widgets (autocomplete, date-picker, progress, …)
 * https://github.com/mdolk/angular-java-server-midi - Building angular app using java server + maven. Piano keyboard keys laid out with Angular.
