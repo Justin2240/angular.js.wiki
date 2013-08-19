@@ -11,6 +11,7 @@ Launched sites:
 * https://rws-fishy-tags.herokuapp.com/ - a facebook app for tagging friend in a picture.
 * http://learni.st/ - a social learning platform
 * http://zuigo.com/ - a platform for organizing events (angular + rails4)
+* http://lookaround.herokuapp.com/ - Search the places near you ( angular + bootstrap + Google maps,places api )
 
 List of projects / examples
 
@@ -38,3 +39,4 @@ List of projects / examples
 * https://github.com/agektmr/ProjectTabManager - Chrome Extension v2 using Angular
 * https://github.com/ivan-dyachenko/bamboo-status - Chrome Extension using Angular and CoffeeScript
 * https://github.com/thewildpendulum/angular-phonegap-seed - Angular + PhoneGap seed project
+* https://github.com/shidhincr/LookAround - Angular + Bootstrap + Google Maps + Google Places API
