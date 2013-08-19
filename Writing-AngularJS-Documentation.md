@@ -80,10 +80,9 @@ examples and scenarios will be converted to runnable code within the documentati
 that they work correctly.  To ensure this, all these e2e scenarios are run as part of the automated test
 tasks in Travis and the CI server.
 
-In the documentation you find two different methods for specifying a runnable example: using an `<example>` tag or using a <doc:example> tag.
+In the documentation you find two different methods for specifying a runnable example: using an `<example>` tag or using a `<doc:example>` tag.
 
-
-### <example> tag
+### `<example>` tag
 This tag identifies a block of HTML that will define a runnable example can take the following attributes:
 
 * `module` - specify an AngularJS module containing code that must be loaded to support this example.
@@ -101,7 +100,7 @@ Within this tag we provide `<file>` tags that specify what files contain the exa
 </example>
 ```
 
-### <doc:example> tag
+### `<doc:example>` tag
 This tag also identifies a block of HTML that will define a runnable example. In this case it will contain `<doc:source>` to specify the application code and `<doc:scenario>` to specify the e2e scenario test code.
 
 ```
