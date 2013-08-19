@@ -68,12 +68,11 @@ commonly used types are:
 * `error` - Describe a minErr error message
 
 In addition there is support for the following `@ngdoc` types. But they do not seem to appear in the 
-current documenation:
+current documentation:
 * `parameters`
 * `returns`
 * `this`
 * `directiveInfo`
-
 
 ## Writing examples and e2e scenarios
 It is possible to embed examples in the documentation along with appropriate e2e scenarios.  These
@@ -81,20 +80,31 @@ examples and scenarios will be converted to runnable code within the documentati
 that they work correctly.  To ensure this, all these e2e scenarios are run as part of the automated test
 tasks in Travis and the CI server.
 
-```
-@section [file.ngdoc]
-@section api ...
-@ngdoc
-@example
-{@type type [url]}
-{@link url [title]}
+In the documentation you find two different methods for specifying a runnable example: using an `<example>` tag or using a <doc:example> tag.
 
-<example module="..." deps="..." animation="true|false"> <!-- Create a new example scenario -->
+
+### <example> tag
+This tag identifies a block of HTML that will define a runnable example can take the following attributes:
+
+* `module` - specify an AngularJS module containing code that must be loaded to support this example.
+* `animation` - if set to `true` then this example uses ngAnimations.
+
+Within this tag we provide `<file>` tags that specify what files contain the example code.
+
+```
+<example module="..." deps="..." animation="true|false">
+  ...
+  <file src="..." tag="..." name="...">
+    ... <docs tag="...">...</docs> ...
+  </file>
   ...
 </example>
+```
 
-<pre>...</pre>
+### <doc:example> tag
+This tag also identifies a block of HTML that will define a runnable example. In this case it will contain `<doc:source>` to specify the application code and `<doc:scenario>` to specify the e2e scenario test code.
 
+```
 <doc:example module="...">
   ...
   <doc:source>
@@ -104,16 +114,8 @@ tasks in Travis and the CI server.
     <style></style> <!-- Contents will be extracted into a style.css file -->
     ...
   </doc:source>
-  ...
-  <file src="..." tag="..." name="...">
-    ... <docs tag="...">...</docs> ...
-  </file>
-  ...
+  <doc:scenario>
+    ...
+  </doc:scenario>
 </doc:example>
-
-<file src="..." tag="..." name="...">
-  ... <docs tag="...">...</docs> ...
-</file>
-
-<docs tag="...">...</docs>
 ```
