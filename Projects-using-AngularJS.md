@@ -15,6 +15,7 @@ Launched sites:
 
 List of projects / examples
 
+* https://github.com/shidhincr/LookAround - Angular + Bootstrap + Google Maps + Google Places API
 * https://github.com/Goktug/NgVideo - Youtube Search Application with AngularJS and LocalStorage
 * https://github.com/pkukielka/angular-panels - Bootstrap angular.js portal
 * http://cupcakeipsum.com/ - Simple app for generating lorem-ipsum text
@@ -39,4 +40,3 @@ List of projects / examples
 * https://github.com/agektmr/ProjectTabManager - Chrome Extension v2 using Angular
 * https://github.com/ivan-dyachenko/bamboo-status - Chrome Extension using Angular and CoffeeScript
 * https://github.com/thewildpendulum/angular-phonegap-seed - Angular + PhoneGap seed project
-* https://github.com/shidhincr/LookAround - Angular + Bootstrap + Google Maps + Google Places API
