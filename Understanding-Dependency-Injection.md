@@ -240,3 +240,5 @@ The provider creates new services **that can be injected into things**. This inc
 That said, built-in services like `$controller` and `$filter` *can* be injected, and you can *use* those service to get hold of the new filters and controllers you defined with those methods (even though the things you defined aren't, by themselves, able to be injected into things).
 
 Other than that, any injector-invoked function can be injected with any provider-provided service--there is no restriction (other than the `config` and `run` differences listed herein).
+
+<small>Adapted from [this Stack Overflow answer](http://stackoverflow.com/a/16829270/62082)</small>
