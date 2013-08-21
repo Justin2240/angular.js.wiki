@@ -1,11 +1,1 @@
-* [[Upcoming Events]]
-* [[Resources]]
-  * [[JSFiddle Examples]]
-  * [[Instructor-led and online training/courses]]
-* [[FAQ]]
-  * [[Understanding Directives]]
-  * [[Understanding Scopes]]
-  * [[Understanding Dependency Injection]]
-  * [[When to use $scope.$apply()]]
-* [[Projects using AngularJS]]
-* [[Design Discussions]]
+See Navigation ->
