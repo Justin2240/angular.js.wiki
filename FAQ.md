@@ -1,6 +1,6 @@
 _Editors: put 2 spaces at the end of a question to create a `<br>`_
 
-(There's a new [Testing](FAQ#testing) section below)
+(There's a new [Antipatterns](FAQ#antipatterns) section below)
 
 1. **Why does it think the jQuery plugin is missing?**  
 **Remember:** load jQuery _before_ AngularJS if you are using jQuery plugins!
