@@ -1,8 +1,5 @@
 ### Navigation
 
-* [[Upcoming Events]]
-* [[Resources]]
-  * [[JSFiddle Examples]]
 * [[FAQ]]
   * [[Understanding Directives]]
   * [[Understanding Scopes]]
@@ -11,4 +8,7 @@
 * [[Projects using AngularJS]]
 * [[Design Discussions]]
 * [[Writing AngularJS Documentation]]
-* [[Training Courses]]
+* [[Upcoming Events]]
+* [[Resources]]
+  * [[JSFiddle Examples]]
+  * [[Training Courses]]
