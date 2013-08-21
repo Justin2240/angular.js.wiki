@@ -11,3 +11,4 @@
 * [[Projects using AngularJS]]
 * [[Design Discussions]]
 * [[Writing AngularJS Documentation]]
+* [[Training Courses]]
