@@ -12,6 +12,7 @@ Launched sites:
 * http://learni.st/ - a social learning platform
 * http://zuigo.com/ - a platform for organizing events (angular + rails4)
 * http://lookaround.herokuapp.com/ - Search the places near you ( angular + bootstrap + Google maps,places api )
+* https://merchant.ebaycommercenetwork.com/ - Advertising Merchant Account Center. See intro video - http://youtu.be/ATvD7EvIzCE
 
 List of projects / examples
 
