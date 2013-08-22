@@ -122,5 +122,4 @@ Call `module()` and pass [`$provide`](http://docs.angularjs.org/api/AUTO.$provid
 6. Stop using jQuery to generate templates
 7. Stop releasing the same plugin 8 other people released. Learn to fork and pull request instead.
 8. Stop complaining about the docs without submitting a patch. They suck, we know.
-9. Stop posting to your blog and twitter without bothering to improve the docs or wiki.
-10. 
+9. 
