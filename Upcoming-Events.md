@@ -13,5 +13,5 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 
 ##September
 
-- **17 September -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/136001952/) - "Consuming REST APIs with Restangular / AngularJS binding with Realtime APIs."  Will also be livestreamed on YouTube (http://youtube.com/user/angularjs/live)
+- **17 September -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/136001952/) - "Consuming REST APIs with Restangular / AngularJS binding with Realtime APIs."  Will also be livestreamed on [YouTube] (http://youtube.com/user/angularjs/live)
 
