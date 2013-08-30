@@ -21,3 +21,8 @@
   * `app.users`, `app.projects`, etc allows you to group related components together
   * Spread route definitions across multiple module `.config()` methods
   * Modules can have their own dependencies (including external)
+* **_(?)_ Use proper injectable names in linking functions**  
+  * The _proper_ injectable names are: `$scope`, `$element`, and `$attrs`
+  * Use: `function Linking($scope, $element, $attrs)` in directive-linking functions to reduce confusion
+  * Althought directive-linking-functions aren't injectable, directive-controller-functions _are_
+  * New developers are unaware of the nuances of directive-controller-functions
