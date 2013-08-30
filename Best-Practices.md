@@ -6,3 +6,5 @@
   When building a directive that supports string-value-only attributes, always allow the user to provide expressions, like `ng-href` and `ng-src`.
 * **Extend directives by using Directive Controllers**  
   You can place methods and properties into a directive-controller, and access that same controller from other directives. You can even override methods and properties through this relationship
+* **Module your code properly**  
+  When modules first came out, people started doing `app`, `app.controllers`, `app.views`, `app.services`. This is just wrong. It doesn't benefit anything to slice your app across horizontals. If you take out controllers, your app won't work, and the same goes for the others. Instead, group your code into related bundles: `app.users`, `app.projects`. Place your related directives, controllers, services etc together, and even add route definitions to those modules. This way if you remove a module, your app will still work, just missing a chunk.
