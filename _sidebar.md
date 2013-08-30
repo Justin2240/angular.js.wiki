@@ -6,7 +6,7 @@
   * [[Understanding Dependency Injection]]
   * [[When to use $scope.$apply()]]
   * [[Best Practices]]
-  * [[Anti-patterns]]
+  * [[Anti-Patterns]]
 * [[Design Discussions]]
 * [[Writing AngularJS Documentation]]
 * [[Upcoming Events]]
