@@ -1,7 +1,5 @@
 _Editors: put 2 spaces at the end of a question to create a `<br>`_
 
-(There's a new [Antipatterns](FAQ#antipatterns) section below)
-
 1. **Why does it think the jQuery plugin is missing?**  
 **Remember:** load jQuery _before_ AngularJS if you are using jQuery plugins!
 
@@ -111,15 +109,3 @@ You can call `module()` as many times as you want, and spin up as many unrelated
 
 5. **How can I mock or modify services?**  
 Call `module()` and pass [`$provide`](http://docs.angularjs.org/api/AUTO.$provide) to a callback. Use [`$provide.decorator()`](http://docs.angularjs.org/api/AUTO.$provide#decorator) as an easy way to manipulate or replace services before they get injected into other services! Alternatively, you could just create `myApp.mocks.myService` modules that contain mock services with the identical names to their originals and load it on-demand. The last module you load will take precedence.
-
-## Antipatterns
-
-1. Start prefixing your directives and services if you plan to release them. You should only feel inclined to ignore them **WITHIN YOUR OWN APP**. Checkout [ui-alias](https://github.com/angular-ui/ui-alias) to make life easier.
-2. Stop wrapping `element` inside of `$()`. It's redundant.
-3. Start using `$scope`, `$element`, and `$attrs` as your linking function signature. These are the OFFICIAL injectable names, lets prevent confusion and inconsistency.
-4. Stop forgetting to setup a `$scope.$on('$destroy', ...)` listener in your directives.
-5. Stop doing `if (!$scope.$$phase) $scope.$apply()`, it means your `$scope.$apply()` isn't high enough in the call stack.
-6. Stop using jQuery to generate templates
-7. Stop releasing the same plugin 8 other people released. Learn to fork and pull request instead.
-8. Stop complaining about the docs without submitting a patch. They suck, we know.
-9. 
