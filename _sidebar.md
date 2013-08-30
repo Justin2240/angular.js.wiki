@@ -5,6 +5,7 @@
   * [[Understanding Scopes]]
   * [[Understanding Dependency Injection]]
   * [[When to use $scope.$apply()]]
+  * [[Best Practices]]
 * [[Design Discussions]]
 * [[Writing AngularJS Documentation]]
 * [[Upcoming Events]]
