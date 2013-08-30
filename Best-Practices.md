@@ -1,7 +1,12 @@
 * **Namespace distributed code**  
-  This means using `bs-` or `ui-` or _something_. You could use your initials if you want but you may find it becomes more meaningful if you prefix code by relevant grouping breakdowns (such as `loc-` for location services or `i18n-` for translation)
+  You shouldn't worry about prefixing internal code, but anything you plan to OpenSource should be namespaced
+  * The `ng-` is reserved for core directives
+  * Purpose-namespacing (`i18n-` or `geo-`) is better than owner-namespacing (`djs-` or `igor-`)
 * **Only use `.$broadcast()`, `.$emit()` and `.$on()` for atomic events**  
-  This means events that are relevant globally across the entire app (such as a user authenticating or the app closing). If you want events specific to modules, services or widgets you should consider Services, Directive Controllers, or 3rd Party Libs
+  Events that are relevant globally across the entire app (such as a user authenticating or the app closing). If you want events specific to modules, services or widgets you should consider Services, Directive Controllers, or 3rd Party Libs
+  * `$scope.$watch()` should replace the need for events
+  * Injecting services and calling methods directly is also useful for direct communication
+  * Directives are able to directly communicate with each other through directive-controllers
 * **Support `{{}}` in all string attributes using `$attrs.$observe()`**  
   When building a directive that supports string-value-only attributes, always allow the user to provide expressions, like `ng-href` and `ng-src`.
 * **Extend directives by using Directive Controllers**  
