@@ -12,7 +12,8 @@
   * Use `$attrs.$observe()` since expressions are _async_ and could change
 * **Extend directives by using Directive Controllers**  
   You can place methods and properties into a directive-controller, and access that same controller from other directives. You can even override methods and properties through this relationship
-* **Subscribe to `$scope.$on('$destroy', ...)` events**  
-  When a controller or directive is destroyed, it emits an event right before. This is where you are given the opportunity to tear down your plugins and listeners and pretty much perform garbage collection. Sometimes expecting angular to do all the work isn't enough.
+* **Add teardown code to controllers and directives**  
+  Controller and directives emit an event right before they are destroyed. This is where you are given the opportunity to tear down your plugins and listeners and pretty much perform garbage collection. Sometimes expecting angular to do all the work isn't enough.
+  * Subscribe to the `$scope.$on('$destroy', ...)` event
 * **Module your code properly**  
   When modules first came out, people started doing `app`, `app.controllers`, `app.views`, `app.services`. This is just wrong. It doesn't benefit anything to slice your app across horizontals. If you take out controllers, your app won't work, and the same goes for the others. Instead, group your code into related bundles: `app.users`, `app.projects`. Place your related directives, controllers, services etc together, and even add route definitions to those modules. This way if you remove a module, your app will still work, just missing a chunk.
