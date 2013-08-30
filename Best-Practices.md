@@ -2,6 +2,7 @@
   You shouldn't worry about prefixing internal code, but anything you plan to OpenSource should be namespaced
   * The `ng-` is reserved for core directives
   * Purpose-namespacing (`i18n-` or `geo-`) is better than owner-namespacing (`djs-` or `igor-`)
+  * Checkout [ui-alias](https://github.com/angular-ui/ui-alias) to remove 3rd party prefixes
 * **Only use `.$broadcast()`, `.$emit()` and `.$on()` for atomic events**  
   Events that are relevant globally across the entire app (such as a user authenticating or the app closing). If you want events specific to modules, services or widgets you should consider Services, Directive Controllers, or 3rd Party Libs
   * `$scope.$watch()` should replace the need for events
