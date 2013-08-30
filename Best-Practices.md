@@ -7,8 +7,9 @@
   * `$scope.$watch()` should replace the need for events
   * Injecting services and calling methods directly is also useful for direct communication
   * Directives are able to directly communicate with each other through directive-controllers
-* **Support `{{}}` in all string attributes using `$attrs.$observe()`**  
-  When building a directive that supports string-value-only attributes, always allow the user to provide expressions, like `ng-href` and `ng-src`.
+* **Always let users use expressions whenever possible**  
+  * `ng-href` and `ng-src` are plaintext attributes that support `{{}}`
+  * Use `$attrs.$observe()` since expressions are _async_ and could change
 * **Extend directives by using Directive Controllers**  
   You can place methods and properties into a directive-controller, and access that same controller from other directives. You can even override methods and properties through this relationship
 * **Subscribe to `$scope.$on('$destroy', ...)` events**  
