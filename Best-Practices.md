@@ -15,5 +15,9 @@
 * **Add teardown code to controllers and directives**  
   Controller and directives emit an event right before they are destroyed. This is where you are given the opportunity to tear down your plugins and listeners and pretty much perform garbage collection. Sometimes expecting angular to do all the work isn't enough.
   * Subscribe to the `$scope.$on('$destroy', ...)` event
-* **Module your code properly**  
-  When modules first came out, people started doing `app`, `app.controllers`, `app.views`, `app.services`. This is just wrong. It doesn't benefit anything to slice your app across horizontals. If you take out controllers, your app won't work, and the same goes for the others. Instead, group your code into related bundles: `app.users`, `app.projects`. Place your related directives, controllers, services etc together, and even add route definitions to those modules. This way if you remove a module, your app will still work, just missing a chunk.
+* **Leverage modules _properly_**  
+  It doesn't benefit anything to slice your app across horizontals. Instead, group your code into related bundles: `app.users`, `app.projects`. This way if you remove a module, your app still works.
+  * `app.controllers`, `app.services`, etc are useless since removing one module breaks the app
+  * `app.users`, `app.projects`, etc allows you to group related components together
+  * Spread route definitions across multiple module `.config()` methods
+  * Modules can have their own dependencies (including external)
