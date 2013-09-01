@@ -194,7 +194,7 @@ What you're actually doing is this:
 
 ```javascript
 myMod.config(function($controllerProvider) {
-  controllerProvider.register('MainController', function($scope) {
+  $controllerProvider.register('MainController', function($scope) {
     // ...
   });
 });
