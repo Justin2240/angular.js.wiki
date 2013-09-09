@@ -1,3 +1,5 @@
+#### Related: [[Best Practices]]
+
 2. Stop wrapping `element` inside of `$()`. All AngularJS elements are already jq-objects
 5. Stop doing `if (!$scope.$$phase) $scope.$apply()`, it means your `$scope.$apply()` isn't high enough in the call stack.
 6. Stop using jQuery to generate templates
