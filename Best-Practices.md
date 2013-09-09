@@ -1,4 +1,4 @@
-### [[Anti-Patterns]]
+#### Related: [[Anti-Patterns]]
 
 * **Namespace distributed code**  
   You shouldn't worry about prefixing internal code, but anything you plan to OpenSource should be namespaced
