@@ -1,6 +1,6 @@
 * **Namespace distributed code**  
   You shouldn't worry about prefixing internal code, but anything you plan to OpenSource should be namespaced
-  * The `ng-` is reserved for core directives
+  * The `ng-` is reserved for core directives. **STOP USING IT**
   * Purpose-namespacing (`i18n-` or `geo-`) is better than owner-namespacing (`djs-` or `igor-`)
   * Checkout [ui-alias](https://github.com/angular-ui/ui-alias) to remove 3rd party prefixes
 * **Only use `.$broadcast()`, `.$emit()` and `.$on()` for atomic events**  
