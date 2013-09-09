@@ -21,6 +21,7 @@
 * **Leverage modules _properly_**  
   It doesn't benefit anything to slice your app across horizontals. Instead, group your code into related bundles: `app.users`, `app.projects`. This way if you remove a module, your app still works.
   * `app.controllers`, `app.services`, etc are useless since removing one module breaks the app
-  * `app.users`, `app.projects`, etc allows you to group related components together
+  * `app.users`, `app.users.edit`, `app.users.admin`, `app.projects`, etc allows you to group and nest related components together
   * Spread route definitions across multiple module `.config()` methods
   * Modules can have their own dependencies (including external)
+  * **Folder structure should reflect module structure**
