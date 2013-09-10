@@ -49,6 +49,7 @@ http://jsfiddle.net/psu9c/6/
 * Example of a service using YQL (Yahoo Query Language) with $http.jsonp (Louis De Bevere): http://jsfiddle.net/asgoth/7bNAd
 * A simple selectable object list implemented as a directive ([Taurus Colvin](https://twitter.com/tauruscolvin)): http://jsfiddle.net/colvint/uAwJG/
 * A simple CRUD admin with single & multiple update / delete, select all/none, and filtering ([Taurus Colvin](https://twitter.com/tauruscolvin)): http://jsfiddle.net/colvint/tyx3m/
+* override $exceptionHandler and using it in a view http://plnkr.co/edit/0hpTkXx5WkvKN3Wn5EmY?p=preview
 
 ## Version 1.0.2
 * Updated [angular-node-socket.io hack](https://github.com/mhevery/angular-node-socketio)
@@ -87,7 +88,6 @@ http://jsfiddle.net/psu9c/6/
 
 ## Version 1.0.0-rc12
 * override $exceptionHandler (Pawel Kozlowski): http://jsfiddle.net/vbXqe/4/
-* override $exceptionHandler and using it in a view http://plnkr.co/edit/0hpTkXx5WkvKN3Wn5EmY?p=preview
 * sticky notes with drag&drop (Lukas Ruebbelke): http://jsfiddle.net/simpulton/VJ94U/
 
 ## Version 1.0.0-rc10
