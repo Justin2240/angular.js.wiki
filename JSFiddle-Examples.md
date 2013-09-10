@@ -87,6 +87,7 @@ http://jsfiddle.net/psu9c/6/
 
 ## Version 1.0.0-rc12
 * override $exceptionHandler (Pawel Kozlowski): http://jsfiddle.net/vbXqe/4/
+* override $exceptionHandler and using it in a view http://plnkr.co/edit/0hpTkXx5WkvKN3Wn5EmY?p=preview
 * sticky notes with drag&drop (Lukas Ruebbelke): http://jsfiddle.net/simpulton/VJ94U/
 
 ## Version 1.0.0-rc10
