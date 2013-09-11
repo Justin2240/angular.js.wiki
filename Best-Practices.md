@@ -20,6 +20,7 @@
   * Subscribe to the `$scope.$on('$destroy', ...)` event
 * **Leverage modules _properly_**  
   It doesn't benefit anything to slice your app across horizontals. Instead, group your code into related bundles: `app.users`, `app.projects`. This way if you remove a module, your app still works.
+  * Checkout [angular-app/angular-app](https://github.com/angular-app/angular-app/tree/master/client/src/app) for a good example
   * `app.controllers`, `app.services`, etc are useless since removing one module breaks the app
   * `app.users`, `app.users.edit`, `app.users.admin`, `app.projects`, etc allows you to group and nest related components together
   * Spread route definitions across multiple module `.config()` methods
