@@ -16,15 +16,15 @@
 * **Extend directives by using Directive Controllers**  
   You can place methods and properties into a directive-controller, and access that same controller from other directives. You can even override methods and properties through this relationship
 * **Add teardown code to controllers and directives**  
-  Controller and directives emit an event right before they are destroyed. This is where you are given the opportunity to tear down your plugins and listeners and pretty much perform garbage collection. Sometimes expecting angular to do all the work isn't enough.
+  Controller and directives emit an event right before they are destroyed. This is where you are given the opportunity to tear down your plugins and listeners and pretty much perform garbage collection.
   * Subscribe to the `$scope.$on('$destroy', ...)` event
 * **Leverage modules _properly_**  
-  It doesn't benefit anything to slice your app across horizontals. Instead, group your code into related bundles: `app.users`, `app.projects`. This way if you remove a module, your app still works.
+  Instead of slicing your app across horizontals that can't be broken up, group your code into related bundles. This way if you remove a module, your app still works.
   * Checkout [angular-app/angular-app](https://github.com/angular-app/angular-app/tree/master/client/src/app) for a good example
-  * `app.controllers`, `app.services`, etc are useless since removing one module breaks the app
-  * `app.users`, `app.users.edit`, `app.users.admin`, `app.projects`, etc allows you to group and nest related components together
+  * `app.controllers`, `app.services`, etc will break your app if you remove a module
+  * `app.users`, `app.users.edit`, `app.users.admin`, `app.projects`, etc allows you to group and nest related components together and create loose coupling
   * Spread route definitions across multiple module `.config()` methods
   * Modules can have their own dependencies (including external)
-  * **Folder structure should reflect module structure**
+  * **Folder structure _should_ reflect module structure**
 * **Add Bower Support**  
-  For better or worse, this has become the standard for AngularJS. Might as well familiarize yourself.
+  This has become the standard for AngularJS so it's a good idea to familiarize yourself
