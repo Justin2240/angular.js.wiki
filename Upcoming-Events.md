@@ -19,5 +19,5 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 
 - **7 October -- San Francisco, CA**: [AngularJS-SF Meetup] (http://www.meetup.com/AngularJS-SF/events/142448672/) - "Dynamic Visualizations w/AngularJS & D3 / Protractor: E2E testing for AngularJS."
 
-- **8 October -- Mountain View, CA**: [AngularJS-SF Meetup] (http://www.meetup.com/AngularJS-MTV/events/142442222/) - "Dynamic Visualizations w/AngularJS & D3 / Protractor: E2E testing for AngularJS."
+- **8 October -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/142442222/) - "Dynamic Visualizations w/AngularJS & D3 / Protractor: E2E testing for AngularJS."
 Will also be livestreamed on [YouTube] (http://youtube.com/user/angularjs/live)
