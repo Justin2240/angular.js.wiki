@@ -55,7 +55,7 @@ a directive would have different properties to a filter and so would be document
 commonly used types are:
 
 * `overview` - Give an overview of the file/module being documented
-* `interface` - Describe the interface of an object or service, specified by the @name directive.   *(abstract: use `@object` or `@service` instead)*
+* `interface` - Describe the interface of an object or service, specified by the `@name` directive.   *(abstract: use `@object` or `@service` instead)*
   * `service` - Describe an AngularJS service, such as `$compile` or `$http`, for instance.
   * `object` - Describe a well defined object (often exposed as a service)
     * `function` - Describe a function that will be available to other methods *(such as a helper function within the ng module)*
