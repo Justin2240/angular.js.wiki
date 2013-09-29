@@ -28,7 +28,7 @@ interested in the following directives:
 * `@description` - used to provide a description of a component in markdown
 * `@link` - specifies a link to a URL or a type in the API reference
 * `@example` - specifies an example that will be formatted as a code block
-* '@deprecated` - specifies that the following code is deprecated and should not be used
+* `@deprecated` - specifies that the following code is deprecated and should not be used
 * `@this` - specifies what `this` refers to in the context of a documented function
 
 
