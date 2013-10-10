@@ -74,6 +74,11 @@ current documentation:
 * `this`
 * `directiveInfo`
 
+## Code blocks
+In line code can be specified by enclosing the code in back-ticks (`).
+A block of multi-line code can be enclosed in triple back-ticks (```) but it is formatted better if
+it is enclosed in &lt;pre&gt;...&lt;/pre&gt; tags and the code lines themselves are indented.
+
 ## Writing examples and e2e scenarios
 It is possible to embed examples in the documentation along with appropriate e2e scenarios.  These
 examples and scenarios will be converted to runnable code within the documentation.  So it is important
