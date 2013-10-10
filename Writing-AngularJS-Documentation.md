@@ -75,8 +75,8 @@ current documentation:
 * `directiveInfo`
 
 ## Code blocks
-In line code can be specified by enclosing the code in back-ticks (`).
-A block of multi-line code can be enclosed in triple back-ticks (```) but it is formatted better if
+In line code can be specified by enclosing the code in back-ticks (\`).
+A block of multi-line code can be enclosed in triple back-ticks (\`\`\`) but it is formatted better if
 it is enclosed in &lt;pre&gt;...&lt;/pre&gt; tags and the code lines themselves are indented.
 
 ## Writing examples and e2e scenarios
