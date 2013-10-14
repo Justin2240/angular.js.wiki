@@ -11,4 +11,5 @@ List of folks who offer AngularJS courses.
 ## Instructor-led training
 | Company | Description | Contact |
 | --- | --- | --- |
+| [Oasis Digital](http://oasisdigital.com/) | 3-day course, public offering in St. Louis MO, or on-site | [Angular Boot Camp](http://angularbootcamp.com/) |
 | TBD | TBD | TBD |
