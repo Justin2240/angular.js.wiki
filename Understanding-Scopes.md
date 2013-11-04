@@ -120,9 +120,7 @@ Typing (say, "77") into the first input textbox causes the child scope to get a 
 
 Typing (say, "99") into the second input textbox does not result in a new child property. Because tpl2.html binds the model to an object property, prototypal inheritance kicks in when the ngModel looks for object myObject -- it finds it in the parent scope.
 
-![ng-include object](http://i.stack.imgur.com/QjvVK.png)
-
-**NOTE:** the picture above is incorrect, the red "99" should still be 50, and the 11 should instead be 99.
+![ng-include object](http://i.imgur.com/ovJeGpo.png)
 
 We can rewrite the first template to use $parent, if we don't want to change our model from a primitive to an object:
 
