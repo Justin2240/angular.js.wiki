@@ -42,3 +42,4 @@ List of projects / examples
 * https://github.com/agektmr/ProjectTabManager - Chrome Extension v2 using Angular
 * https://github.com/ivan-dyachenko/bamboo-status - Chrome Extension using Angular and CoffeeScript
 * https://github.com/thewildpendulum/angular-phonegap-seed - Angular + PhoneGap seed project
+* https://github.com/gesellix/keepass-node - KeePass2 reader - AngularJS + Bootstrap + Angular-Treeview + ZeroClipboard + Node.js
