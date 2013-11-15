@@ -82,6 +82,9 @@ We deleted the childScope property first, then when we try to access the propert
 
 ![after deleting a property](http://i.stack.imgur.com/56uoe.png)
 
+Here is a [jsfiddle](http://jsfiddle.net/5qjLd/) where you can see the above javascript prototypical inheritance examples being modified and their result (open up your browser's console to see the output. The console output can be viewed as what the 'RootScope' would see).
+
+
 ## <a id="Angular"></a>Angular Scope Inheritance
 
 The contenders:
