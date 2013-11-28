@@ -1,6 +1,7 @@
 **Visit <http://builtwith.angularjs.org> for the latest additions!**
 
 Launched sites:
+* http://www.programming-free.com/p/currency-converter-using-angularjs.html - Simple Currency Converter using AngularJS and ASP.NET Web API
 * http://www.goread.io/ - Google Reader clone (Angular + Go) - source at https://github.com/mjibson/goread
 * https://www.fivetran.com/ - Data analysis made easy
 * http://pikock.github.com/bootstrap-magic/ - bootstrap themes generator
