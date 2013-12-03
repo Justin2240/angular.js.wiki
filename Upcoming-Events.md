@@ -6,3 +6,8 @@ Upcoming AngularJS talks, meetups and hackathons. All talks in English, unless o
 
 - **19 November -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/150828882/) - "The Thick Front-End"
 Will also be livestreamed on [YouTube] (http://youtube.com/user/angularjs/live)
+
+##December
+
+- **10 December -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/153720082/) - "Angular on the go: Using Angular to power mobile apps"
+Will also be livestreamed on [YouTube] (http://youtube.com/user/angularjs/live)
