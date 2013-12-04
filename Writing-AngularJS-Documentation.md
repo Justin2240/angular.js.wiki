@@ -26,7 +26,7 @@ interested in the following directives:
 * `@requires` - normally indicates that a JavaScript module is required; in an Angular service it is used to describe what other services this service relies on
 * `@property` - describes a property of an object
 * `@description` - used to provide a description of a component in markdown
-* `@link` - specifies a link to a URL or a type in the API reference
+* `@link` - specifies a link to a URL or a type in the API reference. **NOTE**: to link to `ng.$rootScope.Scope#$on` insert `methods_` between `#` and the actual method name: `{@link ng.$rootScope.Scope#methods_$on listen}`. Same goes for properties and events.
 * `@example` - specifies an example that will be formatted as a code block
 * `@deprecated` - specifies that the following code is deprecated and should not be used
 * `@this` - specifies what `this` refers to in the context of a documented function
