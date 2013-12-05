@@ -9,5 +9,7 @@ Will also be livestreamed on [YouTube] (http://youtube.com/user/angularjs/live)
 
 ##December
 
+- **9 December -- San Francisco, CA**: [AngularJS-SF Meetup] (http://www.meetup.com/AngularJS-SF/events/154141862/) - "Angular on the go: Using Angular to power mobile apps"
+
 - **10 December -- Mountain View, CA**: [AngularJS-MTV Meetup] (http://www.meetup.com/AngularJS-MTV/events/153720082/) - "Angular on the go: Using Angular to power mobile apps"
 Will also be livestreamed on [YouTube] (http://youtube.com/user/angularjs/live)
