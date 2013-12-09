@@ -46,3 +46,4 @@ List of projects / examples
 * https://github.com/ivan-dyachenko/bamboo-status - Chrome Extension using Angular and CoffeeScript
 * https://github.com/thewildpendulum/angular-phonegap-seed - Angular + PhoneGap seed project
 * https://github.com/gesellix/keepass-node - KeePass2 reader - AngularJS + Bootstrap + Angular-Treeview + ZeroClipboard + Node.js
+* https://github.com/kelp404/angular-form-builder - Angular Form Builder - AngularJS + Bootstrap + jQuery
