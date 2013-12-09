@@ -15,6 +15,7 @@ Launched sites:
 * http://lookaround.herokuapp.com/ - Search the places near you ( angular + bootstrap + Google maps,places api )
 * https://merchant.ebaycommercenetwork.com/ - Advertising Merchant Account Center. See intro video - http://youtu.be/ATvD7EvIzCE
 * http://ggtracker.com - analyze your StarCraft games and get better faster
+* http://www.costcophotocenter.com/ - Upload, print and manage your photos online
 
 List of projects / examples
 
