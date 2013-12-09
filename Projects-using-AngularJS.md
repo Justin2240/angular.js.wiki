@@ -16,6 +16,7 @@ Launched sites:
 * https://merchant.ebaycommercenetwork.com/ - Advertising Merchant Account Center. See intro video - http://youtu.be/ATvD7EvIzCE
 * http://ggtracker.com - analyze your StarCraft games and get better faster
 * http://www.costcophotocenter.com/ - Upload, print and manage your photos online
+* http://www.yearofmoo.com - Great blog resource for AngularJS
 
 List of projects / examples
 
