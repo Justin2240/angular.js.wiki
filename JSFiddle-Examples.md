@@ -59,7 +59,7 @@ http://jsfiddle.net/psu9c/6/
 * Form Validation with Tooltips using Validation CSS Classnames (Adam Bradley): http://jsfiddle.net/adamdbradley/Qdk5M/
 * Angular Bootstrap Tabbable with ng-view and url as current tab deep linking (Andy Joslin): http://plnkr.co/edit/PjuAWn?p=preview
 * Angular Bootstrap NavBarTop directive with ng-transclude (Brian Ford): http://embed.plnkr.co/UZJ3IG
-* Angular integration with [Really Simple Color Picker (jQuery)](https://github.com/laktek/really-simple-color-picker) (Brandon Tilley): http://jsfiddle.net/BinaryMuse/x2uwQ/
+* Angular integration with [Really Simple Color Picker (jQuery)](https://github.com/laktek/really-simple-color-picker) (Brandon Tilley): http://jsfiddle.net/BinaryMuse/AnMhx/
 * Example form wizard showing multi-step process using Bootstrap tabs and ng-switch (Ben Grimes): http://jsfiddle.net/bgrimes/58wqH/
 
 ## Version 1.0.1
