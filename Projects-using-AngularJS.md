@@ -17,7 +17,8 @@ Launched sites:
 * http://ggtracker.com - analyze your StarCraft games and get better faster
 * http://www.costcophotocenter.com/ - Upload, print and manage your photos online
 * http://www.yearofmoo.com - Great blog resource for AngularJS
-* http://www.worktile.com - AngularJS + Bootstrap + Node.JS  
+* http://www.worktile.com - AngularJS + Bootstrap + Node.JS 
+ 
 List of projects / examples
 
 * https://github.com/shidhincr/LookAround - Angular + Bootstrap + Google Maps + Google Places API
