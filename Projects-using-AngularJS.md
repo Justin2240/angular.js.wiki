@@ -17,7 +17,7 @@ Launched sites:
 * http://ggtracker.com - analyze your StarCraft games and get better faster
 * http://www.costcophotocenter.com/ - Upload, print and manage your photos online
 * http://www.yearofmoo.com - Great blog resource for AngularJS
-* http://www.worktile.com - AngularJS + Bootstrap + Node.JS 
+* http://www.worktile.com - AngularJS + Bootstrap + Node.JS
  
 List of projects / examples
 
@@ -48,3 +48,4 @@ List of projects / examples
 * https://github.com/thewildpendulum/angular-phonegap-seed - Angular + PhoneGap seed project
 * https://github.com/gesellix/keepass-node - KeePass2 reader - AngularJS + Bootstrap + Angular-Treeview + ZeroClipboard + Node.js
 * https://github.com/kelp404/angular-form-builder - Angular Form Builder - AngularJS + Bootstrap + jQuery
+* https://github.com/dougjohnston/angular-drum-machine - Angular Drum Machine (demo: http://drums.dojosto.com)
