@@ -6,6 +6,9 @@ Please edit and add!
 Information about version changes can be found in the Changelog:
 https://github.com/angular/angular.js/blob/master/CHANGELOG.md
 
+## Version 1.2.x
+* Dirty animations with animate.css (https://github.com/nazmul-hoque/angular-animate)
+
 ## Version 1.1.5
 * Simple tabs for angular framework. [Repo](https://github.com/nervgh/angular-tabs), [live demo](http://nervgh.github.io/pages/angular-tabs)
 * Dirty animations with animate.css [extend demo](http://nervgh.github.io/pages/angularjs-and-animatecss/)
