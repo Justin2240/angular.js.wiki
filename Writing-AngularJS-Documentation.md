@@ -44,7 +44,7 @@ code-base:
 * `@scope` - specifies that the documented directive will create a new scope
 * `@priority` - specifies the documented directive's priority
 * `@animations` - specifies the animations that the documented directive supports
-* `@restrict` - specifies how the usage section should display directives, i.e. `@restrict ECA` means [E]lement, [C]lass, and [A]ttribute
+* `@restrict` - specifies how directives should be shown in the usage section. For example, for [E]lement, [A]ttribute, and [C]lass, use `@restrict ECA`
 * `@methodOf type` - links a method to the object/service where it is defined
 * `@propertyOf type` - links a property to the object/service where it is defined
 * `@eventOf type` - links a method to the object/service where it is defined
