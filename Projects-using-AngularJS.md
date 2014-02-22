@@ -21,6 +21,7 @@ Launched sites:
  
 List of projects / examples
 
+* https://github.com/ShankarKamble/Riffle-Shuffle-in-Mean-Stack - Angular Form Builder - AngularJS +     Bootstrap + Node.js + MongoDB (Riffle Suffle Deal Deck in Mean Stack)
 * https://github.com/shidhincr/LookAround - Angular + Bootstrap + Google Maps + Google Places API
 * https://github.com/Goktug/NgVideo - Youtube Search Application with AngularJS and LocalStorage
 * https://github.com/pkukielka/angular-panels - Bootstrap angular.js portal
