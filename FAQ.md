@@ -11,7 +11,7 @@ _Editors: put 2 spaces at the end of a question to create a `<br>`_
 Calling `angular.module('myApp', [])` will ALWAYS create a new module (and wipe out your existing one). Instead, make sure to call `angular.module('myApp')` with only 1 parameter to refer to an already created module.
 
 4. **How to render unescaped data?**  
-[ng-bind-html-unsafe](http://docs.angularjs.org/api/ng.directive:ngBindHtmlUnsafe)
+[$sce.trustAsHtml](http://stackoverflow.com/a/19705096/775359)
 
 5. **How can I watch when an array/object/$resource-result is modified?**  
 `$scope.$watch` has a third parameter to monitor changes by value ([and not by reference](http://snook.ca/archives/javascript/javascript_pass)).
