@@ -47,7 +47,8 @@ Escape it: `$resource('example.com\\:8080')`
 14. **Why do plugins that trigger the `change` event not seem to work?**  
 Angular watches the [input](https://developer.mozilla.org/en-US/docs/DOM/DOM_event_reference/input) event, not the 'change' event.
 
-15. Don't use jQuery to toggle crap. Just use a lot of variable flags inline: `<a ng-click="flags.open=!flags.open">...<div ng-class="{active:flags.open}">` 
+15. **Don't use jQuery to toggle crap. Just use a lot of variable flags inline**
+`<a ng-click="flags.open=!flags.open">...<div ng-class="{active:flags.open}">` 
 
 16. **How can I view the scope from the DOM inspector?**  
 **Google Chrome:** install the [Batarang extension](https://chrome.google.com/webstore/detail/angularjs-batarang/ighdmehidhipcmcojjgiloacoafjmpfk?utm_source=chrome-ntp-icon), inspect a DOM element, _then_ type `$scope` in the console  
@@ -90,7 +91,7 @@ myAppModule.config(function($routeProvider, $provide) {
       return get(url, config);
     };
     return $delegate;
-  };
+  });
 });
 ```
 
