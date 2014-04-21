@@ -39,7 +39,7 @@ app.config(function($provide) {
 });
 ```
 
-It's important to understand, so I'll rephrase: under the hood, AngularJS is calling the **exact same code** that we wrote above (the `$provider.provide` version) *for* us. There is literally, 100% no difference in the two versions. `value` works just the same way--if whatever we would return from our `$get` function (aka our `factory` function) is always exactly the same, we can write even less code using `value`. For example, since we always return the same function for our `greeting` service, we can use `value` to define it, too:
+It's important to understand, so I'll rephrase: under the hood, AngularJS is calling the **exact same code** that we wrote above (the `$provide.provider` version) *for* us. There is literally, 100% no difference in the two versions. `value` works just the same way--if whatever we would return from our `$get` function (aka our `factory` function) is always exactly the same, we can write even less code using `value`. For example, since we always return the same function for our `greeting` service, we can use `value` to define it, too:
 
 ```javascript
 app.config(function($provide) {
