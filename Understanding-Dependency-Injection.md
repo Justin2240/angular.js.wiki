@@ -27,7 +27,7 @@ app.controller('MainController', function($scope, greeting) {
 });
 ```
 
-**Now here's the trick.** `factory`, `service`, and `value` are all just shortcuts to define more or less of a provider--that is, they provide a means of defining a provider without having to type all that stuff out. For example, you could write that **exact same provider** just like this:
+**Now here's the trick.** `factory`, `service`, and `value` are all just shortcuts to define a provider--that is, they provide a means of defining a provider without having to type all that stuff out. For example, you could write that **exact same provider** just like this:
 
 ```javascript
 app.config(function($provide) {
