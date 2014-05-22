@@ -162,13 +162,13 @@ Ng-repeat works a little differently. Suppose we have in our controller:
 And in our HTML:
 
     <ul><li ng-repeat="num in myArrayOfPrimitives">
-           <input ng-model="num">
+           <input ng-model="num"></input>
         </li>
-    <ul>
+    </ul>
     <ul><li ng-repeat="obj in myArrayOfObjects">
-           <input ng-model="obj.num">
+           <input ng-model="obj.num"></input>
         </li>
-    <ul>
+    </ul>
 For each item/iteration, ng-repeat creates a new scope, which prototypically inherits from the parent scope, **but it also assigns the item's value to a new property on the new child scope**. (The name of the new property is the loop variable's name.) Here's what the Angular source code for ng-repeat actually is:
 
     childScope = scope.$new(); // child scope prototypically inherits from parent scope ...     
