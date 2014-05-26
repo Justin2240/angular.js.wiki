@@ -49,5 +49,5 @@ List of projects / examples
 * https://github.com/thewildpendulum/angular-phonegap-seed - Angular + PhoneGap seed project
 * https://github.com/gesellix/keepass-node - KeePass2 reader - AngularJS + Bootstrap + Angular-Treeview + ZeroClipboard + Node.js
 * https://github.com/kelp404/angular-form-builder - Angular Form Builder - AngularJS + Bootstrap + jQuery
-* https://github.com/dougjohnston/angular-drum-machine - Angular Drum Machine (demo: http://drums.dojosto.com)
+* https://github.com/dougjohnston/angular-drum-machine - Drum Machine built with Angular<br>Demo: http://drums.dojosto.com
 * https://github.com/markwylde/Flickular-Demo - example using services, directives, ajax, jasmine, karma, grunt
