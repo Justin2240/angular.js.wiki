@@ -9,7 +9,7 @@ specific documentation, by simply checking out a version of AngularJS and runnin
 The flavour of jsdoc used by AngularJS is called ngdoc and is parsed by a nodejs utility stored in the AngularJS project itself under the `/docs/src` folder.  There are test specs for this utility in `/docs/spec`.  The documentation is best built using grunt:
 
 ```
-grunt release
+grunt package
 ```
 
 This will generate all the AngularJS distribution files and also the documentation.  Look for them inside `/build/docs`.
