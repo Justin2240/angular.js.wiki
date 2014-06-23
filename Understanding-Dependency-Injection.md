@@ -180,7 +180,7 @@ Since this is a more complex example, here's a working demonstration: http://jsf
 Controllers ([`$controller`](http://docs.angularjs.org/api/ng.$controller))
 ---------------------------------------------------------------------------
 
-Controller functions can be injected into, but controllers themselves can't be injected into other things. That's because controllers aren't created via the provider. Instead, there is a built-in Angular service called `$controller` that is responsible for setting up your controllers. When you call `myMod.controller(...)`, you're actually accessing [this service's provider](http://docs.angularjs.org/api/ng.$controllerProvider), just like in the last section.
+You can inject things into controllers, but you can't inject controllers into things. That's because controllers aren't created via the provider. Instead, there is a built-in Angular service called `$controller` that is responsible for setting up your controllers. When you call `myMod.controller(...)`, you're actually accessing [this service's provider](http://docs.angularjs.org/api/ng.$controllerProvider), just like in the last section.
 
 For example, when you define a controller like this:
 
