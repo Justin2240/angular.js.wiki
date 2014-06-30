@@ -71,7 +71,7 @@ If you change `newVal` inside your `$scope.$watch(newVal, oldVal)` it could fire
 22. **When should I use `$scope.$apply()`?**  
 [You should **ONLY** use `$scope.$apply` in non-angular events/callbacks. It _usually_ doesn't belong anywhere else.](https://github.com/angular/angular.js/wiki/When-to-use-$scope.$apply())
 
-23. **With `html5mode` enabled, how do I get the default `<a href>` behavior back?**
+23. **With `html5mode` enabled, how do I get the default `<a href>` behavior back?**  
 If you want a link to cause a full page refresh then add `target="_self"` to your `<a>` tag
 
 24. **How do I [`.preventDefault()`](http://api.jquery.com/event.preventDefault/) or [`.stopPropagation()`](http://api.jquery.com/event.stopPropagation/)?**  
