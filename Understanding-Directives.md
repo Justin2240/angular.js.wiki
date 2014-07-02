@@ -29,7 +29,7 @@ myApp.directive('uiJq', function InjectingFunction(){
         // === LinkingFunction === //
         // Logic is executed once (1) for every RENDERED instance.
         // Once for each row in an ng-repeat when the row is created.
-        // If ui-if or ng-switch may also affect if this is executed.
+        // Note that ng-if or ng-switch may also affect if this is executed.
         // Scope IS available because controller logic has finished executing.
         // All variables and expression values can finally be determined.
         // Angular is rendering cached templates. It's too late to add templates for angular
@@ -64,7 +64,7 @@ The difference is that `PreLinkingFunction()` will fire on the parent first, the
 
 **This does _NOT_ accomodate for async changes such as loading `$scope` data via AJAX**
 
-If you need to wait till your `$scope` data finishes loading try using [ui-if](http://angular-ui.github.com/#directives-if) to defer linking of a block of DOM.
+If you need to wait till your `$scope` data finishes loading try using [ng-if](http://docs.angularjs.org/api/ng/directive/ngIf) to defer linking of a block of DOM.
 
 ## $element === angular.element() === jQuery() === $()
 
