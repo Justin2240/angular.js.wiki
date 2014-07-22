@@ -1,6 +1,8 @@
 **Visit <http://builtwith.angularjs.org> for the latest additions!**
 
 Launched sites:
+* http://coinkite.github.io/coinkite-bitcoin-atm/ - Bitcoin ATM - Open Source
+* http://coinkite.github.io/coinkite-angular/ - API Browser made with Angular
 * https://beta.antwerpen.be - New social / app platform for the City of Antwerp
 * http://www.gifteng.com - social community for free stuff using AngularJS and Bootsrap (flat)
 * http://www.programming-free.com/p/currency-converter-using-angularjs.html - Simple Currency Converter using AngularJS and ASP.NET Web API
