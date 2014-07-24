@@ -22,6 +22,7 @@ Launched sites:
 * http://www.costcophotocenter.com/ - Upload, print and manage your photos online
 * http://www.yearofmoo.com - Great blog resource for AngularJS
 * http://www.worktile.com - AngularJS + Bootstrap + Node.JS
+* http://www.astutesoft.co.za - AngularJS + Prismic.io
  
 List of projects / examples
 * https://github.com/ShankarKamble/chat-with-geolocation- Angular Form Builder - AngularJS +     Bootstrap + Node.js + MongoDB + Socket.io + Google Map (User Chat Application with GeoLocation in Mean Stack)
