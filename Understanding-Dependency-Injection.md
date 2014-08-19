@@ -1,6 +1,6 @@
 Dependency injection in AngularJS is supremely useful, and the key to making easily testable components. This article explains how Angular's dependency injection system works.
 
-The Provider ([`$provide`](http://docs.angularjs.org/api/auto/object/$provide))
+The Provider ([`$provide`](https://docs.angularjs.org/api/auto/service/$provide))
 ------------------------------------------------------------------------
 
 The `$provide` service is responsible for telling Angular how to create new injectable things; these things are called **services**. Services are defined by things called **providers**, which is what you're creating when you use `$provide`. Defining a provider is done via the `provider` method on the `$provide` service, and you can get hold of the `$provide` service by asking for it to be injected into an application's `config` function. An example might be something like this:
