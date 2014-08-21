@@ -56,3 +56,4 @@ List of projects / examples
 * https://github.com/kelp404/angular-form-builder - Angular Form Builder - AngularJS + Bootstrap + jQuery
 * https://github.com/dougjohnston/angular-drum-machine - Drum Machine built with Angular<br>Demo: http://drums.dojosto.com
 * https://github.com/markwylde/Flickular-Demo - example using services, directives, ajax, jasmine, karma, grunt
+* http://www.zkoss.org/zk-angular-demo/ - Example using ZK MVVM + AngularJS + Bootstrap
