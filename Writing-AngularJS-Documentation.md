@@ -1,9 +1,8 @@
 The AngularJS project uses a form of [jsdoc](http://usejsdoc.org/) for all of its documentation.
 
-This means that all the docs are stored inline in the source code and so is kept in sync as the code changes.
+This means that all the docs are stored inline in the source code and so are kept in sync as the code changes.
 
-It also means that since we generate the documentation from the source code, we can easily provide version
-specific documentation, by simply checking out a version of AngularJS and running the build.
+It also means that since we generate the documentation from the source code, we can easily provide version-specific documentation by simply checking out a version of AngularJS and running the build.
 
 ## Using `ngdoc`
 The flavour of jsdoc used by AngularJS is called ngdoc and is parsed by a Node.js utility called [Dgeni](https://github.com/angular/dgeni).  The documentation is best built using grunt:
