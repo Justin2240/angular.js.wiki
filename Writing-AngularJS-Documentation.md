@@ -6,7 +6,7 @@ It also means that since we generate the documentation from the source code, we 
 specific documentation, by simply checking out a version of AngularJS and running the build.
 
 ## Using `ngdoc`
-The flavour of jsdoc used by AngularJS is called ngdoc and is parsed by a nodejs utility stored in the AngularJS project itself under the `/docs/src` folder.  There are test specs for this utility in `/docs/spec`.  The documentation is best built using grunt:
+The flavour of jsdoc used by AngularJS is called ngdoc and is parsed by a Node.js utility called [Dgeni](https://github.com/angular/dgeni).  The documentation is best built using grunt:
 
 ```
 grunt package
@@ -37,6 +37,9 @@ Parameters can be made optional by putting the `[name]` in square brackets; e.g.
 Descriptions can contain markdown formatting
 
 ### AngularJS specific ngdoc directives
+
+*Note: This section is a bit outdated. More up-to-date information can be found in [the Dgeni project](https://github.com/angular/dgeni-packages/blob/master/NOTES.md).*
+
 In addition to the standard jsdoc directives, there are a number that are specific to the Angular
 code-base:
 
