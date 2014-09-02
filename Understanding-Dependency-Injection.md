@@ -6,7 +6,7 @@ The Provider ([`$provide`](https://docs.angularjs.org/api/auto/service/$provide)
 The `$provide` service is responsible for telling Angular how to create new injectable things; these things are called **services**. Services are defined by things called **providers**, which is what you're creating when you use `$provide`. Defining a provider is done via the `provider` method on the `$provide` service, and you can get hold of the `$provide` service by asking for it to be injected into an application's `config` function. An example might be something like this:
 
 ```javascript
-app.config(function($provide) {
+myMod.config(function($provide) {
   $provide.provider('greeting', function() {
     this.$get = function() {
       return function(name) {
@@ -20,7 +20,7 @@ app.config(function($provide) {
 Here we've defined a new provider for a service called `greeting`; we can inject a variable named `greeting` into any injectable function (like controllers, more on that later) and Angular will call the provider's `$get` function in order to return a new instance of the service. In this case, the thing that will be injected is a function that takes a `name` parameter and `alert`s a message based on the name. We might use it like this:
 
 ```javascript
-app.controller('MainController', function($scope, greeting) {
+myMod.controller('MainController', function($scope, greeting) {
   $scope.onClick = function() {
     greeting('Ford Prefect');
   };
@@ -30,7 +30,7 @@ app.controller('MainController', function($scope, greeting) {
 **Now here's the trick.** `factory`, `service`, and `value` are all just shortcuts to define various parts of a provider--that is, they provide a means of defining a provider without having to type all that stuff out. For example, you could write that **exact same provider** just like this:
 
 ```javascript
-app.config(function($provide) {
+myMod.config(function($provide) {
   $provide.factory('greeting', function() {
     return function(name) {
       alert("Hello, " + name);
@@ -42,7 +42,7 @@ app.config(function($provide) {
 It's important to understand, so I'll rephrase: under the hood, AngularJS is calling the **exact same code** that we wrote above (the `$provide.provider` version) *for* us. There is literally, 100% no difference in the two versions. `value` works just the same way--if whatever we would return from our `$get` function (aka our `factory` function) is always exactly the same, we can write even less code using `value`. For example, since we always return the same function for our `greeting` service, we can use `value` to define it, too:
 
 ```javascript
-app.config(function($provide) {
+myMod.config(function($provide) {
   $provide.value('greeting', function(name) {
     alert("Hello, " + name);
   });
@@ -51,7 +51,7 @@ app.config(function($provide) {
 
 Again, this is 100% identical to the other two methods we've used to define this function--it's just a way to save some typing.
 
-Now you probably noticed this annoying `app.config(function($provide) { ... })` thing I've been using. Since defining new providers (via *any* of the given methods above) is so common, AngularJS exposes the `$provider` methods directly on the module object, to save even more typing:
+Now you probably noticed this annoying `myMod.config(function($provide) { ... })` thing I've been using. Since defining new providers (via *any* of the given methods above) is so common, AngularJS exposes the `$provider` methods directly on the module object, to save even more typing:
 
 ```javascript
 var myMod = angular.module('myModule', []);
