@@ -24,7 +24,8 @@ Launched sites:
 * http://www.worktile.com - AngularJS + Bootstrap + Node.JS
 * http://www.astutesoft.co.za - AngularJS + Prismic.io
 * http://www.kanui.com.br - Brazilian E-commerce
- 
+* https://www.keepalo.com - Organizational suite
+
 List of projects / examples
 * https://github.com/ShankarKamble/chat-with-geolocation - Angular Form Builder - AngularJS +     Bootstrap + Node.js + MongoDB + Socket.io + Google Map (User Chat Application with GeoLocation in Mean Stack)
 * https://github.com/ShankarKamble/Riffle-Shuffle-in-Mean-Stack - Angular Form Builder - AngularJS +     Bootstrap + Node.js + MongoDB (Riffle Suffle Deal Deck in Mean Stack)
