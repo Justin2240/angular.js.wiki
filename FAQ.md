@@ -52,7 +52,7 @@ Angular watches the [input](https://developer.mozilla.org/en-US/docs/DOM/DOM_eve
 
 16. **How can I view the scope from the DOM inspector?**  
 **Google Chrome:** install the [Batarang extension](https://chrome.google.com/webstore/detail/angularjs-batarang/ighdmehidhipcmcojjgiloacoafjmpfk?utm_source=chrome-ntp-icon), inspect a DOM element, _then_ type `$scope` in the console  
-**Firefox / Firebug:** inspect a DOM element, _then_ type `angular.element($0).scope()` (or `$($0).scope()`) in the console
+**Firefox / Firebug:** inspect a DOM element, _then_ type `angular.element($0).scope()` (or `$($0).scope()`) in the console  
 **IE 10+:** Using the F12 tool, inspect a DOM element, _then_ type `angular.element($0).scope()` (or `$($0).scope()`) in the console.
 
 17. **Do you have any good directive samples / libraries?**  
