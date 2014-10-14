@@ -25,6 +25,7 @@ Launched sites:
 * http://www.astutesoft.co.za - AngularJS + Prismic.io
 * http://www.kanui.com.br - Brazilian E-commerce
 * https://www.keepalo.com - Organizational suite
+* https://www.projectcamp.us - Online education platform
 
 List of projects / examples
 * https://github.com/ShankarKamble/chat-with-geolocation - Angular Form Builder - AngularJS +     Bootstrap + Node.js + MongoDB + Socket.io + Google Map (User Chat Application with GeoLocation in Mean Stack)
