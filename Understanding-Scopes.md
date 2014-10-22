@@ -117,27 +117,6 @@ Each ng-include generates a new child scope, which prototypically inherits from 
 
 ![ng-include](http://i.stack.imgur.com/ziDfx.png)
 
-** Edit from a beginner. The following explanation will probably be useful to other beginners, but definitely needs to be spruced up by someone more experienced.**
-
-Say that you type "77" into the first input textbox. This is (maybe?) analogous to doing ChildScope1.myPrimitive = 77. Similarly, typing "99" into the second input textbox is (maybe?) analogous to doing ChildScope2.myObject.aNumber = 99. To understand what's happening here, you have to understand two important rules:
-
-1. When you're setting, don't look up the prototype chain.
-2. When you're getting, look up the prototype chain.
-
-So let's consider ChildScope1.myPrimitive = 77. Here's what we do:
-- Because it's setting, we just assign 77 to the key myPrimitive of the object ChildScope1.
-
-Now let's consider ChildScope2.myObject.aNumber = 99.
-- It still looks like setting. So wouldn't we just create set the ChildScope2 object to look something like this: 
-{
-  myObject: {
-    aNumber: 99;
-  }
-}
-- Turns out, the answer is no. In order to set, you take the last dot (the one in between myObject and aNumber) and you evaluate to the left of it. So the first step is to evaluate (aka get) ChildScope2.myObject. Because this is getting, we can look up the prototype chain. The ChildScope2 object doesn't have a myObject key, so it looks up the chain and finds it on the Parent object. So ChildScope2.myObject actually references the Parent.myObject now. And then we assign 99 to the aNumber key of the current object (which is Parent.myObject).
-
-** End of beginner edits**
-
 Typing (say, "77") into the first input textbox causes the child scope to get a new myPrimitive scope property that hides/shadows the parent scope property of the same name. This is probably not what you want/expect.
 
 ![ng-include primitive](http://i.stack.imgur.com/7l8dg.png)
