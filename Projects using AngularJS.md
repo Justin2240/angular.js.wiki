@@ -28,6 +28,7 @@ Launched sites:
 * https://www.projectcamp.us - Online education platform
 
 List of projects / examples
+* https://github.com/AgronKabashi/TemplateEngine (Design and build web applications using only your web browser)
 * https://github.com/ShankarKamble/chat-with-geolocation - Angular Form Builder - AngularJS +     Bootstrap + Node.js + MongoDB + Socket.io + Google Map (User Chat Application with GeoLocation in Mean Stack)
 * https://github.com/ShankarKamble/Riffle-Shuffle-in-Mean-Stack - Angular Form Builder - AngularJS +     Bootstrap + Node.js + MongoDB (Riffle Suffle Deal Deck in Mean Stack)
 * https://github.com/shidhincr/LookAround - Angular + Bootstrap + Google Maps + Google Places API
