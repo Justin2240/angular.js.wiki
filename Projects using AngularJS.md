@@ -62,4 +62,4 @@ List of projects / examples
 * https://github.com/markwylde/Flickular-Demo - example using services, directives, ajax, jasmine, karma, grunt
 * http://www.zkoss.org/zk-angular-demo/ - Example using ZK MVVM + AngularJS + Bootstrap
 * https://github.com/bvaughn/angular-form-for/ - Form creation and validation
-*https://github.com/hrhrprasath/NgDicomViewer -An Angular application to view dicom images 
+* https://github.com/hrhrprasath/NgDicomViewer -An Angular application to view dicom images 
