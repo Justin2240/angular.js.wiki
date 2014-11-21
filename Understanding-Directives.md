@@ -133,6 +133,15 @@ myApp.directive('b', function(){
   }
 })
 ```
+### Specialized the Directive Configuration
+Sometimes you want create a specialized version of a directive with a new name that has different configuration options (such as templateUrl), while leaving the original directive available. Any directive that is registered makes available a special service with the name 'Directive' appended to it. If you registered `<my-dir>` (with the name 'myDir') it will create a service called 'myDirDirective'. If you inject that into a new directive provider function, you will get an array of directive configurations (in priority order, presumably).  Choose the one you want (usually the first), make a shallow copy of it, modify the configuration and return it.
+```js
+// <div b></div>
+ui.directive('a', ... )
+myApp.directive('b', function(aDirective){
+   return angular.extend({}, aDirective[0], { templateUrl: 'newTemplate.html' });
+})
+```
 ## Footnotes
 
 1. A [transcluding function](http://docs.angularjs.org/guide/directive) is actually a 4th layer, but this is not used by uiJq
