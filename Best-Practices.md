@@ -26,5 +26,5 @@
   * Spread route definitions across multiple module `.config()` methods
   * Modules can have their own dependencies (including external)
   * **Folder structure _should_ reflect module structure**
-* **Add Bower Support**  
+* **Add NPM and Bower Support**  
   This has become the standard for AngularJS so it's a good idea to familiarize yourself
