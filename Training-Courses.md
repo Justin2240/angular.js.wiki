@@ -13,4 +13,5 @@ List of folks who offer AngularJS courses.
 | Company | Description | Contact |
 | --- | --- | --- |
 | [Oasis Digital](http://oasisdigital.com/) | 3-day course, public offering in St. Louis MO, or on-site | [Angular Boot Camp](http://angularbootcamp.com/) |
+| [Framework Training](https://www.frameworktraining.co.uk/) | Hands-on AngularJS training (with Node, Bootstrap etc) in London, UK & On-site | [AngularJS Training Course](https://www.frameworktraining.co.uk/angularjs-training-course/) |
 | TBD | TBD | TBD |
