@@ -108,7 +108,7 @@ var myFunction = function(greeting) {
 $injector.invoke(myFunction);
 ```
 
-Its worth noting that the injector will only create an instance of a service *once*. It then caches whatever the provider returns by the service's name; the next time you ask for the service, you'll actually get the exact same object.
+It's worth noting that the injector will only create an instance of a service *once*. It then caches whatever the provider returns by the service's name; the next time you ask for the service, you'll actually get the exact same object.
 
 So, it stands to reason that you can inject services into **any function that is called with `$injector.invoke`**. This includes
 
