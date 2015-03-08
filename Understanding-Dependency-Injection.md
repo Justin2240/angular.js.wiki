@@ -124,7 +124,7 @@ Configuring Providers
 
 You may be wondering why anyone would bother to set up a full-fledged provider with the `provide` method if `factory`, `value`, etc. are so much easier. The answer is that providers allow a lot of configuration. We've already mentioned that when you create a service via the provider (or any of the shortcuts Angular gives you), you create a new provider that defines how that service is constructed. What I *didn't* mention is that these providers can be injected into `config` sections of your application so you can interact with them!
 
-First, Angular runs your application in two-phases--the `config` and `run` phases. The `config` phase, as we've seen, is where you can set up any providers as necessary. This is also where directives, controllers, filters, and the like get set up. The `run` phase, as you might guess, is where Angular actually compiles your DOM and starts up your app.
+First, Angular runs your application in two phases--the `config` and `run` phases. The `config` phase, as we've seen, is where you can set up any providers as necessary. This is also where directives, controllers, filters, and the like get set up. The `run` phase, as you might guess, is where Angular actually compiles your DOM and starts up your app.
 
 You can add additional code to be run in these phases with the `myMod.config` and `myMod.run` functions--each take a function to run during that specific phase. As we saw in the first section, these functions are injectable--we injected the built-in `$provide` service in our very first code sample. However, what's worth noting is that **during the `config` phase, only providers can be injected** (with the exception of the services in the `AUTO` module--`$provide` and `$injector`).
 
