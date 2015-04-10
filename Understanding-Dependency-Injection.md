@@ -51,7 +51,7 @@ myMod.config(function($provide) {
 
 Again, this is 100% identical to the other two methods we've used to define this function--it's just a way to save some typing.
 
-Now you probably noticed this annoying `myMod.config(function($provide) { ... })` thing I've been using. Since defining new providers (via *any* of the given methods above) is so common, AngularJS exposes the `$provider` methods directly on the module object, to save even more typing:
+Now you probably noticed this annoying `myMod.config(function($provide) { ... })` thing I've been using. Since defining new providers (via *any* of the given methods above) is so common, AngularJS exposes the `$provide` methods directly on the module object, to save even more typing:
 
 ```javascript
 var myMod = angular.module('myModule', []);
