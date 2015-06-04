@@ -31,7 +31,6 @@ Launched sites:
 List of projects / examples
 * https://github.com/ivanproskuryakov/Aisel Framework based on Symfony2 & AngularJS 
 http://aisel.co
-
 * https://github.com/AgronKabashi/TemplateEngine (Design and build web applications using only your web browser)
 * https://github.com/ShankarKamble/chat-with-geolocation - Angular Form Builder - AngularJS +     Bootstrap + Node.js + MongoDB + Socket.io + Google Map (User Chat Application with GeoLocation in Mean Stack)
 * https://github.com/ShankarKamble/Riffle-Shuffle-in-Mean-Stack - Angular Form Builder - AngularJS +     Bootstrap + Node.js + MongoDB (Riffle Suffle Deal Deck in Mean Stack)
