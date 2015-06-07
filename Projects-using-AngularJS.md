@@ -1,7 +1,7 @@
 **Visit <http://builtwith.angularjs.org> for the latest additions!**
 
 Launched sites:
-* https://www.timelock.io - Online Personal Scheduling Software - Make meeting people easy.
+* https://www.timelock.io - Dynamic Email Marketing - Give life to your emails.
 * https://www.antwerpen.be - New social / app platform for the City of Antwerp
 * http://coinkite.github.io/coinkite-bitcoin-atm/ - Bitcoin ATM - Open Source
 * http://coinkite.github.io/coinkite-angular/ - API Browser made with Angular
