@@ -27,6 +27,7 @@ Launched sites:
 * http://www.kanui.com.br - Brazilian E-commerce
 * https://www.keepalo.com - Organizational suite
 * https://www.projectcamp.us - Online education platform
+* https://www.paytm.com - Indian Marketplace
 
 List of projects / examples
 * https://github.com/ivanproskuryakov/Aisel Framework based on Symfony2 & AngularJS 
