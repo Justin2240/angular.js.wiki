@@ -41,6 +41,7 @@ http://aisel.co
 * http://cupcakeipsum.com/ - Simple app for generating lorem-ipsum text
 * http://cburgdorf.github.com/angular-todo-app/ - Awesome TODO app
 * http://paul-hammant.github.com/StoryNavigator/navigator.html - Tabular presentation of static JSON data, with sorts/filters and a JQuery overlay.
+* http://pread.ly - Preadly is a global big data media platform - Angular. 
 * https://github.com/tigbro/jquery-mobile-angular-adapter - jQuery mobile + angular
 * https://github.com/tigbro/sencha-touch-angular-adapter - Sencha Touch + angular
 * http://hookercookerman.github.com/angularjs-todos/ - Very simple ToDo list, but nice design :-D
