@@ -13,6 +13,7 @@ List of folks who offer AngularJS courses.
 ## Instructor-led training
 | Company | Description | Contact |
 | --- | --- | --- |
+| [thoughtram](http://thoughtram.io) | We have over three years of experience and built widely used modules like [angular-translate](http://angular-translate.github.io). In our Angular Master Class you learn everything you need to know to build apps today that will work tomorrow. | [Angular Master Class](http://thoughtram.io/angular-master-class.html) | 500,00 € / 2 Days |
 | [Oasis Digital](http://oasisdigital.com/) | 3-day course, public offering in St. Louis MO, or on-site | [Angular Boot Camp](http://angularbootcamp.com/) |
 | [Framework Training](https://www.frameworktraining.co.uk/) | Hands-on AngularJS training (with Node, Bootstrap etc) in London, UK & On-site | [AngularJS Training Course](https://www.frameworktraining.co.uk/angularjs-training-course/) |
 | TBD | TBD | TBD |
