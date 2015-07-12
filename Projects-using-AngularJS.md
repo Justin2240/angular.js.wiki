@@ -1,6 +1,7 @@
 **Visit <http://builtwith.angularjs.org> for the latest additions!**
 
 Launched sites:
+* https://www.vitaliator.com - Fitness Social Plattform.
 * https://www.timelock.io - Dynamic Email Marketing - Give life to your emails.
 * https://www.antwerpen.be - New social / app platform for the City of Antwerp
 * http://coinkite.github.io/coinkite-bitcoin-atm/ - Bitcoin ATM - Open Source
