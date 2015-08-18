@@ -3,7 +3,7 @@ List of folks who offer AngularJS courses.
 ## Online courses
 | Course | Description | Company | Cost |
 | --- | --- | --- | --- |
-| [Learn and Understand AngularJS](https://tutsplus.com/course/easier-js-apps-with-angular/) | We'll design custom services, build custom directives, understand two-way binding, design a weather forecast app as a single page application, and lots more. Both starter and finished source code is provided as we go. | Udemy | $99 - $10 / Onetime Cost |
+| [Learn and Understand AngularJS](http://angularjs.rocks/) | We'll design custom services, build custom directives, understand two-way binding, design a weather forecast app as a single page application, and lots more. Both starter and finished source code is provided as we go. | Udemy | $99 - $10 / Onetime Cost |
 | [AngularJS Fundamentals](http://pluralsight.com/training/Courses/TableOfContents/angularjs-fundamentals) |  This course will teach you the AngularJS fundamentals required to create testable, MVC-style single page applications with AngularJS. | PluralSight | $29/month |
 | [Egghead Videos](http://www.egghead.io/) | The basics of AngularJS in bite-size chunks. | John Lindquist | $24.99/month $199.99/year | 
 | [Mastering AngularJS] (http://www.wintellectnow.com/Course/Detail/mastering-angularjs) | Over 7 hours of content taking a deep dive into Angular concepts from scope and dependency injection to web services and routing. | WintellectNOW | $29/month |
