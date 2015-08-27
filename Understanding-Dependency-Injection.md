@@ -58,6 +58,7 @@ var myMod = angular.module('myModule', []);
 
 myMod.provider("greeting", ...);
 myMod.factory("greeting", ...);
+myMod.service("greeting", ...);
 myMod.value("greeting", ...);
 ```
 
@@ -77,6 +78,12 @@ myMod.provider('greeting', function() {
 });
 
 myMod.factory('greeting', function() {
+  return function(name) {
+    alert("Hello, " + name);
+  };
+});
+
+myMod.service('greeting', function() {
   return function(name) {
     alert("Hello, " + name);
   };
