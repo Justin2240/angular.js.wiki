@@ -1,4 +1,4 @@
-**Visit <http://builtwith.angularjs.org> for the latest additions!**
+**Visit <https://www.madewithangular.com> for the latest additions!**
 
 Launched sites:
 * http://www.contentacle.com - Content management and planning software for bloggers and inbound marketers
