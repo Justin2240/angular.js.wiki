@@ -1,4 +1,4 @@
-**Executive Summary: **
+**Executive Summary:a**
 
 In AngularJS, a child scope normally prototypically inherits from its parent scope. One exception to this rule is a directive that uses `scope: { ... }` -- this creates an "isolate" scope that does not prototypically inherit.（and directive with transclusion） This construct is often used when creating a "reusable component" directive. In directives, the parent scope is used directly by default, which means that whatever you change in your directive that comes from the parent scope will also change in the parent scope. If you set `scope:true` (instead of `scope: { ... }`), then prototypical inheritance will be used for that directive.
 
