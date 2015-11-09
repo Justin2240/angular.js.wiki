@@ -52,7 +52,7 @@ The prototype chain is not consulted, and a new aString property is added to the
 
 Suppose we then do this:
 
-    childScope.anArray[1] = '22'
+    childScope.anArray[1] = 22
     childScope.anObject.property1 = 'child prop1'
 
 The prototype chain is consulted because the objects (anArray and anObject) are not found in the childScope. The objects are found in the parentScope, and the property values are updated on the original objects. No new properties are added to the childScope; no new objects are created. (Note that in JavaScript arrays and functions are also objects.)
