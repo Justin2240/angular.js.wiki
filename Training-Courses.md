@@ -17,4 +17,5 @@ List of folks who offer AngularJS courses.
 | [Oasis Digital](http://oasisdigital.com/) | 3-day course, public offering in St. Louis MO, or on-site | [Angular Boot Camp](http://angularbootcamp.com/) |
 | [Framework Training](https://www.frameworktraining.co.uk/) | Hands-on AngularJS training (with Node, Bootstrap etc) in London, UK & On-site | [AngularJS Training Course](https://www.frameworktraining.co.uk/angularjs-training-course/) |
 | [Web Age Solutions](http://www.webagesolutions.com) | Over 350 courses designed to provide hands-on experience in deploying modern technologies. We also create completely customized training solutions to meet unique training needs. | [AngularJS Training](http://www.webagesolutions.com/courses/WA2425-angularjs-training-angularjs-programming) |
+|[WISEN IT SOLUTIONS](http://javascripttrainingcourses.com) | Practical Oriented Realtime Example AngularJS Course | [AngularJS Training](http://javascripttrainingcourses.com/JS/Angularjs-Training) |
 | TBD | TBD | TBD |
