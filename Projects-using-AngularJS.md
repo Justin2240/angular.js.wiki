@@ -28,7 +28,6 @@ Launched sites:
 * http://www.worktile.com - AngularJS + Bootstrap + Node.JS
 * http://www.astutesoft.co.za - AngularJS + Prismic.io
 * http://www.kanui.com.br - Brazilian E-commerce
-* https://www.keepalo.com - Organizational suite
 * https://www.projectcamp.us - Online education platform
 * https://www.paytm.com - Indian Marketplace
 * https://www.xplenty.com - Data Integration Service. Simplified.
