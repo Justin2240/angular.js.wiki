@@ -142,6 +142,6 @@ myApp.directive('b', function(aDirective){
    return angular.extend({}, aDirective[0], { templateUrl: 'newTemplate.html' });
 })
 ```
-## Footnote
+## Footnotes
 
 1. A [transcluding function](http://docs.angularjs.org/guide/directive) is actually a 4th layer, but this is not used by uiJq
