@@ -31,6 +31,7 @@ Launched sites:
 * https://www.projectcamp.us - Online education platform
 * https://www.paytm.com - Indian Marketplace
 * https://www.xplenty.com - Data Integration Service. Simplified.
+* http://gohuh.com/music - Free music streaming. A YouTube and Spotify mash-up.
 
 List of projects / examples
 * https://github.com/ivanproskuryakov/Aisel Framework based on Symfony2 & AngularJS 
