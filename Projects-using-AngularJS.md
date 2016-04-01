@@ -1,6 +1,7 @@
 **Visit <https://www.madewithangular.com> for the latest additions!**
 
 Launched sites:
+* http://shalat.co - Pray Times location based for Muslim
 * http://www.contentacle.com - Content management and planning software for bloggers and inbound marketers
 * https://www.vitaliator.com - Fitness Social Plattform.
 * https://www.timelock.io - Add dynamic status bars (order updates, etc) to transactional email.
