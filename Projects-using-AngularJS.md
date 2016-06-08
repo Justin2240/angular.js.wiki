@@ -5,7 +5,6 @@ Launched sites:
 * http://www.contentacle.com - Content management and planning software for bloggers and inbound marketers
 * https://www.vitaliator.com - Fitness Social Plattform.
 * http://www.searcharound360.com - Find places, Geo coordinates and View Streets 360.
-* https://www.timelock.io - Add dynamic status bars (order updates, etc) to transactional email.
 * https://www.antwerpen.be - New social / app platform for the City of Antwerp
 * http://coinkite.github.io/coinkite-bitcoin-atm/ - Bitcoin ATM - Open Source
 * http://coinkite.github.io/coinkite-angular/ - API Browser made with Angular
