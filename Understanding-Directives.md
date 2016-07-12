@@ -94,21 +94,21 @@ Some well-designed directives (such as those found in AngularUI) can be configur
 Create a new directive that assumes the first directive has already been applied. You can require it on a parent DOM element, OR on the same DOM element. If you need to access functionality found in the primary directive, make it exposed via the directive controller (this may require submitting a Pull Request or feature request to the plugin developer).  
 ```js
 // <div a b></div>
-ui.directive('a', function(){
+ui.directive('a', function() {
   return {
-    controller: function(){
+    controller: function() {
       this.data = {}
       this.changeData = function( ... ) { ... }
     },
-    link: ($scope, $element, $attributes, controller) {
+    link: function($scope, $element, $attributes, controller) {
       controller.data = { ... }
     }
   }
 })
-myApp.directive('b', function(){
+myApp.directive('b', function() {
   return {
     require: 'a',
-    link: ($scope, $element, $attributes, aController) {
+    link: function($scope, $element, $attributes, aController) {
       aController.changeData()
       aController.data = { ... }
     }
