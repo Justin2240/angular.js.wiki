@@ -4,10 +4,8 @@ Launched sites:
 * https://gndf.io - Open Source Decision Engine.
 * http://shalat.co - Pray Times location based for Muslim
 * http://www.contentacle.com - Content management and planning software for bloggers and inbound marketers
-* https://www.vitaliator.com - Fitness Social Plattform.
 * http://www.searcharound360.com - Find places, Geo coordinates and View Streets 360.
 * https://www.antwerpen.be - New social / app platform for the City of Antwerp
-* http://coinkite.github.io/coinkite-bitcoin-atm/ - Bitcoin ATM - Open Source
 * http://coinkite.github.io/coinkite-angular/ - API Browser made with Angular
 * http://www.gifteng.com - social community for free stuff using AngularJS and Bootsrap (flat)
 * http://www.programming-free.com/p/currency-converter-using-angularjs.html - Simple Currency Converter using AngularJS and ASP.NET Web API
@@ -17,9 +15,6 @@ Launched sites:
 * http://tmtheme-editor.herokuapp.com - color-scheme editor for Sublime Text and Textmate
 * https://www.dqcakes.com
 * https://www.wooepa.com
-* http://my.trading.io - carbon offset trading plattform
-* http://m.everymote.com - a smarter control system, see http://www.everymote.com
-* https://rws-fishy-tags.herokuapp.com/ - a facebook app for tagging friend in a picture.
 * http://learni.st/ - a social learning platform
 * http://zuigo.com/ - a platform for organizing events (angular + rails4)
 * http://lookaround.herokuapp.com/ - Search the places near you ( angular + bootstrap + Google maps,places api )
@@ -33,7 +28,6 @@ Launched sites:
 * https://www.projectcamp.us - Online education platform
 * https://www.paytm.com - Indian Marketplace
 * https://www.xplenty.com - Data Integration Service. Simplified.
-* http://gohuh.com/music - Free music streaming. A YouTube and Spotify mash-up.
 
 List of projects / examples
 * https://github.com/ivanproskuryakov/Aisel Framework based on Symfony2 & AngularJS 
@@ -45,12 +39,8 @@ http://aisel.co
 * https://github.com/Goktug/NgVideo - Youtube Search Application with AngularJS and LocalStorage
 * https://github.com/pkukielka/angular-panels - Bootstrap angular.js portal
 * http://cupcakeipsum.com/ - Simple app for generating lorem-ipsum text
-* http://cburgdorf.github.com/angular-todo-app/ - Awesome TODO app
-* http://paul-hammant.github.com/StoryNavigator/navigator.html - Tabular presentation of static JSON data, with sorts/filters and a JQuery overlay.
-* http://pread.ly - Preadly is a global big data media platform - Angular. 
 * https://github.com/tigbro/jquery-mobile-angular-adapter - jQuery mobile + angular
 * https://github.com/tigbro/sencha-touch-angular-adapter - Sencha Touch + angular
-* http://hookercookerman.github.com/angularjs-todos/ - Very simple ToDo list, but nice design :-D
 * https://github.com/xrd/senkaku.js - SenchaTouch + angular
 * https://github.com/apigee/WADL-builder - WADL builder
 * https://github.com/dpavlin/angular-mojolicious
@@ -60,8 +50,6 @@ http://aisel.co
 * http://www.fluid.ie/angular/calculate/ - Calculator, command pattern, very nice UI
 * https://github.com/centresource/angularjs_rails_demo
 * http://vimeo.com/30328747 & http://vimeo.com/30329977 - AngularJS + Rails !!!
-* http://search.bandwagon.sg/#/events - Live music gig finder
-* http://movies.carlbarrdahl.se/ - Movie search
 * https://github.com/ThomasBurleson/angularJS-CafeTownsend - Awesome CafeTownsend app
 * https://github.com/sectore/CafeTownsend-Angular-Rails - Another CafeTownsend app using AngularJS and Rails
 * https://github.com/agektmr/ProjectTabManager - Chrome Extension v2 using Angular
